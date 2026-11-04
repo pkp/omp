@@ -1,2 +1,83 @@
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"PO-Revision-Date: 2026-11-05 22:06+0000\n"
+"Last-Translator: Diego José Macêdo <diegojmacedo@gmail.com>\n"
+"Language-Team: Portuguese (Brazil) <http://translate.pkp.sfu.ca/projects/omp/"
+"omp-invitation/pt_BR/>\n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "acceptInvitation.accountDetails.stepLabel"
+msgstr "{$step} - Criar conta no OMP"
+
+msgid "acceptInvitation.accountDetails.stepName"
+msgstr "Criar conta OMP"
+
+msgid "acceptInvitation.detailsReview.nextButtonLabel"
+msgstr "Aceitar e continuar para o OMP"
+
+msgid "acceptInvitation.detailsReview.stepDescription"
+msgstr "Revise os detalhes para iniciar seus novos papeis no OMP"
+
+msgid "acceptInvitation.modal.title"
+msgstr "Você recebeu uma novo papel no OMP"
+
+msgid "acceptInvitation.verifyOrcid.stepDescription"
+msgstr ""
+"Você pode optar por verificar seu ORCID iD ou pular essa etapa. Se decidir "
+"pular agora, poderá verificar seu ORCID iD posteriormente, por meio da seção "
+"de perfil no OMP"
+
+msgid "invitation.role.masthead"
+msgstr "Expediente da Editora"
+
+msgid "invitation.wizard.pageTitleDescription"
+msgstr ""
+"Você está convidando um usuário para assumir um papel no OMP, o que inclui "
+"sua inclusão no expediente da editora"
+
+msgid "userInvitation.enterDetails.stepDescription"
+msgstr "Você pode convidá-los a assumir um papel no OMP"
+
+msgid "userInvitation.roleTable.journalMasthead"
+msgstr "Expediente da Editora"
+
+msgid "userInvitation.search.userFound"
+msgstr "O usuário já existe na editora"
+
+msgid "userInvitation.search.userNotFound"
+msgstr "O usuário não tem qualquer participação nesta editora"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Busque o usuário usando seu endereço de e-mail, nome de usuário ou "
+"identificador ORCID. Insira pelo menos um desses dados para começar. Se o "
+"usuário não existir, você pode convidá-lo a assumir papéis e integrar sua "
+"editora. Se o usuário já estiver cadastrado no sistema, você poderá "
+"visualizar suas informações e convidá-lo a assumir papéis adicionais."
+
+msgid "userInvitation.sendMail.stepDescription"
+msgstr ""
+"Envie um e-mail ao usuário para informá-lo sobre o convite, os próximos "
+"passos, as políticas de proteção de dados (LGPD) e a verificação do ORCID"
+
+msgid "acceptInvitation.accountDetails.stepDescription"
+msgstr ""
+"Para começar a usar o OMP e aceitar o novo papel, você precisará criar uma "
+"conta conosco. Para isso, informe um nome de usuário e uma senha."
+
+msgid "acceptInvitation.modal.message"
+msgstr ""
+"Parabéns pelo seu novo no OMP! Agora, você talvez tenha acesso a novas "
+"opções. Caso precise de ajuda para entender o sistema, clique no botão "
+"“Ajuda” (disponível em várias partes da plataforma) para obter orientações."
+
+msgid "userInvitation.modal.message"
+msgstr ""
+"{$email} foi convidado(a) para um novo papel no OMP. Você poderá acompanhar "
+"a decisão do usuário na página \"Usuários e Papéis\", por meio das suas "
+"notificações no OMP e/ou pelo seu e-mail"
