@@ -1,3 +1,185 @@
-# Mahmut  VURAL <mahmut.vural@outlook.com>, 2024.
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2024, 2026.
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"PO-Revision-Date: 2026-11-17 16:58+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/admin/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "admin.job.processLogFile.invalidLogEntry.chapterId"
+msgstr "Бөлүмдүн ID'си бүтүн сан эмес"
+
+msgid "admin.job.processLogFile.invalidLogEntry.seriesId"
+msgstr "Сериянын ID'си бүтүн сан эмес"
+
+msgid "admin.hostedContexts"
+msgstr "Жайгашкан басмалар"
+
+msgid "admin.settings.config.success"
+msgstr "Сайттын конфигурация жөндөөлөрү ийгиликтүү жаңыртылды."
+
+msgid "admin.settings.redirect"
+msgstr "Басмага багыттоо"
+
+msgid "admin.settings.noPressRedirect"
+msgstr "Багыттабоо"
+
+msgid "admin.languages.primaryLocaleInstructions"
+msgstr "Бул сайт жана андагы бардык басмалар үчүн демейки тил болот."
+
+msgid "admin.locale.maybeIncomplete"
+msgstr "* Белгиленген тилдер толук болбой калышы мүмкүн."
+
+msgid "admin.languages.confirmUninstall"
+msgstr ""
+"Бул тилди алып салууну каалайсызбы? Бул учурда аны колдонуп жаткан "
+"басмаларга таасир этиши мүмкүн."
+
+msgid "admin.languages.installNewLocalesInstructions"
+msgstr ""
+"Бул системада колдоого алынуучу кошумча тилдерди тандаңыз. Тилдерди басмалар "
+"колдоно алышы үчүн адегенде аларды орнотуу керек. Жаңы тилдерди кошуу боюнча "
+"маалыматты OMP документациясынан караңыз."
+
+msgid "admin.languages.confirmDisable"
+msgstr ""
+"Бул тилди өчүрүүнү каалайсызбы? Бул учурда аны колдонуп жаткан басмаларга "
+"таасир этиши мүмкүн."
+
+msgid "admin.systemVersion"
+msgstr "OMP версиясы"
+
+msgid "admin.systemConfiguration"
+msgstr "OMP конфигурациясы"
+
+msgid "admin.presses.pressSettings"
+msgstr "Басманын жөндөөлөрү"
+
+msgid "admin.contexts.create"
+msgstr "Басма түзүү"
+
+msgid "admin.contexts.form.titleRequired"
+msgstr "Аталыш талап кылынат."
+
+msgid "admin.contexts.form.pathRequired"
+msgstr "Жол талап кылынат."
+
+msgid "admin.contexts.form.pathExists"
+msgstr "Тандалган жол башка басма тарабынан колдонулууда."
+
+msgid "admin.contexts.form.primaryLocaleNotSupported"
+msgstr "Негизги тил басманын колдоого алынган тилдеринин бири болушу керек."
+
+msgid "admin.contexts.form.create.success"
+msgstr "{$name} ийгиликтүү түзүлдү."
+
+msgid "admin.contexts.form.edit.success"
+msgstr "{$name} ийгиликтүү түзөтүлдү."
+
+msgid "admin.presses.addPress"
+msgstr "Басма кошуу"
+
+msgid "admin.settings.disableBulkEmailRoles.description"
+msgstr ""
+"Басма менеджери төмөндө тандалган ролдорго массалык электрондук кат жөнөтө "
+"албайт. Электрондук кат эскертүү функциясын кыянаттык менен колдонууну "
+"чектөө үчүн бул жөндөөнү колдонуңуз. Мисалы, окурмандарга, авторлорго же "
+"мындай каттарды алууга макулдук бербеген башка чоң колдонуучу топторуна "
+"массалык каттарды өчүрүү коопсузураак болушу мүмкүн.<br><br>Массалык кат "
+"жөнөтүү функциясын бул басма үчүн <a href=\"{$siteSettingsUrl}\">Админ > "
+"Сайт жөндөөлөрү</a> бөлүмүндө толугу менен өчүрсө болот."
+
+msgid "admin.siteManagement.description"
+msgstr ""
+"Бул сайттагы басмаларды кошуу, түзөтүү же алып салуу жана сайт боюнча жалпы "
+"жөндөөлөрдү башкаруу."
+
+msgid "admin.settings.statistics.institutions.description"
+msgstr ""
+"Эгер бул сайттагы басмалар колдонуу статистикасын институттар боюнча чогулта "
+"алышын кааласаңыз, институттук статистиканы иштетиңиз. Бул функцияны "
+"колдонуу үчүн басмалар институтту жана анын IP диапазондорун кошушу керек. "
+"Институттук статистиканы иштетүү маалымат базасынын көлөмүн кыйла көбөйтүшү "
+"мүмкүн."
+
+msgid "admin.settings.statistics.sushiPlatform.isSiteSushiPlatform"
+msgstr "Сайтты бардык басмалар үчүн платформа катары колдонуу."
+
+msgid "admin.settings.appearance.success"
+msgstr "Сайттын тышкы көрүнүш жөндөөлөрү ийгиликтүү жаңыртылды."
+
+msgid "admin.settings.info.success"
+msgstr "Сайт тууралуу маалымат ийгиликтүү жаңыртылды."
+
+msgid "admin.settings.redirectInstructions"
+msgstr ""
+"Башкы сайтка болгон суроо-талаптар бул басмага багытталат. Мисалы, сайт бир "
+"гана басманы жайгаштырганда бул пайдалуу болушу мүмкүн."
+
+msgid "admin.languages.supportedLocalesInstructions"
+msgstr ""
+"Сайтта колдоого алынуучу бардык тилдерди тандаңыз. Тандалган тилдер сайттагы "
+"бардык басмаларга жеткиликтүү болот жана ар бир барактагы тил тандоо "
+"менюсунда көрсөтүлөт (басмага тиешелүү барактарда бул жөндөөнү өзгөртүүгө "
+"болот). Эгер бир нече тил тандалбаса, тил которуу менюсу көрүнбөйт жана "
+"басмаларга кеңейтилген тил жөндөөлөрү жеткиликтүү болбойт."
+
+msgid "admin.presses.noneCreated"
+msgstr "Бир да басма түзүлгөн жок."
+
+msgid "admin.contexts.form.pathAlphaNumeric"
+msgstr ""
+"Жолдо тамгалар, сандар жана _ менен - белгилери гана болушу мүмкүн. Ал тамга "
+"же сан менен башталып, тамга же сан менен бүтүшү керек."
+
+msgid "admin.contexts.contextDescription"
+msgstr "Басманын сыпаттамасы"
+
+msgid "admin.overwriteConfigFileInstructions"
+msgstr ""
+"<h4>ЭСКЕРТҮҮ!</div>\n"
+"<p>Система конфигурация файлын автоматтык түрдө кайра жаза алган жок. "
+"Конфигурациядагы өзгөртүүлөрдү колдонуу үчүн <tt>config.inc.php</tt> файлын "
+"ылайыктуу текст редакторунда ачып, анын мазмунун төмөнкү текст талаасындагы "
+"мазмун менен алмаштырышыңыз керек.</p>"
+
+msgid "admin.settings.enableBulkEmails.description"
+msgstr ""
+"Массалык электрондук каттарды жөнөтүүгө уруксат берилүүчү басмаларды "
+"тандаңыз. Бул функция иштетилгенде, басма менеджери басмада катталган бардык "
+"колдонуучуларга электрондук кат жөнөтө алат.<br><br>Бул функцияны суралбаган "
+"каттарды жөнөтүү үчүн туура эмес колдонуу айрым юрисдикцияларда анти-спам "
+"мыйзамдарын бузушу жана сервериңиздин каттары спам катары бөгөттөлүшүнө алып "
+"келиши мүмкүн. Бул функцияны иштетүүдөн мурун техникалык кеңеш алыңыз жана "
+"анын туура колдонулушун камсыз кылуу үчүн басма менеджерлери менен "
+"кеңешиңиз.<br><br>Бул функцияга кошумча чектөөлөрдү <a href=\""
+"{$hostedContextsUrl}\">Жайгашкан басмалар</a> тизмесиндеги ар бир басманын "
+"жөндөө устасы аркылуу иштетсе болот."
+
+msgid "admin.settings.disableBulkEmailRoles.contextDisabled"
+msgstr ""
+"Бул басма үчүн массалык кат жөнөтүү функциясы өчүрүлгөн. Бул функцияны <a "
+"href=\"{$siteSettingsUrl}\">Админ > Сайт жөндөөлөрү</a> бөлүмүндө иштетиңиз."
+
+msgid "admin.settings.statistics.geo.description"
+msgstr ""
+"Бул сайттагы басмалар чогулта ала турган географиялык колдонуу "
+"статистикасынын түрүн тандаңыз. Кененирээк географиялык статистика маалымат "
+"базасынын көлөмүн кыйла көбөйтүшү жана айрым сейрек учурларда коноктордун "
+"анонимдүүлүгүнө зыян келтириши мүмкүн. Ар бир басма бул жөндөөнү ар башкача "
+"конфигурациялай алат, бирок басма бул жерде белгиленгенден кененирээк "
+"маалыматты эч качан чогулта албайт. Мисалы, сайт өлкө жана регионду гана "
+"колдосо, басма өлкө жана регионду же бир гана өлкөнү тандай алат. Басма "
+"өлкө, регион жана шаарды көзөмөлдөй албайт."
+
+msgid "admin.settings.statistics.sushi.public.description"
+msgstr ""
+"Бул сайттагы бардык басмалар үчүн SUSHI API пункттарын жалпыга жеткиликтүү "
+"кылуу же кылбоо. Эгер жалпы API иштетилсе, ар бир басма бул жөндөөнү "
+"өзгөртүп, өз статистикасын жабык кыла алат. Бирок жалпы API өчүрүлсө, "
+"басмалар өз API'син жалпыга ачык кыла алышпайт."
