@@ -1,16 +1,17 @@
 # Hüseyin Körpeoğlu <yoruyenturk@hotmail.com>, 2021, 2022.
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-01-10 09:39+0000\n"
-"Last-Translator: Hüseyin Körpeoğlu <yoruyenturk@hotmail.com>\n"
-"Language-Team: Turkish <http://translate.pkp.sfu.ca/projects/omp/manager/"
-"tr_TR/>\n"
-"Language: tr_TR\n"
+"PO-Revision-Date: 2026-11-17 16:58+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Turkish <http://translate.pkp.sfu.ca/projects/omp/manager/tr/>"
+"\n"
+"Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.9.1\n"
+"X-Generator: Weblate 4.18.2\n"
 
 msgid "manager.language.confirmDefaultSettingsOverwrite"
 msgstr ""
@@ -423,19 +424,25 @@ msgstr "Yeni Eklenenler"
 
 msgid "manager.setup.enableDois.description"
 msgstr ""
+"Bu yayınevinde yayımlanan eserlere Dijital Nesne Tanımlayıcıları (DOI) "
+"atanmasına izin ver."
 
-#, fuzzy
 msgid "doi.manager.settings.doiObjectsRequired"
-msgstr "Lütfen DOI'lerin atanacağı nesneleri seçin."
+msgstr ""
+"Bu yayınevinde yayımlanan eserlerden hangi türlere DOI atanacağını seçin. "
+"Yayınevlerinin çoğu monografilere/bölümlere DOI atar, ancak tüm yayımlanmış "
+"öğelere DOI atamak isteyebilirsiniz."
 
 msgid "doi.manager.settings.doiSuffixLegacy"
 msgstr ""
+"Varsayılan kalıpları kullan.<br />Monografiler için %p.%m<br />Bölümler için "
+"%p.%m.c%c<br />Yayın biçimleri için %p.%m.%f<br />Dosyalar için %p.%m.%f.%s."
 
 msgid "doi.manager.settings.doiCreationTime.copyedit"
-msgstr ""
+msgstr "Son okuma (dizgi düzeltme) aşamasına ulaşıldığında"
 
 msgid "manager.dois.formatIdentifier.file"
-msgstr ""
+msgstr "Biçim / {$format}"
 
 msgid "manager.setup.editorDecision"
 msgstr "Editör Kararı"
@@ -461,11 +468,10 @@ msgstr "E-posta Kimliği"
 msgid "manager.setup.emailSignature"
 msgstr "İmza"
 
-#, fuzzy
 msgid "manager.setup.emailSignature.description"
 msgstr ""
-"Sistem tarafından yayınevi adına gönderilen hazır e-postaların sonuna "
-"aşağıdaki imza eklenecektir."
+"Yayınevi adına otomatik olarak gönderilen e-postalara aşağıdaki imza "
+"eklenecektir."
 
 msgid "manager.setup.enableAnnouncements.enable"
 msgstr "Duyuruları etkinleştirin"
@@ -1306,31 +1312,35 @@ msgid "grid.series.urlWillBe"
 msgstr "Dizinin URL'si şu şekilde olacaktır: {$sampleUrl}"
 
 msgid "stats.contextStats"
-msgstr ""
+msgstr "Yayınevi İstatistikleri"
 
 msgid "stats.context.tooltip.text"
-msgstr ""
+msgstr "Yayınevinin ve kataloğun ana sayfasını görüntüleyen ziyaretçi sayısı."
 
 msgid "stats.context.tooltip.label"
-msgstr ""
+msgstr "Yayınevi istatistikleri hakkında"
 
 msgid "stats.context.downloadReport.description"
 msgstr ""
+"Bu yayınevi için aşağıdaki parametrelerle eşleşen kullanım istatistiklerini "
+"içeren bir CSV/Excel tablosu indirin."
 
 msgid "stats.context.downloadReport.downloadContext.description"
-msgstr ""
+msgstr "Yayınevi ve katalog ana sayfasının görüntülenme sayısı."
 
 msgid "stats.context.downloadReport.downloadContext"
-msgstr ""
+msgstr "Yayınevini İndir"
 
 msgid "stats.publications.downloadReport.description"
 msgstr ""
+"Aşağıdaki parametrelerle eşleşen monografilerin kullanım istatistiklerini "
+"içeren bir CSV/Excel tablosu indirin."
 
 msgid "stats.publications.downloadReport.downloadSubmissions"
-msgstr ""
+msgstr "Monografileri İndir"
 
 msgid "stats.publications.downloadReport.downloadSubmissions.description"
-msgstr ""
+msgstr "Her monografi için özet görüntülenme ve dosya indirme sayısı."
 
 msgid "stats.publicationStats"
 msgstr "Yazı İstatistikleri"
@@ -1429,7 +1439,7 @@ msgid "doi.displayName"
 msgstr "DOI"
 
 msgid "doi.manager.displayName"
-msgstr ""
+msgstr "DOI'ler"
 
 msgid "doi.description"
 msgstr ""
@@ -1601,37 +1611,45 @@ msgid "doi.editor.preview.objects"
 msgstr "Öğe"
 
 msgid "doi.manager.submissionDois"
-msgstr ""
+msgstr "Monografi DOI'leri"
 
 msgid "mailable.decision.sendInternalReview.notifyAuthor.description"
 msgstr ""
+"Bu e-posta, yazara gönderisinin iç değerlendirme aşamasına gönderildiğini "
+"bildirir."
 
 msgid "mailable.decision.initialDecline.notifyAuthor.description"
 msgstr ""
+"Bu e-posta, gönderisi yayınevinde yayımlanma gerekliliklerini karşılamadığı "
+"için değerlendirmeye gönderilmeden önce reddedildiğini yazara bildirir."
 
 msgid "manager.institutions.noContext"
-msgstr ""
+msgstr "Bu kurumun yayınevi bulunamadı."
 
 msgid "manager.manageEmails.description"
-msgstr ""
+msgstr "Bu yayınevinden gönderilen e-postalardaki mesajları düzenleyin."
 
 msgid "mailable.decision.sendInternalReview.notifyAuthor.name"
-msgstr ""
+msgstr "İç Değerlendirmeye Gönderildi"
 
 msgid "mailable.indexRequest.name"
-msgstr ""
+msgstr "Dizin Talep Edildi"
 
 msgid "mailable.indexComplete.name"
-msgstr ""
+msgstr "Dizin Tamamlandı"
 
 msgid "mailable.publicationVersionNotify.name"
-msgstr ""
+msgstr "Yeni Sürüm Oluşturuldu"
 
 msgid "mailable.publicationVersionNotify.description"
 msgstr ""
+"Bu e-posta, gönderinin yeni bir sürümü oluşturulduğunda atanmış editörleri "
+"otomatik olarak bilgilendirir."
 
 msgid "mailable.submissionNeedsEditor.description"
 msgstr ""
+"Bu e-posta, yeni bir gönderi yapıldığında ve hiçbir editör atanmadığında "
+"yayınevi yöneticilerine gönderilir."
 
 #~ msgid "manager.setup.doiPrefix"
 #~ msgstr "DOI Ön eki"
@@ -1641,3 +1659,54 @@ msgstr ""
 #~ "DOI (Dijital Nesne Tanımlayıcı) Öneki <a href=\"http://www.crossref.org\" "
 #~ "target=\"_blank\">CrossRef</a> tarafından atanır ve 10.xxxx biçimindedir "
 #~ "(örn. 10.1234)."
+
+msgid "manager.sections.alertDelete"
+msgstr ""
+"Bu seri silinmeden önce, bu seriyle ilişkili gönderileri başka serilere "
+"taşımanız gerekir."
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Yayınevinin posta adresi"
+
+msgid "manager.series.form.deactivateSeries"
+msgstr ""
+"Bu seriyi pasif olarak işaretle ve seriye yeni gönderi yapılmasına izin "
+"verme."
+
+msgid "manager.dois.disabledChaptersDescription"
+msgstr "Kendi sayfası olmayan bölümlere DOI atanamaz."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Yayın Dosyaları Tamamlandı"
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr ""
+"İstenirse, kullanıcı kayıtlarına dayalı olarak başlangıç ve bitiş "
+"tarihlerini de içeren bir künye otomatik olarak oluşturulabilir. Ayrıca bkz. "
+"Ayarlar > Yayınevi > Künye."
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Kitap istatistikleri sayfasının bağlantısı"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr ""
+"Bu e-posta, editörlere ve yayınevi yöneticilerine sistemin genel durumu "
+"hakkında bilgi vermek için her ay otomatik olarak gönderilir."
+
+msgid "plugins.importexport.common.error.salesRightRequiresTerritory"
+msgstr ""
+"Bir satış hakkı kaydı, kendisine atanmış bir ülke veya bölge olmadığı için "
+"atlandı."
+
+msgid "manager.setup.contextSummary.description"
+msgstr ""
+"İçeriği ve amacı hakkında fikir vermek için yayınevinizin kısa bir tanımını "
+"yapın."
+
+msgid "manager.series.form.assignEditors.description"
+msgstr ""
+"Bu serideki tüm yeni gönderilere otomatik olarak atanması gereken editoryal "
+"kullanıcıları seçin."
+
+msgid "emailTemplate.variable.context.contextAcronym"
+msgstr "Yayınevinin kısaltması"
