@@ -1,17 +1,18 @@
 # Petro Bilous <petrobilous@ukr.net>, 2022.
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-03-19 16:56+0000\n"
-"Last-Translator: Petro Bilous <petrobilous@ukr.net>\n"
-"Language-Team: Russian <http://translate.pkp.sfu.ca/projects/omp/manager/"
-"ru_RU/>\n"
-"Language: ru_RU\n"
+"PO-Revision-Date: 2026-11-17 16:58+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Russian <http://translate.pkp.sfu.ca/projects/omp/manager/ru/>"
+"\n"
+"Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 3.9.1\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
 
 msgid "manager.language.confirmDefaultSettingsOverwrite"
 msgstr ""
@@ -431,19 +432,25 @@ msgstr "Новые издания"
 
 msgid "manager.setup.enableDois.description"
 msgstr ""
+"Разрешить присвоение цифровых идентификаторов объектов (DOI) работам, "
+"опубликованным этим издательством."
 
-#, fuzzy
 msgid "doi.manager.settings.doiObjectsRequired"
-msgstr "Пожалуйста выберите объекты, которым должны быть присвоены DOI."
+msgstr ""
+"Выберите типы работ, публикуемых этим издательством, которым следует "
+"присваивать DOI. Большинство издательств присваивают DOI монографиям/главам, "
+"но вы можете присваивать DOI всем опубликованным элементам."
 
 msgid "doi.manager.settings.doiSuffixLegacy"
 msgstr ""
+"Использовать шаблоны по умолчанию.<br />%p.%m для монографий<br />%p.%m.c%c "
+"для глав<br />%p.%m.%f для форматов публикации<br />%p.%m.%f.%s для файлов."
 
 msgid "doi.manager.settings.doiCreationTime.copyedit"
-msgstr ""
+msgstr "По достижении этапа литературного редактирования"
 
 msgid "manager.dois.formatIdentifier.file"
-msgstr ""
+msgstr "Формат / {$format}"
 
 msgid "manager.setup.editorDecision"
 msgstr "Решение редактора"
@@ -469,11 +476,10 @@ msgstr "Идентификация в письме электронной поч
 msgid "manager.setup.emailSignature"
 msgstr "Подпись"
 
-#, fuzzy
 msgid "manager.setup.emailSignature.description"
 msgstr ""
-"Подготовленные письма, отправляемые системой от имени редакции, будут "
-"содержать следующую подпись, добавленную в конце письма."
+"К письмам, автоматически отправляемым от имени издательства, будет добавлена "
+"следующая подпись."
 
 msgid "manager.setup.enableAnnouncements.enable"
 msgstr "Включить объявления"
@@ -773,6 +779,8 @@ msgstr "Аббревиатура названия издательства"
 
 msgid "manager.setup.selectCountry"
 msgstr ""
+"Выберите страну, в которой находится это издательство, или страну почтового "
+"адреса издательства или издателя."
 
 msgid "manager.setup.layout"
 msgstr "Макет издательства"
@@ -1331,31 +1339,38 @@ msgid "grid.series.urlWillBe"
 msgstr "URL серии будет: {$sampleUrl}"
 
 msgid "stats.contextStats"
-msgstr ""
+msgstr "Статистика издательства"
 
 msgid "stats.context.tooltip.text"
 msgstr ""
+"Количество посетителей, просмотревших главную страницу издательства и "
+"каталога."
 
 msgid "stats.context.tooltip.label"
-msgstr ""
+msgstr "О статистике издательства"
 
 msgid "stats.context.downloadReport.description"
 msgstr ""
+"Скачать таблицу CSV/Excel со статистикой использования этого издательства, "
+"соответствующей следующим параметрам."
 
 msgid "stats.context.downloadReport.downloadContext.description"
-msgstr ""
+msgstr "Количество просмотров главной страницы издательства и каталога."
 
 msgid "stats.context.downloadReport.downloadContext"
-msgstr ""
+msgstr "Скачать данные издательства"
 
 msgid "stats.publications.downloadReport.description"
 msgstr ""
+"Скачать таблицу CSV/Excel со статистикой использования монографий, "
+"соответствующих следующим параметрам."
 
 msgid "stats.publications.downloadReport.downloadSubmissions"
-msgstr ""
+msgstr "Скачать данные монографий"
 
 msgid "stats.publications.downloadReport.downloadSubmissions.description"
 msgstr ""
+"Количество просмотров аннотации и загрузок файлов для каждой монографии."
 
 msgid "stats.publicationStats"
 msgstr "Статистика монографии"
@@ -1394,62 +1409,68 @@ msgstr "Экспортировать подачи материалов"
 
 msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
 msgstr ""
+"Отправлять копию письма о подтверждении получения материала основному "
+"контактному лицу этого издательства."
 
 msgid ""
 "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled."
 "description"
 msgstr ""
+"Для этого издательства не указано основное контактное лицо. Вы можете "
+"указать его в <a href=\"{$url}\">настройках издательства</a>."
 
 msgid "plugins.importexport.common.error.unknownObjects"
-msgstr ""
+msgstr "Указанные объекты не найдены."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr ""
+msgstr "Указанный пользователь «{$userName}» не существует."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
-msgstr ""
+msgstr "Не удалось обработать форматы публикации"
 
 msgid "plugins.importexport.chapter.exportFailed"
-msgstr ""
+msgstr "Не удалось обработать главы"
 
 msgid "emailTemplate.variable.context.contextName"
-msgstr ""
+msgstr "Название издательства"
 
 msgid "emailTemplate.variable.context.contextUrl"
-msgstr ""
+msgstr "URL главной страницы издательства"
 
 msgid "emailTemplate.variable.context.contactName"
-msgstr ""
+msgstr "Имя основного контактного лица издательства"
 
 msgid "emailTemplate.variable.context.contextSignature"
-msgstr ""
+msgstr "Подпись издательства для автоматических писем"
 
 msgid "emailTemplate.variable.context.contactEmail"
-msgstr ""
+msgstr "Адрес электронной почты основного контактного лица издательства"
 
 msgid "emailTemplate.variable.queuedPayment.itemName"
-msgstr ""
+msgstr "Название типа платежа"
 
 msgid "emailTemplate.variable.queuedPayment.itemCost"
-msgstr ""
+msgstr "Сумма платежа"
 
 msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
-msgstr ""
+msgstr "Валюта суммы платежа, например USD"
 
 msgid "emailTemplate.variable.site.siteTitle"
-msgstr ""
+msgstr "Название веб-сайта, если на нём размещено несколько издательств"
 
 msgid "mailable.validateEmailContext.name"
-msgstr ""
+msgstr "Подтверждение email (регистрация в издательстве)"
 
 msgid "mailable.validateEmailContext.description"
 msgstr ""
+"Это письмо автоматически отправляется новому пользователю при регистрации в "
+"издательстве, если настройки требуют подтверждения адреса электронной почты."
 
 msgid "doi.displayName"
 msgstr "DOI"
 
 msgid "doi.manager.displayName"
-msgstr ""
+msgstr "DOI"
 
 msgid "doi.description"
 msgstr ""
@@ -1621,37 +1642,46 @@ msgid "doi.editor.preview.objects"
 msgstr "Элемент"
 
 msgid "doi.manager.submissionDois"
-msgstr ""
+msgstr "DOI монографий"
 
 msgid "mailable.decision.sendInternalReview.notifyAuthor.description"
 msgstr ""
+"Это письмо уведомляет автора о том, что его материал направлен на этап "
+"внутреннего рецензирования."
 
 msgid "mailable.decision.initialDecline.notifyAuthor.description"
 msgstr ""
+"Это письмо уведомляет автора о том, что его материал отклонён до отправки на "
+"рецензирование, так как не соответствует требованиям к публикации в "
+"издательстве."
 
 msgid "manager.institutions.noContext"
-msgstr ""
+msgstr "Издательство этого учреждения не найдено."
 
 msgid "manager.manageEmails.description"
-msgstr ""
+msgstr "Редактирование сообщений в письмах, отправляемых этим издательством."
 
 msgid "mailable.decision.sendInternalReview.notifyAuthor.name"
-msgstr ""
+msgstr "Направлено на внутреннее рецензирование"
 
 msgid "mailable.indexRequest.name"
-msgstr ""
+msgstr "Запрошена индексация"
 
 msgid "mailable.indexComplete.name"
-msgstr ""
+msgstr "Индексация завершена"
 
 msgid "mailable.publicationVersionNotify.name"
-msgstr ""
+msgstr "Создана новая версия"
 
 msgid "mailable.publicationVersionNotify.description"
 msgstr ""
+"Это письмо автоматически уведомляет назначенных редакторов о создании новой "
+"версии материала."
 
 msgid "mailable.submissionNeedsEditor.description"
 msgstr ""
+"Это письмо отправляется менеджерам издательства, когда поступает новый "
+"материал, а редакторы не назначены."
 
 #~ msgid "manager.setup.doiPrefixDescription"
 #~ msgstr ""
@@ -1661,3 +1691,54 @@ msgstr ""
 
 #~ msgid "manager.setup.doiPrefix"
 #~ msgstr "Префикс DOI"
+
+msgid "emailTemplate.variable.context.contextAcronym"
+msgstr "Аббревиатура издательства"
+
+msgid "manager.sections.alertDelete"
+msgstr ""
+"Прежде чем удалить эту серию, необходимо переместить связанные с ней "
+"материалы в другие серии."
+
+msgid "manager.series.form.assignEditors.description"
+msgstr ""
+"Выберите пользователей редакции, которые должны автоматически назначаться на "
+"все новые материалы в этой серии."
+
+msgid "plugins.importexport.common.error.salesRightRequiresTerritory"
+msgstr ""
+"Запись о праве продажи пропущена, так как для неё не указаны ни страна, ни "
+"регион."
+
+msgid "mailable.layoutComplete.name"
+msgstr "Гранки готовы"
+
+msgid "manager.dois.disabledChaptersDescription"
+msgstr "Главам без отдельной страницы нельзя присвоить DOI."
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr ""
+"При желании выходные данные могут формироваться автоматически на основе "
+"назначений пользователей, включая даты начала и окончания. См. также "
+"Настройки > Издательство > Выходные данные."
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr ""
+"Это письмо автоматически ежемесячно отправляется редакторам и менеджерам "
+"издательства, чтобы предоставить им обзор состояния системы."
+
+msgid "manager.setup.contextSummary.description"
+msgstr ""
+"Кратко опишите ваше издательство, чтобы дать представление о его содержании "
+"и целях."
+
+msgid "manager.series.form.deactivateSeries"
+msgstr ""
+"Пометить эту серию как неактивную и запретить отправку в неё новых "
+"материалов."
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Почтовый адрес издательства"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Ссылка на страницу статистики книг"
