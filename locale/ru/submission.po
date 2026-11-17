@@ -1,16 +1,17 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2021-02-17 23:42+0000\n"
-"Last-Translator: Sergei Yukhimets <y_s_n@mail.ru>\n"
+"PO-Revision-Date: 2026-11-17 16:58+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
 "Language-Team: Russian <http://translate.pkp.sfu.ca/projects/omp/submission/"
-"ru_RU/>\n"
-"Language: ru_RU\n"
+"ru/>\n"
+"Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
-"%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 3.9.1\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
 
 msgid "submission.upload.selectComponent"
 msgstr "Выбрать компонент"
@@ -133,7 +134,7 @@ msgid "submission.submit.upload"
 msgstr "Загрузить подачу"
 
 msgid "author.volumeEditor"
-msgstr ""
+msgstr "Редактор тома"
 
 msgid "author.isVolumeEditor"
 msgstr "Обозначьте этого автора как редактора этого издания."
@@ -455,124 +456,176 @@ msgid "submission.queries.production"
 msgstr "Обсуждения публикации"
 
 msgid "publication.chapter.landingPage"
-msgstr ""
+msgstr "Страница главы"
 
 msgid "publication.chapter.hasLandingPage"
 msgstr ""
+"Показывать эту главу на отдельной странице и ссылаться на неё из оглавления "
+"книги."
 
 msgid "publication.publish.success"
-msgstr ""
+msgstr "Статус публикации успешно изменён."
 
 msgid "chapter.volume"
-msgstr ""
+msgstr "Том"
 
 msgid "submission.withoutChapter"
-msgstr ""
+msgstr "{$name}: без этой главы"
 
 msgid "submission.chapterCreated"
-msgstr ""
+msgstr " Глава создана"
 
 msgid "chapter.pages"
-msgstr ""
+msgstr "Страницы"
 
 msgid "editor.submission.decision.sendInternalReview"
-msgstr ""
+msgstr "Отправить на внутреннее рецензирование"
 
 msgid "editor.submission.decision.sendInternalReview.description"
-msgstr ""
+msgstr "Этот материал готов к отправке на внутреннее рецензирование."
 
 msgid "editor.submission.decision.sendInternalReview.log"
 msgstr ""
+"{$editorName} направил(а) этот материал на этап внутреннего рецензирования."
 
 msgid "editor.submission.decision.sendInternalReview.completed"
-msgstr ""
+msgstr "Направлено на внутреннее рецензирование"
 
 msgid "editor.submission.decision.sendInternalReview.completed.description"
 msgstr ""
+"Материал «{$title}» направлен на этап внутреннего рецензирования. Автор "
+"уведомлён, если вы не решили пропустить это письмо."
 
 msgid "editor.submission.decision.sendInternalReview.notifyAuthorsDescription"
 msgstr ""
+"Отправьте авторам письмо, чтобы сообщить, что этот материал будет направлен "
+"на внутреннее рецензирование. По возможности сообщите авторам, сколько может "
+"занять процесс внутреннего рецензирования и когда им ждать следующего ответа "
+"от редакторов."
 
 msgid "editor.submission.decision.promoteFiles.internalReview"
 msgstr ""
+"Выберите файлы, которые следует отправить на этап внутреннего рецензирования."
 
 msgid "editor.submission.decision.sendExternalReview.log"
 msgstr ""
+"{$editorName} направил(а) этот материал на этап внешнего рецензирования."
 
 msgid "editor.submission.decision.sendExternalReview.completed"
-msgstr ""
+msgstr "Направлено на внешнее рецензирование"
 
 msgid "editor.submission.decision.sendExternalReview.completed.description"
-msgstr ""
+msgstr "Материал «{$title}» направлен на этап внешнего рецензирования."
 
 msgid "editor.submission.decision.backToReview"
-msgstr ""
+msgstr "Вернуть на рецензирование"
 
 msgid "editor.submission.decision.backToReview.description"
 msgstr ""
+"Отменить решение о принятии этого материала и вернуть его на этап "
+"рецензирования."
 
 msgid "editor.submission.decision.backToReview.log"
 msgstr ""
+"{$editorName} отменил(а) решение о принятии этого материала и вернул(а) его "
+"на этап рецензирования."
 
 msgid "editor.submission.decision.backToReview.completed"
-msgstr ""
+msgstr "Возвращено на рецензирование"
 
 msgid "editor.submission.decision.backToReview.completed.description"
-msgstr ""
+msgstr "Материал «{$title}» возвращён на этап рецензирования."
 
 msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
 msgstr ""
+"Отправьте авторам письмо, чтобы сообщить, что их материал возвращается на "
+"этап рецензирования. Объясните, почему было принято это решение, и сообщите "
+"автору, какое дополнительное рецензирование будет проведено."
 
 msgid "editor.submission.decision.sendExternalReview.notifyAuthorsDescription"
 msgstr ""
+"Отправьте авторам письмо, чтобы сообщить, что этот материал будет направлен "
+"на рецензирование. По возможности сообщите авторам, сколько может занять "
+"процесс рецензирования и когда им ждать следующего ответа от редакторов."
 
 msgid "editor.submission.decision.promoteFiles.externalReview"
-msgstr ""
+msgstr "Выберите файлы, которые следует отправить на этап рецензирования."
 
 msgid "editor.submission.recommend.sendExternalReview"
-msgstr ""
+msgstr "Рекомендовать отправку на внешнее рецензирование"
 
 msgid "editor.submission.recommend.sendExternalReview.description"
-msgstr ""
+msgstr "Рекомендовать направить этот материал на этап внешнего рецензирования."
 
 msgid "editor.submission.recommend.sendExternalReview.log"
 msgstr ""
+"{$editorName} рекомендовал(а) направить этот материал на этап внешнего "
+"рецензирования."
 
 msgid "doi.submission.incorrectContext"
 msgstr ""
+"Не удалось создать DOI для следующего материала: {$pubObjectTitle}. Он "
+"отсутствует в контексте текущего издательства."
 
 msgid "publication.chapter.licenseUrl"
-msgstr ""
+msgstr "URL лицензии"
 
 msgid "publication.chapterDefaultLicenseURL"
-msgstr ""
+msgstr "URL лицензии главы по умолчанию"
 
 msgid "submission.copyright.description"
 msgstr ""
+"Пожалуйста, ознакомьтесь с условиями авторского права для материалов, "
+"направляемых в это издательство."
 
 msgid "submission.wizard.notAllowed.description"
 msgstr ""
+"Вы не можете отправлять материалы в это издательство, так как авторы должны "
+"регистрироваться сотрудниками редакции. Если вы считаете, что это ошибка, "
+"свяжитесь с <a href='mailto:{$email}'>{$name}</a>."
 
 msgid "submission.wizard.sectionClosed.message"
 msgstr ""
+"{$contextName} не принимает материалы в серию «{$section}». Если вам нужна "
+"помощь в восстановлении вашего материала, свяжитесь с <a "
+"href='mailto:{$email}'>{$name}</a>."
 
 msgid "submission.sectionNotFound"
-msgstr ""
+msgstr "Серия этого материала не найдена."
 
 msgid "submission.sectionRestrictedToEditors"
-msgstr ""
+msgstr "Отправлять материалы в эту серию могут только сотрудники редакции."
 
 msgid "submission.wizard.submitting.monograph"
-msgstr ""
+msgstr "Отправка <strong>монографии</strong>."
 
 msgid "submission.wizard.submitting.monographInLanguage"
 msgstr ""
+"Отправка <strong>монографии</strong> на языке: <strong>{$language}</strong>."
 
 msgid "submission.wizard.submitting.editedVolume"
-msgstr ""
+msgstr "Отправка <strong>сборника под редакцией</strong>."
 
 msgid "submission.wizard.submitting.editedVolumeInLanguage"
 msgstr ""
+"Отправка <strong>сборника под редакцией</strong> на языке: "
+"<strong>{$language}</strong>."
 
 msgid "submission.wizard.chapters.description"
 msgstr ""
+"Укажите все главы этого материала. Если вы отправляете сборник под "
+"редакцией, убедитесь, что для каждой главы указаны её авторы."
+
+msgid "submission.dashboard.view.reviewInternal"
+msgstr "Все на внутреннем рецензировании"
+
+msgid "submission.stage.externalReviewWithRound"
+msgstr "Внешнее рецензирование (раунд {$round})"
+
+msgid "publication.chapter.landingPage.doi.description"
+msgstr ""
+"(Эта глава всегда будет показываться на отдельной странице, так как у неё "
+"есть DOI.)"
+
+msgid "submission.stage.internalReviewWithRound"
+msgstr "Внутреннее рецензирование (раунд {$round})"
