@@ -1,3 +1,115 @@
 # Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/"
+"importexport-users/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "plugins.importexport.users.description"
+msgstr "Колдонуучуларды импорттоо жана экспорттоо"
+
+msgid "plugins.importexport.users.import.importUsers"
+msgstr "Колдонуучуларды импорттоо"
+
+msgid "plugins.importexport.users.import.dataFile"
+msgstr "Колдонуучулардын маалымат файлы"
+
+msgid "plugins.importexport.users.import.warning"
+msgstr "Эскертүү"
+
+msgid "plugins.importexport.users.unknownPress"
+msgstr "Белгисиз \"{$contextPath}\" басма жолу көрсөтүлдү."
+
+msgid "plugins.importexport.users.export.exportUsers"
+msgstr "Колдонуучуларды экспорттоо"
+
+msgid "plugins.importexport.users.export.errorsOccurred"
+msgstr "Экспорттоо учурунда каталар кетти"
+
+msgid "plugins.importexport.users.importComplete"
+msgstr ""
+"Импорттоо ийгиликтүү аяктады. Колдонуучу аттары жана электрондук почта "
+"даректери мурда колдонулбаган колдонуучулар тиешелүү колдонуучу топтору "
+"менен кошо импорттолду."
+
+msgid "plugins.importexport.users.results"
+msgstr "Натыйжалар"
+
+msgid "plugins.importexport.users.uploadFile"
+msgstr "Улантуу үчүн \"Импорттоо\" бөлүмүнө файл жүктөңүз."
+
+msgid "plugins.importexport.users.displayName"
+msgstr "Колдонуучулардын XML плагини"
+
+msgid "plugins.importexport.users.cliUsage"
+msgstr ""
+"Колдонуу: {$scriptName} {$pluginName} [command] ...\n"
+"Буйруктар:\n"
+"import [xmlFileName] [press_path] [optional flags]\n"
+"export [xmlFileName] [press_path]\n"
+"export [xmlFileName] [press_path] [role_path1] [role_path2] ...\n"
+"\n"
+"Кошумча желектер:\n"
+"continue_on_error: Көрсөтүлсө, ката кетсе да колдонуучуларды импорттоону "
+"токтотпоо\n"
+"\n"
+"send_notify: Көрсөтүлсө, импорттолгон колдонуучуларга колдонуучу аттары\n"
+"жана сырсөздөрү бар билдирүү каттарын жөнөтүү\n"
+"\n"
+"Мисалдар:\n"
+"myImportFile.xml файлынан колдонуучуларды myPress басмасына импорттоо, ката "
+"кетсе да улантуу:\n"
+"{$scriptName} {$pluginName} import myImportFile.xml myPress "
+"continue_on_error\n"
+"\n"
+"myPress басмасынан бардык колдонуучуларды экспорттоо:\n"
+"{$scriptName} {$pluginName} export myExportFile.xml myPress\n"
+"\n"
+"Рецензент катары катталган бардык колдонуучуларды рецензенттик ролдору менен "
+"гана экспорттоо:\n"
+"{$scriptName} {$pluginName} export myExportFile.xml myPress reviewer\n"
+
+msgid "plugins.importexport.users.import.instructions"
+msgstr ""
+"Бул басмага импорттоо үчүн колдонуучулар тууралуу маалыматы бар XML маалымат "
+"файлын тандаңыз. Бул файлдын форматы тууралуу маалымат алуу үчүн басманын "
+"жардамын караңыз.<br /><br />Эгер импорттолгон файлда системада мурунтан бар "
+"колдонуучу аттары же электрондук почта даректери болсо, ал колдонуучулардын "
+"маалыматтары импорттолбой турганын жана түзүлө турган жаңы ролдор бар "
+"колдонуучуларга ыйгарыла турганын эске алыңыз."
+
+msgid "plugins.importexport.users.import.sendNotify"
+msgstr ""
+"Ар бир импорттолгон колдонуучуга анын колдонуучу аты жана сырсөзү бар "
+"билдирүү катын жөнөтүү."
+
+msgid "plugins.importexport.users.import.continueOnError"
+msgstr "Ката кетсе да башка колдонуучуларды импорттоону улантуу."
+
+msgid "plugins.importexport.users.import.usersWereImported"
+msgstr "Төмөнкү колдонуучулар системага ийгиликтүү импорттолду"
+
+msgid "plugins.importexport.users.import.errorsOccurred"
+msgstr "Импорттоо учурунда каталар кетти"
+
+msgid "plugins.importexport.users.import.confirmUsers"
+msgstr "Булар системага импорттоону каалаган колдонуучулар экенин ырастаңыз"
+
+msgid "plugins.importexport.users.import.encryptionMismatch"
+msgstr ""
+"{$importHash} менен хештелген сырсөздөрдү колдонууга болбойт; OMP {$ompHash} "
+"колдонууга жөндөлгөн. Улантсаңыз, импорттолгон колдонуучулардын сырсөздөрүн "
+"калыбына келтирүүгө туура келет."
+
+msgid "plugins.importexport.users.export.exportByRole"
+msgstr "Ролу боюнча экспорттоо"
+
+msgid "plugins.importexport.users.export.exportAllUsers"
+msgstr "Баарын экспорттоо"
