@@ -1,3 +1,77 @@
 # Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
-msgstr "X-Generator: Weblate\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit"
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/"
+"importexport-onix30/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "plugins.importexport.onix30.displayName"
+msgstr "ONIX 3.0 монография экспорттоо плагини"
+
+msgid "plugins.importexport.onix30.description"
+msgstr "Монографиянын метаберилиштерин ONIX 3.0 форматында экспорттоо"
+
+msgid "plugins.importexport.onix30.cliUsage"
+msgstr ""
+"Колдонуу: {$scriptName} {$pluginName} [xmlFileName] [pressPath] [monographId]"
+" "
+
+msgid "plugins.importexport.onix30.cliError"
+msgstr "КАТА:"
+
+msgid "plugins.importexport.onix30.error.unknownPress"
+msgstr "Көрсөтүлгөн \"{$contextPath}\" басма жолу жок."
+
+msgid "plugins.importexport.onix30.export.error.couldNotWrite"
+msgstr "\"{$fileName}\" файлына жазуу мүмкүн болгон жок."
+
+msgid "plugins.importexport.onix30.export.error.monographNotFound"
+msgstr ""
+"Көрсөтүлгөн \"{$monographId}\" монография ID'сине дал келген монография жок."
+
+msgid "plugins.importexport.onix30.exportButton"
+msgstr "Экспорттоо"
+
+msgid "plugins.importexport.onix30.exportFormats"
+msgstr "Жеткиликтүү форматтар"
+
+msgid "plugins.importexport.onix30.unavailable"
+msgstr "Жеткиликсиз"
+
+msgid "plugins.importexport.onix30.validityStatus"
+msgstr "ONIX абалы"
+
+msgid "plugins.importexport.onix30.formatValid"
+msgstr "Жарактуу"
+
+msgid "plugins.importexport.onix30.formatInvalid"
+msgstr "Жараксыз"
+
+msgid "plugins.importexport.onix30.form.addresseeField"
+msgstr "Бул экспорттун алуучусу"
+
+msgid "plugins.importexport.onix30.noFormats"
+msgstr "Жарыялоо форматтары жок монографиялар көрсөтүлбөйт."
+
+msgid "plugins.importexport.onix30.form.addresseeField.tip"
+msgstr ""
+"Бул талааны бош калтырып, жалпы экспорт түзсөңүз болот. Бул учурда ONIX "
+"экспортунда &lt;Addressee&gt; курамы болбойт. "
+
+msgid "plugins.importexport.onix30.exportSubmissionsSelect"
+msgstr "Экспорттоо үчүн монографияларды тандаңыз"
+
+msgid "plugins.importexport.onix30.selectMonograph"
+msgstr "Экспорттоо үчүн монографияны тандаңыз:"
+
+msgid "plugins.importexport.onix30.pressMissingFields"
+msgstr ""
+"Бул басмада кээ бир милдеттүү маалыматтар жок. <a href=\"{$url}\">Басманын "
+"жөндөөлөрүнө</a> өтүп, жетишпеген маалыматтарды толтуруңуз."
