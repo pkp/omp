@@ -1,11 +1,12 @@
 # Matevž Rudolf <matevz.rudolf@uni-lj.si>, 2025.
+# Primož Svetek <primoz.svetek@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2019-11-28T15:10:09-08:00\n"
-"PO-Revision-Date: 2025-03-25 08:36+0000\n"
-"Last-Translator: Matevž Rudolf <matevz.rudolf@uni-lj.si>\n"
+"PO-Revision-Date: 2026-11-26 20:06+0000\n"
+"Last-Translator: Primož Svetek <primoz.svetek@gmail.com>\n"
 "Language-Team: Slovenian <http://translate.pkp.sfu.ca/projects/omp/default/"
 "sl/>\n"
 "Language: sl\n"
@@ -56,19 +57,19 @@ msgid "default.genres.other"
 msgstr "Drugo"
 
 msgid "default.groups.name.manager"
-msgstr "Upravljalec publikacije"
+msgstr "Upravljalec založbe"
 
 msgid "default.groups.plural.manager"
-msgstr "Upravljalci publikacije"
+msgstr "Upravljalci založbe"
 
 msgid "default.groups.abbrev.manager"
 msgstr "UP"
 
 msgid "default.groups.name.editor"
-msgstr "UP"
+msgstr "UZ"
 
 msgid "default.groups.plural.editor"
-msgstr "Uredniki publikacije"
+msgstr "Uredniki založbe"
 
 msgid "default.groups.abbrev.editor"
 msgstr "UP"
