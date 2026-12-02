@@ -128,7 +128,7 @@
 					</h2>
 					<span class="value">
 					{foreach name="keywords" from=$publication->getLocalizedData('keywords') item=keyword}
-						{$keyword.name|escape}{if !$smarty.foreach.keywords.last}{translate key="common.commaListSeparator"}{/if}						
+						{$keyword.name|escape}{if !$smarty.foreach.keywords.last}{translate key="common.commaListSeparator"}{/if}
 					{/foreach}
 				</span>
 				</div>
@@ -420,15 +420,15 @@
 			{if $publication->getLocalizedData('dataAvailability')}
 				<div class="item dataAvailability">
 					<h2 class="label">{translate key="submission.dataAvailability"}</h2>
-					{$publication->getLocalizedData('dataAvailability')|strip_unsafe_html}
+					<div class="value">{$publication->getLocalizedData('dataAvailability')|strip_unsafe_html}</div>
 				</div>
 			{/if}
 
 			{* Funding Statement *}
 			{if $publication->getLocalizedData('fundingStatement')}
-				<div class="item fundingStatement"">
+				<div class="item fundingStatement">
 					<h2 class="label">{translate key="submission.fundingStatement"}</h2>
-					{$publication->getLocalizedData('fundingStatement')|strip_unsafe_html}
+					<div class="value">{$publication->getLocalizedData('fundingStatement')|strip_unsafe_html}</div>
 				</div>
 			{/if}
 
@@ -477,6 +477,7 @@
 					<h2 class="label">
 						{translate key="submission.license"}
 					</h2>
+					<div class="value">
 					{if $ccLicenseBadge}
 						{$ccLicenseBadge}
 					{else}
@@ -485,6 +486,7 @@
 						</a>
 					{/if}
 					{$currentContext->getLocalizedData('licenseTerms')}
+					</div>
 				</div>
 			{/if}
 
