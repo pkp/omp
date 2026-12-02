@@ -307,6 +307,7 @@
 					<h2 class="label">
 						{translate key="submission.license"}
 					</h2>
+					<div class="value">
 					{if $ccLicenseBadge}
 						{$ccLicenseBadge}
 					{elseif $chapter->getData('licenseUrl')}
@@ -318,6 +319,7 @@
 							{translate key="submission.license"}
 						</a>
 					{/if}
+					</div>
 				</div>
 			{/if}
 
