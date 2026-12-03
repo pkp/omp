@@ -26,12 +26,12 @@
 {* Display the download link *}
 <a href="{$downloadUrl}" class="cmp_download_link">
 	{if $useFilename}
-		{$downloadFile->getLocalizedData('name')}
+		{$downloadFile->getLocalizedData('name')|escape}
 	{else}
-		{if $downloadFile->getDirectSalesPrice() && $currency}{$downloadFile->getDirectSalesPrice()}
-			{translate key="payment.directSales.purchase" format=$publicationFormat->getLocalizedName() amount=$downloadFile->getDirectSalesPrice() currency=$currency->getLetterCode()}
+		{if $downloadFile->getDirectSalesPrice() && $currency}{$downloadFile->getDirectSalesPrice()|escape}
+			{translate key="payment.directSales.purchase" format=$publicationFormat->getLocalizedName()|escape amount=$downloadFile->getDirectSalesPrice()|escape currency=$currency->getLetterCode()}
 		{else}
-			{$publicationFormat->getLocalizedName()}
+			{$publicationFormat->getLocalizedName()|escape}
 		{/if}
 	{/if}
 </a>
