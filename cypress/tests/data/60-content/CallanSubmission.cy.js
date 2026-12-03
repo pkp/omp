@@ -153,7 +153,8 @@ describe('Data suite tests', function() {
 		// Select proof file
 		cy.get('table[id*="component-grid-catalogentry-publicationformatgrid"] span:contains("PDF"):parent() a[id*="-name-selectFiles-button-"]').click();
 		cy.get('*[id=allStages]').click();
-		cy.get('tbody[id^="component-grid-files-proof-manageprooffilesgrid-category-"] input[type="checkbox"][name="selectedFiles[]"]:first').click();
+		// Pick the file by name: the order of the files in this list is not fixed
+		cy.get('tbody[id^="component-grid-files-proof-manageprooffilesgrid-category-"] a:contains("epilogue.pdf"):first').parents('tr.gridRow').find('input[type=checkbox]').click();
 		cy.get('form[id="manageProofFilesForm"] button[id^="submitFormButton-"]').click();
 		cy.waitJQuery();
 
