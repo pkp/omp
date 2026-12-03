@@ -10,6 +10,7 @@
 ./lib/pkp/js/lib/plupload
 ./node_modules
 ./lib/ui-library/node_modules
+./lib/ui-library/src/components/BodyTextEditor/csl
 ./phpdoc.dist.xml
 ./locale/en/ONIX_BookProduct_Codelists.xml
 ./locale/es/ONIX_BookProduct_Codelists.xml
