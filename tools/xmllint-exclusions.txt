@@ -11,6 +11,7 @@
 ./node_modules
 ./lib/ui-library/node_modules
 ./lib/ui-library/src/components/BodyTextEditor/csl
+./js/build/citation-locales
 ./phpdoc.dist.xml
 ./locale/en/ONIX_BookProduct_Codelists.xml
 ./locale/es/ONIX_BookProduct_Codelists.xml
