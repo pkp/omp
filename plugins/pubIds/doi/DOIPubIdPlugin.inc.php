@@ -393,7 +393,7 @@ class DOIPubIdPlugin extends PubIdPlugin {
 		// Use a simplified view when only assigning to the publication
 		} else if (!$chapterDoiEnabled && !$pubFormatDoiEnabled && !$submissionFileDoiEnabled) {
 			if ($form->publication->getData('pub-id::doi')) {
-				$msg = __('plugins.pubIds.doi.editor.preview.publication', ['doi' => $form->publication->getData('pub-id::doi')]);
+				$msg = __('plugins.pubIds.doi.editor.preview.publication', ['doi' => htmlspecialchars($form->publication->getData('pub-id::doi'))]);
 			} else {
 				$msg = '<div class="pkpNotification pkpNotification--warning">' . $warningIconHtml . __('plugins.pubIds.doi.editor.preview.publication.none') . '</div>';
 			}
@@ -408,7 +408,7 @@ class DOIPubIdPlugin extends PubIdPlugin {
 			$doiTableRows = [];
 			if ($publicationDoiEnabled) {
 				if ($form->publication->getData('pub-id::doi')) {
-					$doiTableRows[] = [$form->publication->getData('pub-id::doi'), 'Publication'];
+					$doiTableRows[] = [htmlspecialchars($form->publication->getData('pub-id::doi')), 'Publication'];
 				} else {
 					$doiTableRows[] = [$warningIconHtml . __('submission.status.unassigned'), 'Publication'];
 				}
@@ -416,18 +416,18 @@ class DOIPubIdPlugin extends PubIdPlugin {
 			if ($chapterDoiEnabled) {
 				foreach ((array) $form->publication->getData('chapters') as $chapter) {
 					if ($chapter->getStoredPubId('doi')) {
-						$doiTableRows[] = [$chapter->getStoredPubId('doi'), __('plugins.pubIds.doi.editor.preview.chapters', ['title' => $chapter->getLocalizedFullTitle()])];
+						$doiTableRows[] = [htmlspecialchars($chapter->getStoredPubId('doi')), __('plugins.pubIds.doi.editor.preview.chapters', ['title' => htmlspecialchars($chapter->getLocalizedFullTitle())])];
 					} else {
-						$doiTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.doi.editor.preview.chapters', ['title' => $chapter->getLocalizedFullTitle()])];
+						$doiTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.doi.editor.preview.chapters', ['title' => htmlspecialchars($chapter->getLocalizedFullTitle())])];
 					}
 				}
 			}
 			if ($pubFormatDoiEnabled) {
 				foreach ((array) $form->publication->getData('publicationFormats') as $publicationFormat) {
 					if ($publicationFormat->getStoredPubId('doi')) {
-						$doiTableRows[] = [$publicationFormat->getStoredPubId('doi'), __('plugins.pubIds.doi.editor.preview.publicationFormats', ['title' => $publicationFormat->getLocalizedName()])];
+						$doiTableRows[] = [htmlspecialchars($publicationFormat->getStoredPubId('doi')), __('plugins.pubIds.doi.editor.preview.publicationFormats', ['title' => htmlspecialchars($publicationFormat->getLocalizedName())])];
 					} else {
-						$doiTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.doi.editor.preview.publicationFormats', ['title' => $publicationFormat->getLocalizedName()])];
+						$doiTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.doi.editor.preview.publicationFormats', ['title' => htmlspecialchars($publicationFormat->getLocalizedName())])];
 					}
 				}
 			}
@@ -440,9 +440,9 @@ class DOIPubIdPlugin extends PubIdPlugin {
 					]);
 					foreach ($filesIterator as $file) {
 						if ($file->getStoredPubId('doi')) {
-							$doiTableRows[] = [$file->getStoredPubId('doi'), __('plugins.pubIds.doi.editor.preview.files', ['title' => $file->getLocalizedData('name')])];
+							$doiTableRows[] = [htmlspecialchars($file->getStoredPubId('doi')), __('plugins.pubIds.doi.editor.preview.files', ['title' => htmlspecialchars($file->getLocalizedData('name'))])];
 						} else {
-							$doiTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.doi.editor.preview.files', ['title' => $file->getLocalizedData('name')])];
+							$doiTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.doi.editor.preview.files', ['title' => htmlspecialchars($file->getLocalizedData('name'))])];
 						}
 					}
 				}
