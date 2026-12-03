@@ -414,7 +414,7 @@ class URNPubIdPlugin extends PubIdPlugin {
 		// Use a simplified view when only assigning to the publication
 		} else if ($publicationFormatUrnEnabled && !$chapterUrnEnabled && !$publicationFormatUrnEnabled && !$submissionFileUrnEnabled) {
 			if ($form->publication->getData('pub-id::other::urn')) {
-				$msg = __('plugins.pubIds.urn.editor.preview.publication', ['urn' => $form->publication->getData('pub-id::other::urn')]);
+				$msg = __('plugins.pubIds.urn.editor.preview.publication', ['urn' => htmlspecialchars($form->publication->getData('pub-id::other::urn'))]);
 			} else {
 				$msg = '<div class="pkpNotification pkpNotification--warning">' . $warningIconHtml . __('plugins.pubIds.urn.editor.preview.publication.none') . '</div>';
 			}
@@ -429,7 +429,7 @@ class URNPubIdPlugin extends PubIdPlugin {
 			$urnTableRows = [];
 			if ($publicationUrnEnabled) {
 				if ($form->publication->getData('pub-id::other::urn')) {
-					$urnTableRows[] = [$form->publication->getData('pub-id::other::urn'), 'Publication'];
+					$urnTableRows[] = [htmlspecialchars($form->publication->getData('pub-id::other::urn')), 'Publication'];
 				} else {
 					$urnTableRows[] = [$warningIconHtml . __('submission.status.unassigned'), 'Publication'];
 				}
@@ -438,9 +438,9 @@ class URNPubIdPlugin extends PubIdPlugin {
 				/** @var Chapter $chapter */
 				foreach ((array) $form->publication->getData('chapters') as $chapter) {
 					if ($chapter->getStoredPubId('other::urn')) {
-						$urnTableRows[] = [$chapter->getStoredPubId('other::urn'), __('plugins.pubIds.urn.editor.preview.chapters', ['chapterLabel' => $chapter->getLocalizedTitle()])];
+						$urnTableRows[] = [htmlspecialchars($chapter->getStoredPubId('other::urn')), __('plugins.pubIds.urn.editor.preview.chapters', ['chapterLabel' => htmlspecialchars($chapter->getLocalizedTitle())])];
 					} else {
-						$urnTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.urn.editor.preview.chapters', ['chapterLabel' => $chapter->getLocalizedTitle()])];
+						$urnTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.urn.editor.preview.chapters', ['chapterLabel' => htmlspecialchars($chapter->getLocalizedTitle())])];
 					}
 				}
 			}
@@ -448,9 +448,9 @@ class URNPubIdPlugin extends PubIdPlugin {
 				/** @var PublicationFormat $publicationFormat */
 				foreach ((array) $form->publication->getData('publicationFormats') as $publicationFormat) {
 					if ($publicationFormat->getStoredPubId('other::urn')) {
-						$urnTableRows[] = [$publicationFormat->getStoredPubId('other::urn'), __('plugins.pubIds.urn.editor.preview.publicationFormats', ['publicationFormatLabel' => $publicationFormat->getLocalizedName()])];
+						$urnTableRows[] = [htmlspecialchars($publicationFormat->getStoredPubId('other::urn')), __('plugins.pubIds.urn.editor.preview.publicationFormats', ['publicationFormatLabel' => htmlspecialchars($publicationFormat->getLocalizedName())])];
 					} else {
-						$urnTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.urn.editor.preview.publicationFormats', ['publicationFormatLabel' => $publicationFormat->getLocalizedName()])];
+						$urnTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.urn.editor.preview.publicationFormats', ['publicationFormatLabel' => htmlspecialchars($publicationFormat->getLocalizedName())])];
 					}
 				}
 			}
@@ -464,9 +464,9 @@ class URNPubIdPlugin extends PubIdPlugin {
 				/** @var SubmissionFile $submissionFile */
 				foreach ($submissionFiles as $submissionFile) {
 					if ($submissionFile->getStoredPubId('other::urn')) {
-						$urnTableRows[] = [$submissionFile->getStoredPubId('other::urn'), __('plugins.pubIds.urn.editor.preview.submissionFiles', ['submissionFileLabel' => $submissionFile->getLocalizedData('name')])];
+						$urnTableRows[] = [htmlspecialchars($submissionFile->getStoredPubId('other::urn')), __('plugins.pubIds.urn.editor.preview.submissionFiles', ['submissionFileLabel' => htmlspecialchars($submissionFile->getLocalizedData('name'))])];
 					} else {
-						$urnTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.urn.editor.preview.submissionFiles', ['submissionFileLabel' => $submissionFile->getLocalizedData('name')])];
+						$urnTableRows[] = [$warningIconHtml . __('submission.status.unassigned'),__('plugins.pubIds.urn.editor.preview.submissionFiles', ['submissionFileLabel' => htmlspecialchars($submissionFile->getLocalizedData('name'))])];
 					}
 				}
 			}
