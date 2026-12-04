@@ -190,20 +190,20 @@ class Thema
         $filename = $this->getFilename($locale ?? Locale::getLocale());
 
         return Cache::remember(
-            'themaSubjects_' . md5($filename),
+            __METHOD__ . self::CACHE_LIFETIME . $filename . filemtime($filename),
             self::CACHE_LIFETIME,
             fn () => $this->parseFile($filename)
         );
     }
 
     /**
-     * Configure a subjects form field for a context that uses Thema. When Thema
-     * is required, free-text entries are disallowed and a note saying so is
-     * added to the field's guidance. The workflow metadata form ($asTooltip)
-     * has its tooltip replaced with the Thema selection guidance plus that note;
-     * the submission wizard presents descriptions rather than tooltips, so it
-     * keeps its own description and only has the note appended to it. Does
-     * nothing when Thema is disabled.
+     * Configure a subjects form field for a context that uses Thema. The field
+     * is given the Thema selection guidance, and when Thema is required,
+     * free-text entries are disallowed and a note saying so is added to that
+     * guidance. The workflow metadata form ($asTooltip) shows the guidance as
+     * its tooltip; the submission wizard presents descriptions rather than
+     * tooltips, so the guidance replaces its description. Does nothing when
+     * Thema is disabled.
      */
     public static function configureSubjectsField(FieldControlledVocab $field, ?Context $context, bool $asTooltip = true): void
     {
@@ -215,10 +215,11 @@ class Thema
         $field->allowCustom = !$required;
 
         $freeTextNote = $required ? __('manager.setup.metadata.subjects.thema.freeTextNotAllowed') : null;
+        $guidance = implode(' ', array_filter([__('manager.setup.metadata.subjects.thema.tooltip'), $freeTextNote]));
         if ($asTooltip) {
-            $field->tooltip = implode(' ', array_filter([__('manager.setup.metadata.subjects.thema.tooltip'), $freeTextNote]));
-        } elseif ($freeTextNote) {
-            $field->description = implode(' ', array_filter([$field->description, $freeTextNote]));
+            $field->tooltip = $guidance;
+        } else {
+            $field->description = $guidance;
         }
     }
 
@@ -232,7 +233,7 @@ class Thema
         $filename = $this->getFilename($locale ?? Locale::getLocale());
 
         return Cache::remember(
-            'themaVersion_' . md5($filename),
+            __METHOD__ . self::CACHE_LIFETIME . $filename . filemtime($filename),
             self::CACHE_LIFETIME,
             fn () => $this->parseVersion($filename)
         );
@@ -262,11 +263,11 @@ class Thema
             ];
             if ($term === '') {
                 $otherMatches[] = $entry;
-            } elseif (strcasecmp($code, $term) === 0) {
+            } elseif (mb_strtolower($code) === mb_strtolower($term)) {
                 $exactMatches[] = $entry;
-            } elseif (stripos($code, $term) === 0) {
+            } elseif (mb_stripos($code, $term) === 0) {
                 $prefixMatches[] = $entry;
-            } elseif (stripos($description, $term) !== false || stripos($code, $term) !== false) {
+            } elseif (mb_stripos($description, $term) !== false || mb_stripos($code, $term) !== false) {
                 $otherMatches[] = $entry;
             }
             if ($term === '' && count($otherMatches) >= $limit) {
