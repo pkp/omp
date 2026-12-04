@@ -1,0 +1,188 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/default/ky/>"
+"\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "default.genres.manuscript"
+msgstr "Китептин кол жазмасы"
+
+msgid "default.genres.chapter"
+msgstr "Бөлүмдүн кол жазмасы"
+
+msgid "default.genres.index"
+msgstr "Көрсөткүч"
+
+msgid "default.genres.preface"
+msgstr "Баш сөз"
+
+msgid "default.genres.prospectus"
+msgstr "Проспект"
+
+msgid "default.genres.figure"
+msgstr "Сүрөт"
+
+msgid "default.genres.photo"
+msgstr "Фото"
+
+msgid "default.genres.illustration"
+msgstr "Иллюстрация"
+
+msgid "default.genres.other"
+msgstr "Башка"
+
+msgid "default.groups.plural.manager"
+msgstr "Басма менеджерлери"
+
+msgid "default.groups.abbrev.manager"
+msgstr "БМ"
+
+msgid "default.groups.name.editor"
+msgstr "Басма редактору"
+
+msgid "default.groups.abbrev.sectionEditor"
+msgstr "СР"
+
+msgid "default.groups.plural.subscriptionManager"
+msgstr "Жазылуу менеджерлери"
+
+msgid "default.groups.abbrev.chapterAuthor"
+msgstr "БА"
+
+msgid "default.groups.name.volumeEditor"
+msgstr "Томдун редактору"
+
+msgid "default.contextSettings.checklist"
+msgstr ""
+"<p>Бардык материалдар төмөнкү талаптарга жооп бериши керек.</p><ul><li>Бул "
+"материал <a href=\"{$submissionGuidelinesUrl}\">Авторлор үчүн көрсөтмөлөрдө</"
+"a> көрсөтүлгөн талаптарга жооп берет.</li><li>Бул материал мурда жарыяланган "
+"эмес жана башка басмада каралып жаткан жок.</li><li>Бардык адабияттар "
+"тактыгы жана толуктугу боюнча текшерилген.</li><li>Бардык таблицалар жана "
+"сүрөттөр номерленген жана белгиленген.</li><li>Бул материал менен кошо "
+"берилген бардык сүрөттөрдү, маалымат топтомдорун жана башка материалдарды "
+"жарыялоого уруксат алынган.</li></ul>"
+
+msgid "default.contextSettings.privacyStatement"
+msgstr ""
+"<p>Бул басманын сайтына киргизилген аттар жана электрондук почта даректери "
+"ушул басманын белгиленген максаттары үчүн гана колдонулат жана башка эч "
+"кандай максатта же башка тараптарга берилбейт.</p>"
+
+msgid "default.contextSettings.forAuthors"
+msgstr ""
+"Бул басмага материал жөнөтүүгө кызыгып жатасызбы? Басманын бөлүм саясаттары "
+"үчүн <a href=\"{$indexUrl}/{$contextPath}/about\">Басма жөнүндө</a> барагын "
+"жана <a href=\"{$indexUrl}/{$contextPath}/about/submissions#"
+"authorGuidelines\">Авторлор үчүн көрсөтмөлөрдү</a> карап чыгууну "
+"сунуштайбыз. Авторлор материал жөнөтүүдөн мурун басмага <a href=\""
+"{$indexUrl}/{$contextPath}/user/register\">катталышы</a> керек, же мурунтан "
+"катталган болсо, жөн гана <a href=\"{$indexUrl}/index/login\">кирип</a>, 5 "
+"кадамдан турган процессти баштай алышат."
+
+msgid "default.groups.name.externalReviewer"
+msgstr "Тышкы рецензент"
+
+msgid "default.groups.abbrev.externalReviewer"
+msgstr "ТР"
+
+msgid "default.genres.appendix"
+msgstr "Тиркеме"
+
+msgid "default.genres.bibliography"
+msgstr "Библиография"
+
+msgid "default.genres.glossary"
+msgstr "Глоссарий"
+
+msgid "default.genres.table"
+msgstr "Таблица"
+
+msgid "default.groups.name.manager"
+msgstr "Басма менеджери"
+
+msgid "default.groups.plural.editor"
+msgstr "Басма редакторлору"
+
+msgid "default.groups.abbrev.editor"
+msgstr "БР"
+
+msgid "default.groups.name.sectionEditor"
+msgstr "Серия редактору"
+
+msgid "default.groups.plural.sectionEditor"
+msgstr "Серия редакторлору"
+
+msgid "default.groups.name.subscriptionManager"
+msgstr "Жазылуу менеджери"
+
+msgid "default.groups.abbrev.subscriptionManager"
+msgstr "ЖМ"
+
+msgid "default.groups.name.chapterAuthor"
+msgstr "Бөлүмдүн автору"
+
+msgid "default.groups.plural.chapterAuthor"
+msgstr "Бөлүмдүн авторлору"
+
+msgid "default.groups.plural.volumeEditor"
+msgstr "Томдун редакторлору"
+
+msgid "default.groups.abbrev.volumeEditor"
+msgstr "ТР"
+
+msgid "default.contextSettings.authorGuidelines"
+msgstr ""
+"<p>Авторлор бул басмага материал жөнөтүүгө чакырылат. Ылайыктуу деп "
+"эсептелген материалдар кабыл алуу же четке кагуу чечими чыгарылганга чейин "
+"рецензияга жөнөтүлөт.</p><p>Материал жөнөтүүдөн мурун авторлор материал "
+"менен кошо берилген сүрөттөр, документтер жана маалымат топтомдору сыяктуу "
+"бардык материалдарды жарыялоого уруксат алууга жоопкерчилик тартышат. "
+"Материалда көрсөтүлгөн бардык авторлор автор катары көрсөтүлүүгө макул "
+"болушу керек. Зарыл болгон учурда изилдөө изилдөө жүргүзүлгөн өлкөнүн "
+"мыйзамдык талаптарына ылайык тиешелүү этика комитети тарабынан бекитилиши "
+"керек.</p><p>Эгер материал сапаттын минималдуу стандарттарына жооп бербесе, "
+"редактор аны рецензиясыз четке кагышы мүмкүн. Жөнөтүүдөн мурун китептин "
+"тематикасы жана түзүмү туура уюштурулуп, так баяндалганын текшериңиз. Аталыш "
+"кыска, ал эми аннотация өз алдынча түшүнүктүү болушу керек. Бул "
+"рецензенттердин китепти рецензиялоого макул болуу ыктымалдыгын жогорулатат. "
+"Материалыңыз бул стандартка жооп берерине ынангандан кийин, аны даярдоо үчүн "
+"төмөнкү текшерүү тизмесин аткарыңыз.</p>"
+
+msgid "default.contextSettings.openAccessPolicy"
+msgstr ""
+"Бул басма изилдөөлөрдү коомчулукка акысыз жеткиликтүү кылуу билимдин "
+"дүйнөлүк алмашуусун колдойт деген принципке таянып, өз мазмунуна дароо ачык "
+"жеткиликтүүлүктү камсыз кылат."
+
+msgid "default.contextSettings.forReaders"
+msgstr ""
+"Окурмандарды бул басманын жарыялоо тууралуу билдирүү кызматына жазылууга "
+"чакырабыз. Ал үчүн басманын башкы барагынын жогору жагындагы <a href=\""
+"{$indexUrl}/{$contextPath}/user/register\">Катталуу</a> шилтемесин "
+"колдонуңуз. Катталгандан кийин окурман басманын ар бир жаңы монографиясынын "
+"мазмунун электрондук почта аркылуу алып турат. Бул тизме басмага белгилүү "
+"деңгээлдеги колдоого же окурмандарга ээ экенин көрсөтүүгө да мүмкүндүк "
+"берет. Окурмандардын аты жана электрондук почта дареги башка максаттарда "
+"колдонулбай турганына кепилдик берген басманын <a href=\""
+"{$indexUrl}/{$contextPath}/about/submissions#privacyStatement\">Купуялуулук "
+"саясатын</a> караңыз."
+
+msgid "default.contextSettings.forLibrarians"
+msgstr ""
+"Илимий китепканачыларды бул басманы китепканасынын электрондук басмалар "
+"фондуна кошууга чакырабыз. Ошондой эле бул ачык булактуу жарыялоо системасы "
+"китепканаларга өз окутуучулары редакциялаган басмалар үчүн жайгаштырууга "
+"ылайыктуу (<a href=\"https://pkp.sfu.ca/omp\">Open Monograph Press</a> "
+"караңыз)."
+
+msgid "default.groups.plural.externalReviewer"
+msgstr "Тышкы рецензенттер"

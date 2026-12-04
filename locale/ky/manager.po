@@ -1,0 +1,1676 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/manager/ky/>"
+"\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "doi.manager.settings.doiSuffixPattern.example"
+msgstr "Мисалы, press%ppub%r 10.1234/pressESPpub100 сыяктуу DOI түзүшү мүмкүн"
+
+msgid "doi.manager.settings.doiSuffixPattern.submissions"
+msgstr "монографиялар үчүн"
+
+msgid "doi.manager.settings.doiSuffixPattern.chapters"
+msgstr "бөлүмдөр үчүн"
+
+msgid "doi.manager.settings.doiSuffixPattern.files"
+msgstr "файлдар үчүн"
+
+msgid "doi.manager.settings.doiPublicationSuffixPatternRequired"
+msgstr "Монографиялар үчүн DOI суффикс үлгүсүн киргизиңиз."
+
+msgid "doi.manager.settings.doiReassign.confirm"
+msgstr "Бардык бар DOI'лерди өчүрүүнү каалайсызбы?"
+
+msgid "doi.editor.doi"
+msgstr "DOI"
+
+msgid "doi.editor.doi.assignDoi"
+msgstr "Ыйгаруу"
+
+msgid "doi.editor.doiObjectTypeChapter"
+msgstr "бөлүм"
+
+msgid "doi.editor.doiObjectTypeSubmissionFile"
+msgstr "файл"
+
+msgid "doi.editor.customSuffixMissing"
+msgstr "Ыңгайлаштырылган суффикс жок болгондуктан, DOI ыйгарууга болбойт."
+
+msgid "doi.editor.missingParts"
+msgstr ""
+"DOI үлгүсүнүн бир же бир нече бөлүгүндө маалымат жок болгондуктан, DOI түзө "
+"албайсыз."
+
+msgid "doi.editor.patternNotResolved"
+msgstr "DOI чечилбеген үлгүнү камтыгандыктан, аны ыйгарууга болбойт."
+
+msgid "doi.editor.assigned"
+msgstr "DOI бул {$pubObjectType} үчүн ыйгарылды."
+
+msgid "doi.editor.clearObjectsDoi"
+msgstr "Тазалоо"
+
+msgid "doi.editor.clearObjectsDoi.confirm"
+msgstr "Бар DOI'ди өчүрүүнү каалайсызбы?"
+
+msgid "doi.editor.assignDoi"
+msgstr "{$pubId} DOI'ин бул {$pubObjectType} үчүн ыйгаруу"
+
+msgid "doi.editor.assignDoi.emptySuffix"
+msgstr "Ыңгайлаштырылган суффикс жок болгондуктан, DOI ыйгарууга болбойт."
+
+msgid "doi.editor.assignDoi.assigned"
+msgstr "{$pubId} DOI'и ыйгарылды."
+
+msgid "doi.editor.missingPrefix"
+msgstr "DOI {$doiPrefix} менен башталышы керек."
+
+msgid "doi.editor.preview.publication"
+msgstr "Бул басылманын DOI'и {$doi} болот."
+
+msgid "doi.editor.preview.publication.none"
+msgstr "Бул басылмага DOI ыйгарылган эмес."
+
+msgid "doi.editor.preview.chapters"
+msgstr "Бөлүм: {$title}"
+
+msgid "doi.editor.preview.publicationFormats"
+msgstr "Жарыялоо форматы: {$title}"
+
+msgid "doi.editor.preview.files"
+msgstr "Файл: {$title}"
+
+msgid "doi.manager.submissionDois"
+msgstr "Монографиялардын DOI'лери"
+
+msgid "manager.institutions.noContext"
+msgstr "Бул мекеменин басмасы табылган жок."
+
+msgid "manager.manageEmails.description"
+msgstr "Бул басмадан жөнөтүлүүчү каттардагы билдирүүлөрдү түзөтүү."
+
+msgid "mailable.decision.sendInternalReview.notifyAuthor.name"
+msgstr "Ички рецензияга жөнөтүлдү"
+
+msgid "mailable.indexRequest.name"
+msgstr "Көрсөткүч суралды"
+
+msgid "mailable.indexComplete.name"
+msgstr "Көрсөткүч даяр"
+
+msgid "mailable.layoutComplete.name"
+msgstr "Жарыялоо файлдары даяр"
+
+msgid "mailable.publicationVersionNotify.name"
+msgstr "Жаңы версия түзүлдү"
+
+msgid "mailable.publicationVersionNotify.description"
+msgstr ""
+"Бул кат материалдын жаңы версиясы түзүлгөндө дайындалган редакторлорго "
+"автоматтык түрдө билдирет."
+
+msgid "mailable.submissionNeedsEditor.description"
+msgstr ""
+"Бул кат жаңы материал жөнөтүлүп, бир да редактор дайындалбаганда басма "
+"менеджерлерине жөнөтүлөт."
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr ""
+"Кааласаңыз, редакциялык курам колдонуучулардын катталуусунун негизинде, "
+"баштоо жана аяктоо күндөрүн кошуп, автоматтык түрдө түзүлүшү мүмкүн. Ошондой "
+"эле Жөндөөлөр > Басма > Титулдук барак бөлүмүн караңыз."
+
+msgid "manager.series.open"
+msgstr "Ачык кабыл алуу"
+
+msgid "manager.language.confirmDefaultSettingsOverwrite"
+msgstr "Бул бул тил үчүн басманын тилге тиешелүү бардык жөндөөлөрүн алмаштырат"
+
+msgid "manager.languages.noneAvailable"
+msgstr ""
+"Тилекке каршы, кошумча тилдер жок. Бул басмада кошумча тилдерди колдонууну "
+"кааласаңыз, сайттын администраторуна кайрылыңыз."
+
+msgid "manager.series.form.assignEditors.description"
+msgstr ""
+"Бул сериядагы бардык жаңы материалдарга автоматтык түрдө дайындала турган "
+"редакция колдонуучуларын тандаңыз."
+
+msgid "manager.series.submissionsToThisSection"
+msgstr "Бул серияга жөнөтүлгөн материалдар"
+
+msgid "manager.series.policy"
+msgstr "Сериянын сыпаттамасы"
+
+msgid "manager.series.seriesEditorInstructions"
+msgstr ""
+"Жеткиликтүү серия редакторлорунун ичинен бул серияга серия редакторун "
+"кошуңуз. Кошулгандан кийин серия редактору бул сериядагы материалдардын "
+"РЕЦЕНЗИЯСЫН (рецензиялоо) жана/же ТҮЗӨТҮҮСҮН (адабий редакциялоо, макеттөө "
+"жана корректура) көзөмөлдөй турганын белгилеңиз. Серия редакторлору Басманы "
+"башкаруудагы Ролдор бөлүмүндөгү <a href=\"{$seriesEditorsUrl}\">Серия "
+"редакторлору</a> шилтемеси аркылуу түзүлөт."
+
+msgid "manager.sections.alertDelete"
+msgstr ""
+"Бул серияны өчүрүүдөн мурун ага байланышкан материалдарды башка серияларга "
+"көчүрүшүңүз керек."
+
+msgid "manager.settings.pressSettings"
+msgstr "Басманын жөндөөлөрү"
+
+msgid "manager.settings.publisher.identity"
+msgstr "Басмакананын идентификациясы"
+
+msgid "manager.settings.publisher.identity.description"
+msgstr ""
+"Бул талаалар жарактуу <a href=\"https://en.wikipedia.org/wiki/"
+"ONIX_for_Books\">ONIX метаберилиштерин</a> жарыялоо үчүн талап кылынат."
+
+msgid "manager.settings.publisher"
+msgstr "Басмакананын аталышы"
+
+msgid "manager.settings.publisherCode"
+msgstr "Басмакананын коду"
+
+msgid "manager.settings.publisherCodeType.invalid"
+msgstr "Бул жарактуу басмакана кодунун түрү эмес."
+
+msgid "manager.statistics.reports.defaultReport.monographAbstract"
+msgstr "Монография аннотациясынын барагын көрүү"
+
+msgid "manager.tools.importExport"
+msgstr ""
+"Маалыматтарды импорттоо жана экспорттоо үчүн бардык куралдар (басмалар, "
+"монографиялар, колдонуучулар)"
+
+msgid "manager.tools.statistics"
+msgstr ""
+"Колдонуу статистикасы боюнча отчеттор түзүүчү куралдар (каталогдун башкы "
+"барагын көрүү, монография аннотациясынын барагын көрүү, монография файлдарын "
+"жүктөп алуу)"
+
+msgid "manager.people.confirmRemove"
+msgstr ""
+"Бул колдонуучуну бул басмадан чыгарасызбы? Бул аракет колдонуучуну ушул "
+"басмадагы бардык ролдордон чыгарат."
+
+msgid "manager.people.mergeUsers.from.description"
+msgstr ""
+"Башка колдонуучу каттоосуна бириктирүү үчүн колдонуучуну тандаңыз (мисалы, "
+"бир адамдын эки каттоосу болгондо). Биринчи тандалган каттоо өчүрүлөт, анын "
+"материалдары, дайындоолору ж.б. экинчи каттоого өткөрүлөт."
+
+msgid "manager.people.syncUserDescription"
+msgstr ""
+"Каттоону шайкештештирүү көрсөтүлгөн басмадагы көрсөтүлгөн ролго катталган "
+"бардык колдонуучуларды ушул басмадагы ошол эле ролго каттайт. Бул функция "
+"колдонуучулардын жалпы тобун (мисалы, рецензенттерди) басмалардын ортосунда "
+"шайкештештирүүгө мүмкүндүк берет."
+
+msgid "manager.people.noAdministrativeRights"
+msgstr ""
+"Тилекке каршы, бул колдонуучуга карата администратордук укуктарыңыз жок. "
+"Мунун себеби мындай болушу мүмкүн:\n"
+"<ul>\n"
+"<li>Колдонуучу сайттын администратору</li>\n"
+"<li>Колдонуучу сиз башкарбаган басмаларда активдүү</li>\n"
+"</ul>\n"
+"Бул тапшырманы сайттын администратору аткарышы керек.\n"
+"\t"
+
+msgid "user.authorization.pluginLevel"
+msgstr "Бул плагинди башкаруу үчүн укуктарыңыз жетишсиз."
+
+msgid "manager.setup.addAboutItem"
+msgstr "\"Жөнүндө\" элементин кошуу"
+
+msgid "manager.setup.addItemtoAboutPress"
+msgstr "\"Басма жөнүндө\" бөлүмүндө көрүнө турган элемент кошуу"
+
+msgid "manager.setup.announcementsDescription"
+msgstr ""
+"Окурмандарга басманын жаңылыктары жана иш-чаралары тууралуу маалымат берүү "
+"үчүн жарыялар жарыяланышы мүмкүн. Жарыяланган жарыялар Жарыялар барагында "
+"көрүнөт."
+
+msgid "manager.setup.contextAbout.description"
+msgstr ""
+"Окурмандарды, авторлорду же рецензенттерди кызыктырышы мүмкүн болгон "
+"басмаңыз тууралуу маалыматты кошуңуз. Буга ачык жеткиликтүүлүк саясатыңыз, "
+"басманын максаты жана тематикасы, демөөрчүлүк тууралуу маалымат жана "
+"басманын тарыхы кириши мүмкүн."
+
+msgid "manager.setup.copyeditInstructionsDescription"
+msgstr ""
+"Адабий редакциялоо боюнча көрсөтмөлөр Материалды түзөтүү этабында адабий "
+"редакторлорго, авторлорго жана бөлүм редакторлоруна жеткиликтүү болот. "
+"Төмөндө HTML форматындагы демейки көрсөтмөлөр топтому берилген, аны басма "
+"менеджери каалаган убакта (HTML же жөнөкөй текст түрүндө) өзгөртүп же "
+"алмаштыра алат."
+
+msgid "manager.setup.customTagsDescription"
+msgstr ""
+"Ар бир барактын баш бөлүгүнө кошула турган ыңгайлаштырылган HTML баш тегдери "
+"(мисалы, META тегдери)."
+
+msgid "manager.setup.disableUserRegistration"
+msgstr ""
+"Бардык колдонуучу каттоолорун басма менеджери каттайт. Редакторлор же бөлүм "
+"редакторлору рецензенттер үчүн каттоо түзө алышат."
+
+msgid "manager.setup.disciplineExamples"
+msgstr ""
+"(Мисалы, Тарых; Билим берүү; Социология; Психология; Маданият таануу; Укук)"
+
+msgid "doi.manager.settings.doiSuffixLegacy"
+msgstr ""
+"Демейки үлгүлөрдү колдонуу.<br />Монографиялар үчүн %p.%m<br />Бөлүмдөр үчүн "
+"%p.%m.c%c<br />Жарыялоо форматтары үчүн %p.%m.%f<br />Файлдар үчүн "
+"%p.%m.%f.%s."
+
+msgid "manager.setup.emailBounceAddress.description"
+msgstr "Жеткирилбеген бардык каттар бул дарекке ката билдирүүсүн жөнөтөт."
+
+msgid "manager.setup.emailBounceAddress.disabled"
+msgstr ""
+"Жеткирилбеген каттарды кайтаруу дарегине жөнөтүү үчүн сайттын администратору "
+"сайттын конфигурация файлында <code>allow_envelope_sender</code> параметрин "
+"иштетиши керек. OMP документациясында көрсөтүлгөндөй, серверди жөндөө талап "
+"кылынышы мүмкүн."
+
+msgid "manager.setup.enableAnnouncements.description"
+msgstr ""
+"Окурмандарга жаңылыктар жана иш-чаралар тууралуу маалымат берүү үчүн "
+"жарыялар жарыяланышы мүмкүн. Жарыяланган жарыялар Жарыялар барагында көрүнөт."
+
+msgid "manager.setup.enablePublicGalleyId"
+msgstr ""
+"Жарыяланган элементтердин жарыялоо файлдарын (мисалы, HTML же PDF файлдары) "
+"аныктоо үчүн ыңгайлаштырылган идентификаторлор колдонулат."
+
+msgid "manager.setup.focusAndScope.description"
+msgstr ""
+"Авторлорго, окурмандарга жана китепканачыларга басма жарыялай турган "
+"монографиялардын жана башка материалдардын чөйрөсүн сүрөттөңүз."
+
+msgid "manager.setup.forAuthorsToIndexTheirWorkDescription"
+msgstr ""
+"OMP <a href=\"https://www.openarchives.org\" target=\"_blank\">Open Archives "
+"Initiative</a> метаберилиштерди чогултуу протоколун колдонот, бул "
+"электрондук изилдөө ресурстарына дүйнөлүк масштабда жакшы индекстелген "
+"жеткиликтүүлүктү камсыз кылуунун өнүгүп жаткан стандарты. Авторлор өз "
+"материалдарынын метаберилиштерин берүү үчүн ушуга окшош үлгүнү колдонушат. "
+"Басма менеджери индекстөө үчүн категорияларды тандап, авторлорго өз иштерин "
+"индекстөөгө жардам берүү үчүн тиешелүү мисалдарды көрсөтүшү керек; терминдер "
+"үтүрлүү чекит менен бөлүнөт (мисалы, термин1; термин2). Жазуулар \"Мис.,\" "
+"же \"Мисалы,\" деген сөздөр менен мисал катары берилиши керек."
+
+msgid "manager.setup.form.contactEmailRequired"
+msgstr "Негизги байланыштын электрондук почтасы талап кылынат."
+
+msgid "manager.setup.form.contactNameRequired"
+msgstr "Негизги байланыштын аты талап кылынат."
+
+msgid "manager.setup.form.numReviewersPerSubmission"
+msgstr "Бир материалга рецензенттердин саны талап кылынат."
+
+msgid "manager.setup.form.supportNameRequired"
+msgstr "Колдоо кызматынын аты талап кылынат."
+
+msgid "manager.setup.gettingDownTheDetails"
+msgstr "1-кадам. Деталдарды аныктоо"
+
+msgid "manager.setup.guidelines"
+msgstr "Көрсөтмөлөр"
+
+msgid "manager.setup.identity"
+msgstr "Басманын идентификациясы"
+
+msgid "manager.setup.information.description"
+msgstr ""
+"Китепканачылар, келечектеги авторлор жана окурмандар үчүн басманын кыскача "
+"сыпаттамалары. Алар Маалымат блогу кошулганда сайттын каптал панелинде "
+"көрсөтүлөт."
+
+msgid "manager.setup.itemsPerPage.description"
+msgstr ""
+"Тизмеде кийинки элементтерди башка баракта көрсөтүүдөн мурун көрсөтүлө "
+"турган элементтердин (мисалы, материалдар, колдонуучулар же редакциялык "
+"дайындоолор) санын чектеңиз."
+
+msgid "manager.setup.layoutInstructionsDescription"
+msgstr ""
+"Басмадагы жарыялоо элементтерин форматтоо үчүн макеттөө боюнча көрсөтмөлөрдү "
+"даярдап, төмөндө HTML же жөнөкөй текст түрүндө киргизсе болот. Алар ар бир "
+"материалдын Түзөтүү барагында макет редакторуна жана бөлүм редакторуна "
+"жеткиликтүү болот. (Ар бир басма өзүнүн файл форматтарын, библиографиялык "
+"стандарттарын, стилдер таблицаларын ж.б. колдонушу мүмкүн болгондуктан, "
+"демейки көрсөтмөлөр топтому берилбейт.)"
+
+msgid "manager.setup.layoutTemplatesDescription"
+msgstr ""
+"Басмада жарыяланган ар бир стандарттык формат (мисалы, монография, китепке "
+"рецензия ж.б.) үчүн Макеттөөдө көрүнө турган үлгүлөрдү каалаган файл "
+"форматында (мисалы, pdf, doc ж.б.) жүктөсө болот; аларга макет редакторлору "
+"жана корректорлор үчүн көрсөтмө катары шрифт, өлчөм, талаалар ж.б. "
+"көрсөтүлгөн эскертүүлөр кошулат."
+
+msgid "manager.setup.notifyAllAuthorsOnDecision"
+msgstr ""
+"Авторго билдирүү катын колдонууда, бир нече автору бар материалдар үчүн "
+"материалды жөнөткөн колдонуучуну гана эмес, бардык авторлоштордун "
+"электрондук почта даректерин кошуу."
+
+msgid "manager.setup.numPageLinks.description"
+msgstr ""
+"Тизмедеги кийинки барактарга көрсөтүлө турган шилтемелердин санын чектеңиз."
+
+msgid "manager.setup.onlineAccessManagement"
+msgstr "Басманын мазмунуна жеткиликтүүлүк"
+
+msgid "manager.setup.policies.description"
+msgstr ""
+"Тематика, рецензиялоо, бөлүмдөр, купуялуулук, коопсуздук жана кошумча "
+"\"жөнүндө\" элементтери."
+
+msgid "manager.setup.appearanceDescription"
+msgstr ""
+"Бул барактан басманын тышкы көрүнүшүнүн ар кандай компоненттерин, анын "
+"ичинде баш жана төмөнкү бөлүктөрүн, басманын стилин жана темасын, ошондой "
+"эле маалымат тизмелеринин колдонуучуларга кантип көрсөтүлөрүн жөндөсө болот."
+
+msgid "manager.setup.aboutPress.description"
+msgstr ""
+"Окурмандарды, авторлорду же рецензенттерди кызыктырышы мүмкүн болгон "
+"басмаңыз тууралуу маалыматты кошуңуз. Буга ачык жеткиликтүүлүк саясатыңыз, "
+"басманын максаты жана тематикасы, автордук укук жөнүндө эскертүү, "
+"демөөрчүлүк тууралуу маалымат, басманын тарыхы жана купуялуулук саясаты "
+"кириши мүмкүн."
+
+msgid "manager.setup.pressHomepageContentDescription"
+msgstr ""
+"Басманын башкы барагы демейки боюнча навигация шилтемелеринен турат. Төмөнкү "
+"параметрлердин бирин же баарын колдонуп, башкы баракка кошумча мазмун кошсо "
+"болот; алар көрсөтүлгөн тартипте көрүнөт."
+
+msgid "manager.setup.pressThumbnail.description"
+msgstr ""
+"Басмалардын тизмелеринде колдонула турган басманын кичине логотиби же сүрөтү."
+
+msgid "manager.setup.proofingInstructionsDescription"
+msgstr ""
+"Корректура боюнча көрсөтмөлөр Материалды түзөтүү этабында корректорлорго, "
+"авторлорго, макет редакторлоруна жана бөлүм редакторлоруна жеткиликтүү "
+"болот. Төмөндө HTML форматындагы демейки көрсөтмөлөр топтому берилген, аны "
+"басма менеджери каалаган убакта (HTML же жөнөкөй текст түрүндө) түзөтүп же "
+"алмаштыра алат."
+
+msgid "manager.setup.proofreading"
+msgstr "Корректорлор"
+
+msgid "manager.setup.provideRefLinkInstructions"
+msgstr "Макет редакторлоруна көрсөтмөлөрдү берүү."
+
+msgid "manager.setup.publicationScheduleDescription"
+msgstr ""
+"Басманын элементтери өзүнүн мазмуну бар монографиянын бөлүгү катары чогуу "
+"жарыяланышы мүмкүн. Же болбосо, жеке элементтерди \"учурдагы\" томдун "
+"мазмунуна кошуу менен даяр болору менен жарыялоого болот. \"Басма жөнүндө\" "
+"бөлүмүндө окурмандарга бул басма колдоно турган система жана анын күтүлгөн "
+"жарыялоо мезгилдүүлүгү тууралуу маалымат бериңиз."
+
+msgid "manager.setup.reviewGuidelinesDescription"
+msgstr ""
+"Тышкы рецензенттерге материалдын басмада жарыялоого ылайыктуулугун баалоо "
+"критерийлерин бериңиз; ага натыйжалуу жана пайдалуу рецензия даярдоо боюнча "
+"көрсөтмөлөр кириши мүмкүн. Рецензенттер автор жана редактор үчүн "
+"комментарийлерди, ошондой эле редактор үчүн гана өзүнчө комментарийлерди "
+"бере алышат."
+
+msgid "manager.setup.reviewOptions.automatedReminders"
+msgstr "Автоматтык эскертүү каттары"
+
+msgid "manager.setup.reviewOptions.onQuality"
+msgstr ""
+"Ар бир рецензиядан кийин редакторлор рецензенттерди беш баллдык сапат "
+"шкаласы боюнча баалашат."
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess.description"
+msgstr ""
+"Рецензенттер материалды рецензиялоого макул болгондон кийин гана анын "
+"файлына жеткиликтүү болушат."
+
+msgid "manager.setup.searchDescription.description"
+msgstr ""
+"Издөө системалары басманы издөө натыйжаларында көрсөткөндө чагылдыра ала "
+"турган басманын кыскача сыпаттамасын (50-300 символ) бериңиз."
+
+msgid "manager.setup.sectionsAndSectionEditors"
+msgstr "Бөлүмдөр жана бөлүм редакторлору"
+
+msgid "manager.setup.securitySettings"
+msgstr "Жеткиликтүүлүк жана коопсуздук жөндөөлөрү"
+
+msgid "manager.setup.securitySettings.note"
+msgstr ""
+"Коопсуздукка жана жеткиликтүүлүккө байланышкан башка параметрлерди <a href=\""
+"{$accessAndSecurityUrl}\" target=\"_blank\" class=\"action\">Жеткиликтүүлүк "
+"жана коопсуздук</a> барагынан жөндөсө болот."
+
+msgid "manager.setup.subjectExamples"
+msgstr "(Мисалы, Фотосинтез; Кара тешиктер; Төрт түс маселеси; Байес теориясы)"
+
+msgid "manager.setup.submissionGuidelines"
+msgstr "Материал жөнөтүү боюнча көрсөтмөлөр"
+
+msgid "manager.setup.submissions.description"
+msgstr ""
+"Авторлор үчүн көрсөтмөлөр, автордук укук жана индекстөө (каттоону кошо)."
+
+msgid "manager.setup.typeProvideExamples"
+msgstr ""
+"Бул тармак үчүн тиешелүү изилдөө түрлөрүнүн, ыкмаларынын жана мамилелеринин "
+"мисалдарын бериңиз"
+
+msgid "manager.setup.useEditorialReviewBoard"
+msgstr "Басма редакциялык/рецензиялык кеңешти колдонот."
+
+msgid "manager.setup.useStyleSheet"
+msgstr "Басманын стилдер таблицасы"
+
+msgid "manager.setup.useLayoutEditors"
+msgstr ""
+"Электрондук жарыялоо үчүн HTML, PDF ж.б. файлдарды даярдоого макет редактору "
+"дайындалат."
+
+msgid "manager.setup.useProofreaders"
+msgstr ""
+"Жарыялоодон мурун жарыялоо файлдарын (авторлор менен бирге) текшерүү үчүн "
+"корректор дайындалат."
+
+msgid "manager.setup.publicationFormat.codeRequired"
+msgstr "Форматты тандоо керек."
+
+msgid "manager.setup.publicationFormat.inUse"
+msgstr ""
+"Бул жарыялоо форматы басмаңыздагы монография тарабынан колдонулуп "
+"жаткандыктан, аны өчүрүүгө болбойт."
+
+msgid "manager.setup.genresDescription"
+msgstr ""
+"Бул жанрлар файлдарды атоо үчүн колдонулат жана файлдарды жүктөөдө ачылуучу "
+"менюда көрсөтүлөт. ## белгиси коюлган жанрлар колдонуучуга файлды бүтүндөй "
+"китеп 99Z же номери боюнча белгилүү бир бөлүм (мисалы, 02) менен "
+"байланыштырууга мүмкүндүк берет."
+
+msgid "manager.setup.disableSubmissions.description"
+msgstr ""
+"Колдонуучуларга басмага жаңы макала жөнөтүүгө жол бербөө. Материал кабыл "
+"алууну басманын айрым сериялары үчүн <a href=\"{$url}\">басманын сериялары</"
+"a> жөндөөлөр барагынан өчүрсө болот."
+
+msgid "manager.setup.prospectusDescription"
+msgstr ""
+"Проспект боюнча колдонмо басма даярдаган документ болуп, авторго жөнөтүлгөн "
+"материалдарды басма материалдын баалуулугун аныктай ала тургандай кылып "
+"сүрөттөөгө жардам берет. Проспект көптөгөн нерселерди камтышы мүмкүн: "
+"маркетингдик потенциалдан теориялык баалуулукка чейин; кандай болгон күндө "
+"да басма өзүнүн жарыялоо пландарына шайкеш келген проспект колдонмосун "
+"түзүшү керек."
+
+msgid "manager.setup.issnDescription"
+msgstr ""
+"ISSN (Эл аралык стандарттык сериялык номер) электрондук сериялык "
+"басылмаларды кошо мезгилдүү басылмаларды аныктоочу сегиз орундуу номер. "
+"Номерди <a href=\"https://www.issn.org\" target=\"_blank\">ISSN эл аралык "
+"борборунан</a> алууга болот."
+
+msgid "manager.setup.categories.description"
+msgstr ""
+"Басылмаларыңызды уюштурууга жардам берүү үчүн категориялардын тизмесин түзө "
+"аласыз. Категориялар китептердин тематикасы боюнча топтору, мисалы Экономика;"
+" Адабият; Поэзия ж.б. Категориялар \"негизги\" категориялардын ичине "
+"жайгаштырылышы мүмкүн: мисалы, Экономика негизги категориясы Микроэкономика "
+"жана Макроэкономика категорияларын камтышы мүмкүн. Конокторлор басманы "
+"категориялар боюнча издеп, карап чыга алышат."
+
+msgid "manager.files.note"
+msgstr ""
+"Эскертүү: Файл браузери басмага тиешелүү файлдарды жана каталогдорду түздөн-"
+"түз көрүүгө жана башкарууга мүмкүндүк берген кеңейтилген функция."
+
+msgid "manager.setup.copyrightNotice.sample"
+msgstr ""
+"<h3>Сунушталган Creative Commons автордук укук эскертүүлөрү</h3>\n"
+"<h4>Ачык жеткиликтүүлүктү сунуштаган басмалар үчүн сунушталган саясат</h4>\n"
+"Бул басмада жарыяланган авторлор төмөнкү шарттарга макул болушат:\n"
+"<ol type=\"a\">\n"
+"<li>Авторлор автордук укукту сактап калышат жана басмага биринчи жарыялоо "
+"укугун беришет, ошол эле учурда эмгек <a target=\"_blank\" href=\"https"
+"://creativecommons.org/licenses/by/3.0\">Creative Commons Attribution "
+"лицензиясы</a> боюнча лицензияланат; бул лицензия башкаларга эмгектин "
+"авторлугун жана анын бул басмада алгач жарыяланганын көрсөтүү менен аны "
+"жайылтууга мүмкүндүк берет.</li>\n"
+"<li>Авторлор басма жарыялаган эмгектин версиясын эксклюзивдүү эмес таратуу "
+"үчүн (мисалы, аны институционалдык репозиторийге жайгаштыруу же китепте "
+"жарыялоо) анын бул басмада алгач жарыяланганын көрсөтүү менен өзүнчө кошумча "
+"келишимдерди түзө алышат.</li>\n"
+"<li>Авторлорго өз эмгектерин материал жөнөтүүгө чейин жана жөнөтүү "
+"процессинде онлайн жайгаштырууга (мисалы, институционалдык репозиторийлерде "
+"же өз сайтында) уруксат берилет жана бул кубатталат, анткени бул натыйжалуу "
+"пикир алмашууга, ошондой эле жарыяланган эмгекке эртерээк жана көбүрөөк "
+"шилтеме берилишине алып келиши мүмкүн (<a target=\"_blank\" href=\"https"
+"://web-archive.southampton.ac.uk/opcit.eprints.org/oacitation-biblio.html\""
+">Ачык жеткиликтүүлүктүн таасири</a> караңыз).</li>\n"
+"</ol>\n"
+"\n"
+"<h4>Кечиктирилген ачык жеткиликтүүлүктү сунуштаган басмалар үчүн сунушталган "
+"саясат</h4>\n"
+"Бул басмада жарыяланган авторлор төмөнкү шарттарга макул болушат:\n"
+"<ol type=\"a\">\n"
+"<li>Авторлор автордук укукту сактап калышат жана басмага биринчи жарыялоо "
+"укугун беришет, эмгек жарыялангандан [МӨӨНӨТҮН КӨРСӨТҮҢҮЗ] кийин <a target="
+"\"_blank\" href=\"https://creativecommons.org/licenses/by/3.0\">Creative "
+"Commons Attribution лицензиясы</a> боюнча лицензияланат; бул лицензия "
+"башкаларга эмгектин авторлугун жана анын бул басмада алгач жарыяланганын "
+"көрсөтүү менен аны жайылтууга мүмкүндүк берет.</li>\n"
+"<li>Авторлор басма жарыялаган эмгектин версиясын эксклюзивдүү эмес таратуу "
+"үчүн (мисалы, аны институционалдык репозиторийге жайгаштыруу же китепте "
+"жарыялоо) анын бул басмада алгач жарыяланганын көрсөтүү менен өзүнчө кошумча "
+"келишимдерди түзө алышат.</li>\n"
+"<li>Авторлорго өз эмгектерин материал жөнөтүүгө чейин жана жөнөтүү "
+"процессинде онлайн жайгаштырууга (мисалы, институционалдык репозиторийлерде "
+"же өз сайтында) уруксат берилет жана бул кубатталат, анткени бул натыйжалуу "
+"пикир алмашууга, ошондой эле жарыяланган эмгекке эртерээк жана көбүрөөк "
+"шилтеме берилишине алып келиши мүмкүн (<a target=\"_blank\" href=\"https"
+"://web-archive.southampton.ac.uk/opcit.eprints.org/oacitation-biblio.html\"> "
+"Ачык жеткиликтүүлүктүн таасири</a> караңыз).</li>\n"
+"</ol>"
+
+msgid "manager.setup.referenceLinkingDescription"
+msgstr ""
+"<p>Окурмандарга автор шилтеме берген эмгектердин онлайн версияларын табууга "
+"мүмкүндүк берүү үчүн төмөнкү параметрлер жеткиликтүү.</p>\n"
+"\n"
+"<ol>\n"
+"<li><strong>Окуу куралын кошуу</strong><p>Басма менеджери жарыяланган "
+"элементтерге тиркелген Окуу куралдарына \"Шилтемелерди табуу\" куралын кошо "
+"алат; ал окурмандарга шилтеменин аталышын коюп, андан кийин алдын ала "
+"тандалган илимий маалымат базаларынан шилтеме берилген эмгекти издөөгө "
+"мүмкүндүк берет.</p></li>\n"
+"<li><strong>Адабияттарга шилтемелерди кыстаруу</strong><p>Макет редактору "
+"төмөнкү (түзөтүлүүчү) көрсөтмөлөрдү колдонуп, онлайн табылуучу адабияттарга "
+"шилтеме кошо алат.</p></li>\n"
+"</ol>"
+
+msgid "manager.setup.resetPermissions.description"
+msgstr ""
+"Автордук укук жөнүндө билдирүү жана лицензия маалыматы жарыяланган мазмунга "
+"биротоло тиркелет, бул басма жаңы материалдар үчүн саясатын өзгөрткөн учурда "
+"бул маалыматтардын өзгөрбөшүн камсыз кылат. Жарыяланган мазмунга мурунтан "
+"тиркелген уруксаттар маалыматын баштапкы абалга келтирүү үчүн төмөнкү "
+"баскычты колдонуңуз."
+
+msgid "grid.series.pathExists"
+msgstr "Сериянын мындай жолу мурунтан бар. Уникалдуу жол киргизиңиз."
+
+msgid "manager.navigationMenus.form.navigationMenuItemSeriesMessage"
+msgstr "Бул меню элементи шилтеме бере турган серияны тандаңыз."
+
+msgid "stats.context.tooltip.label"
+msgstr "Басманын статистикасы жөнүндө"
+
+msgid "stats.context.downloadReport.description"
+msgstr ""
+"Төмөнкү параметрлерге дал келген бул басманын колдонуу статистикасы менен "
+"CSV/Excel таблицасын жүктөп алуу."
+
+msgid "stats.publications.downloadReport.downloadSubmissions.description"
+msgstr ""
+"Ар бир монография үчүн аннотацияны көрүүлөрдүн жана файлдарды жүктөп "
+"алуулардын саны."
+
+msgid "stats.publications.none"
+msgstr ""
+"Бул параметрлерге дал келген колдонуу статистикасы бар монографиялар "
+"табылган жок."
+
+msgid "plugins.importexport.common.error.salesRightRequiresTerritory"
+msgstr ""
+"Сатуу укугунун жазуусу өткөрүп жиберилди, анткени ага өлкө да, аймак да "
+"ыйгарылган эмес."
+
+msgid "plugins.importexport.common.error.validation"
+msgstr "Тандалган объекттерди өзгөртүү мүмкүн болгон жок."
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.description"
+msgstr ""
+"Материалды алгандыгын ырастаган каттын көчүрмөсүн бул басманын негизги "
+"байланышына жөнөтүү."
+
+msgid "plugins.importexport.publicationformat.exportFailed"
+msgstr "Процесс жарыялоо форматтарын талдай алган жок"
+
+msgid "emailTemplate.variable.context.contextAcronym"
+msgstr "Басманын кыскартылган аталышы"
+
+msgid "emailTemplate.variable.context.contactEmail"
+msgstr "Басманын негизги байланышынын электрондук почта дареги"
+
+msgid "emailTemplate.variable.site.siteTitle"
+msgstr "Бир нече басма жайгашканда веб-сайттын аталышы"
+
+msgid "mailable.statisticsReportNotify.description"
+msgstr ""
+"Бул кат редакторлорго жана басма менеджерлерине системанын абалы тууралуу "
+"жалпы маалымат берүү үчүн ар айда автоматтык түрдө жөнөтүлөт."
+
+msgid "doi.description"
+msgstr ""
+"Бул плагин OMPте монографияларга, бөлүмдөргө, жарыялоо форматтарына жана "
+"файлдарга санариптик объект идентификаторлорун ыйгарууга мүмкүндүк берет."
+
+msgid "doi.manager.settings.doiPrefixPattern"
+msgstr "DOI префикси милдеттүү жана 10.xxxx түрүндө болушу керек."
+
+msgid "doi.manager.settings.doiSuffixPattern"
+msgstr ""
+"Ар бир жарыялоо түрү үчүн ыңгайлаштырылган суффикс үлгүсүн киргизиңиз. "
+"Ыңгайлаштырылган суффикс үлгүсү суффиксти түзүү үчүн төмөнкү белгилерди "
+"колдоно алат:<br><br> <code>%p</code> Басманын кыскартылган аталышы<br> "
+"<code>%m</code> Монографиянын ID'си<br> <code>%c</code> Бөлүмдүн ID'си<br> "
+"<code>%f</code> Жарыялоо форматынын ID'си<br> <code>%s</code> Файлдын "
+"ID'си<br> <code>%x</code> Ыңгайлаштырылган идентификатор<br><br> "
+"Ыңгайлаштырылган суффикс үлгүлөрү DOI'лерди түзүүдө жана депозитке коюуда "
+"көп учурда көйгөйлөргө алып келерин эске алыңыз. Ыңгайлаштырылган суффикс "
+"үлгүсүн колдонгондо, редакторлор DOI'лерди түзүп, аларды Crossref сыяктуу "
+"каттоо агенттигине депозитке коё алышарын кылдат текшериңиз. "
+
+msgid "doi.manager.settings.doiSuffixPattern.representations"
+msgstr "жарыялоо форматтары үчүн"
+
+msgid "doi.manager.settings.doiChapterSuffixPatternRequired"
+msgstr "Бөлүмдөр үчүн DOI суффикс үлгүсүн киргизиңиз."
+
+msgid "doi.manager.settings.doiRepresentationSuffixPatternRequired"
+msgstr "Жарыялоо форматтары үчүн DOI суффикс үлгүсүн киргизиңиз."
+
+msgid "doi.manager.settings.doiSubmissionFileSuffixPatternRequired"
+msgstr "Файлдар үчүн DOI суффикс үлгүсүн киргизиңиз."
+
+msgid "doi.manager.settings.doiReassign"
+msgstr "DOI'лерди кайра ыйгаруу"
+
+msgid "doi.manager.settings.doiReassign.description"
+msgstr ""
+"DOI конфигурациясын өзгөртсөңүз, мурунтан ыйгарылган DOI'лерге таасир "
+"этпейт. DOI конфигурациясы сакталгандан кийин, жаңы жөндөөлөр бардык бар "
+"объекттерге колдонулушу үчүн бардык бар DOI'лерди тазалоо максатында бул "
+"баскычты колдонуңуз."
+
+msgid "doi.editor.doi.description"
+msgstr "DOI {$prefix} менен башталышы керек."
+
+msgid "doi.editor.doiObjectTypeSubmission"
+msgstr "монография"
+
+msgid "doi.editor.doiObjectTypeRepresentation"
+msgstr "жарыялоо форматы"
+
+msgid "doi.editor.canBeAssigned"
+msgstr ""
+"Сиз көрүп жаткан нерсе DOI'дин алдын ала көрүнүшү. DOI'ди ыйгаруу үчүн "
+"кутучаны белгилеп, форманы сактаңыз."
+
+msgid "doi.editor.doiSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Берилген DOI суффикси башка жарыяланган элемент үчүн колдонулууда. Ар бир "
+"элемент үчүн уникалдуу DOI суффиксин киргизиңиз."
+
+msgid "doi.editor.assignDoi.pattern"
+msgstr "{$pubId} DOI'и чечилбеген үлгүнү камтыгандыктан, аны ыйгарууга болбойт."
+
+msgid "doi.editor.preview.objects"
+msgstr "Элемент"
+
+msgid "mailable.decision.sendInternalReview.notifyAuthor.description"
+msgstr ""
+"Бул кат авторго анын материалы ички рецензиялоо этабына жөнөтүлүп жатканын "
+"билдирет."
+
+msgid "mailable.decision.initialDecline.notifyAuthor.description"
+msgstr ""
+"Бул кат авторго анын материалы басмада жарыялоо талаптарына жооп "
+"бербегендиктен, рецензияга жөнөтүлгөнгө чейин четке кагылганын билдирет."
+
+msgid "manager.series.indexed"
+msgstr "Индекстелген"
+
+msgid "manager.languages.primaryLocaleInstructions"
+msgstr "Бул басманын сайты үчүн демейки тил болот."
+
+msgid "manager.series.form.mustAllowPermission"
+msgstr ""
+"Ар бир серия редакторун дайындоо үчүн жок дегенде бир кутуча белгиленгенин "
+"текшериңиз."
+
+msgid "manager.series.form.reviewFormId"
+msgstr "Жарактуу рецензия формасын тандаганыңызды текшериңиз."
+
+msgid "manager.series.form.deactivateSeries"
+msgstr ""
+"Бул серияны активдүү эмес деп белгилөө жана ага жаңы материал жөнөтүүгө жол "
+"бербөө."
+
+msgid "manager.series.submissionIndexing"
+msgstr "Басманын индексине кошулбайт"
+
+msgid "manager.series.editorRestriction"
+msgstr "Материалдарды редакторлор жана серия редакторлору гана жөнөтө алат."
+
+msgid "manager.series.confirmDelete"
+msgstr "Бул серияны биротоло өчүрүүнү каалайсызбы?"
+
+msgid "manager.series.readingTools"
+msgstr "Окуу куралдары"
+
+msgid "manager.series.submissionReview"
+msgstr "Рецензияланбайт"
+
+msgid "manager.series.abstractsNotRequired"
+msgstr "Аннотация талап кылбоо"
+
+msgid "manager.series.disableComments"
+msgstr "Бул серия үчүн окурмандардын комментарийлерин өчүрүү."
+
+msgid "manager.series.book"
+msgstr "Китеп сериясы"
+
+msgid "manager.series.create"
+msgstr "Серия түзүү"
+
+msgid "manager.series.assigned"
+msgstr "Бул сериянын редакторлору"
+
+msgid "manager.series.hideAbout"
+msgstr "Бул серияны \"Басма жөнүндө\" бөлүмүнөн чыгарып салуу."
+
+msgid "manager.series.unassigned"
+msgstr "Жеткиликтүү серия редакторлору"
+
+msgid "manager.series.form.abbrevRequired"
+msgstr "Серия үчүн кыскартылган аталыш талап кылынат."
+
+msgid "manager.series.form.titleRequired"
+msgstr "Серия үчүн аталыш талап кылынат."
+
+msgid "manager.series.noneCreated"
+msgstr "Бир да серия түзүлгөн жок."
+
+msgid "manager.series.existingUsers"
+msgstr "Бар колдонуучулар"
+
+msgid "manager.series.seriesTitle"
+msgstr "Сериянын аталышы"
+
+msgid "manager.series.restricted"
+msgstr "Авторлорго бул серияга түздөн-түз материал жөнөтүүгө уруксат бербөө."
+
+msgid "manager.payment.generalOptions"
+msgstr "Жалпы параметрлер"
+
+msgid "manager.payment.options.enablePayments"
+msgstr ""
+"Бул басма үчүн төлөмдөр иштетилет. Төлөм жүргүзүү үчүн колдонуучулар "
+"системага кириши керек экенин эске алыңыз."
+
+msgid "manager.payment.success"
+msgstr "Төлөм жөндөөлөрү жаңыртылды."
+
+msgid "manager.settings"
+msgstr "Жөндөөлөр"
+
+msgid "manager.settings.press"
+msgstr "Басма"
+
+msgid "manager.settings.location"
+msgstr "Географиялык жайгашуу"
+
+msgid "manager.settings.publisherCodeType"
+msgstr "Басмакана кодунун түрү"
+
+msgid "manager.settings.distributionDescription"
+msgstr ""
+"Таратуу процессине тиешелүү бардык жөндөөлөр (эскертүү, индекстөө, архивдөө, "
+"төлөм, окуу куралдары)."
+
+msgid "manager.statistics.reports.defaultReport.monographDownloads"
+msgstr "Монография файлдарын жүктөп алуу"
+
+msgid "manager.statistics.reports.defaultReport.monographAbstractAndDownloads"
+msgstr "Монография аннотациясы жана жүктөп алуулар"
+
+msgid "manager.statistics.reports.defaultReport.seriesIndexPageViews"
+msgstr "Сериянын башкы барагын көрүү"
+
+msgid "manager.statistics.reports.defaultReport.pressIndexPageViews"
+msgstr "Басманын башкы барагын көрүү"
+
+msgid "manager.tools"
+msgstr "Куралдар"
+
+msgid "manager.users.availableRoles"
+msgstr "Жеткиликтүү ролдор"
+
+msgid "manager.users.currentRoles"
+msgstr "Учурдагы ролдор"
+
+msgid "manager.users.selectRole"
+msgstr "Ролду тандоо"
+
+msgid "manager.people.allEnrolledUsers"
+msgstr "Бул басмага катталган колдонуучулар"
+
+msgid "manager.people.allPresses"
+msgstr "Бардык басмалар"
+
+msgid "manager.people.allSiteUsers"
+msgstr "Бул сайттын колдонуучусун ушул басмага каттоо"
+
+msgid "manager.people.allUsers"
+msgstr "Бардык катталган колдонуучулар"
+
+msgid "manager.people.enrollExistingUser"
+msgstr "Бар колдонуучуну каттоо"
+
+msgid "manager.people.enrollSyncPress"
+msgstr "Басма менен"
+
+msgid "manager.people.mergeUsers.into.description"
+msgstr ""
+"Мурунку колдонуучунун авторлугу, редакциялык дайындоолору ж.б. өткөрүлө "
+"турган колдонуучуну тандаңыз."
+
+msgid "manager.people.confirmDisable"
+msgstr ""
+"Бул колдонуучуну бөгөттөйсүзбү? Бул колдонуучунун системага кирүүсүнө "
+"тоскоол болот.\n"
+"\n"
+"Каалсаңыз, колдонуучуга каттоосу бөгөттөлүшүнүн себебин көрсөтсөңүз болот."
+
+msgid "manager.system"
+msgstr "Системалык жөндөөлөр"
+
+msgid "manager.system.archiving"
+msgstr "Архивдөө"
+
+msgid "manager.system.reviewForms"
+msgstr "Рецензия формалары"
+
+msgid "manager.system.readingTools"
+msgstr "Окуу куралдары"
+
+msgid "manager.system.payments"
+msgstr "Төлөмдөр"
+
+msgid "manager.pressManagement"
+msgstr "Басманы башкаруу"
+
+msgid "manager.setup"
+msgstr "Жөндөө"
+
+msgid "manager.setup.aboutItemContent"
+msgstr "Мазмун"
+
+msgid "manager.setup.addChecklistItem"
+msgstr "Текшерүү тизмесинин пунктун кошуу"
+
+msgid "manager.setup.addItem"
+msgstr "Элемент кошуу"
+
+msgid "manager.setup.addNavItem"
+msgstr "Элемент кошуу"
+
+msgid "manager.setup.addSponsor"
+msgstr "Демөөрчү уюмду кошуу"
+
+msgid "manager.setup.announcements"
+msgstr "Жарыялар"
+
+msgid "manager.setup.announcements.success"
+msgstr "Жарыялардын жөндөөлөрү жаңыртылды."
+
+msgid "manager.setup.announcementsIntroduction"
+msgstr "Кошумча маалымат"
+
+msgid "manager.setup.announcementsIntroduction.description"
+msgstr ""
+"Жарыялар барагында окурмандарга көрсөтүлө турган кошумча маалыматты "
+"киргизиңиз."
+
+msgid "manager.setup.appearInAboutPress"
+msgstr "(\"Басма жөнүндө\" бөлүмүндө көрүнөт) "
+
+msgid "manager.setup.contextAbout"
+msgstr "Басма жөнүндө"
+
+msgid "manager.setup.contextSummary"
+msgstr "Басманын кыскача сыпаттамасы"
+
+msgid "manager.setup.contextSummary.description"
+msgstr ""
+"Басмаңыздын мазмуну жана максаты тууралуу түшүнүк берүү үчүн анын кыскача "
+"сыпаттамасын бериңиз."
+
+msgid "manager.setup.copyediting"
+msgstr "Адабий редакторлор"
+
+msgid "manager.setup.copyeditInstructions"
+msgstr "Адабий редакциялоо боюнча көрсөтмөлөр"
+
+msgid "manager.setup.copyrightNotice"
+msgstr "Автордук укук жөнүндө эскертүү"
+
+msgid "manager.setup.coverage"
+msgstr "Камтуу"
+
+msgid "manager.setup.coverThumbnailsMaxHeight"
+msgstr "Мукаба сүрөтүнүн эң чоң бийиктиги"
+
+msgid "manager.setup.coverThumbnailsMaxWidth"
+msgstr "Мукаба сүрөтүнүн эң чоң туурасы"
+
+msgid "manager.setup.coverThumbnailsMaxWidthHeight.description"
+msgstr ""
+"Сүрөттөр бул өлчөмдөн чоң болгондо кичирейтилет, бирок бул өлчөмдөргө туура "
+"келтирүү үчүн эч качан чоңойтулбайт же созулбайт."
+
+msgid "manager.setup.customizingTheLook"
+msgstr "5-кадам. Тышкы көрүнүштү ыңгайлаштыруу"
+
+msgid "manager.setup.customTags"
+msgstr "Ыңгайлаштырылган тегдер"
+
+msgid "manager.setup.details"
+msgstr "Деталдар"
+
+msgid "manager.setup.details.description"
+msgstr "Басманын аталышы, байланыштар, демөөрчүлөр жана издөө системалары."
+
+msgid "manager.setup.discipline"
+msgstr "Илимий тармак жана анын бөлүмдөрү"
+
+msgid "manager.setup.disciplineDescription"
+msgstr ""
+"Басма бир нече тармакты камтыганда жана/же авторлор көп тармактуу "
+"материалдарды жөнөткөндө пайдалуу."
+
+msgid "manager.setup.disciplineProvideExamples"
+msgstr "Бул басмага тиешелүү илимий тармактардын мисалдарын келтириңиз"
+
+msgid "manager.setup.displayCurrentMonograph"
+msgstr "Учурдагы монографиянын мазмунун кошуу (эгер бар болсо)."
+
+msgid "manager.setup.displayOnHomepage"
+msgstr "Башкы барактын мазмуну"
+
+msgid "manager.setup.displayFeaturedBooks"
+msgstr "Башкы баракта өзгөчөлөнгөн китептерди көрсөтүү"
+
+msgid "manager.setup.displayFeaturedBooks.label"
+msgstr "Өзгөчөлөнгөн китептер"
+
+msgid "manager.setup.displayNewReleases"
+msgstr "Башкы баракта жаңы чыгарылыштарды көрсөтүү"
+
+msgid "manager.setup.displayNewReleases.label"
+msgstr "Жаңы чыгарылыштар"
+
+msgid "manager.setup.enableDois.description"
+msgstr ""
+"Бул басмада жарыяланган иштерге санариптик объект идентификаторлорун (DOI) "
+"ыйгарууга уруксат берүү."
+
+msgid "doi.manager.settings.doiObjectsRequired"
+msgstr ""
+"Бул басмада жарыяланган иштердин кайсы түрлөрүнө DOI ыйгарылышы керек экенин "
+"тандаңыз. Көпчүлүк басмалар DOI'ди монографияларга/бөлүмдөргө ыйгарат, бирок "
+"сиз аларды бардык жарыяланган элементтерге ыйгарсаңыз болот."
+
+msgid "doi.manager.settings.doiCreationTime.copyedit"
+msgstr "Адабий редакциялоо этабына жеткенде"
+
+msgid "manager.dois.disabledChaptersDescription"
+msgstr "Өз барагы жок бөлүмдөргө DOI ыйгарууга болбойт."
+
+msgid "manager.dois.formatIdentifier.file"
+msgstr "Формат / {$format}"
+
+msgid "manager.setup.editorDecision"
+msgstr "Редактордун чечими"
+
+msgid "manager.setup.emailBounceAddress"
+msgstr "Кайтаруу дареги"
+
+msgid "manager.setup.emails"
+msgstr "Электрондук катты идентификациялоо"
+
+msgid "manager.setup.emailSignature"
+msgstr "Кол тамга"
+
+msgid "manager.setup.emailSignature.description"
+msgstr ""
+"Басманын атынан автоматтык түрдө жөнөтүлгөн каттарга төмөнкү кол тамга "
+"кошулат."
+
+msgid "manager.setup.enableAnnouncements.enable"
+msgstr "Жарыяларды иштетүү"
+
+msgid "manager.setup.numAnnouncementsHomepage"
+msgstr "Башкы баракта көрсөтүү"
+
+msgid "manager.setup.numAnnouncementsHomepage.description"
+msgstr ""
+"Башкы баракта канча жарыя көрсөтүлөт. Эч бирин көрсөтпөө үчүн бош калтырыңыз."
+
+msgid "manager.setup.enablePressInstructions"
+msgstr "Бул басманы сайтта жалпыга көрүнүктүү кылуу"
+
+msgid "manager.setup.enablePublicMonographId"
+msgstr ""
+"Жарыяланган элементтерди аныктоо үчүн ыңгайлаштырылган идентификаторлор "
+"колдонулат."
+
+msgid "manager.setup.enableUserRegistration"
+msgstr "Конокторлор басмада колдонуучу катары катталышы мүмкүн."
+
+msgid "manager.setup.focusAndScope"
+msgstr "Басманын максаты жана тематикасы"
+
+msgid "manager.setup.focusScope"
+msgstr "Максаты жана тематикасы"
+
+msgid "manager.setup.focusScopeDescription"
+msgstr "<strong>HTML МААЛЫМАТТЫН МИСАЛЫ</strong>"
+
+msgid "manager.setup.forAuthorsToIndexTheirWork"
+msgstr "Авторлор өз иштерин индекстөөсү үчүн"
+
+msgid "manager.setup.form.supportEmailRequired"
+msgstr "Колдоо кызматынын электрондук почтасы талап кылынат."
+
+msgid "manager.setup.generalInformation"
+msgstr "Жалпы маалымат"
+
+msgid "manager.setup.preparingWorkflow"
+msgstr "3-кадам. Иш агымын даярдоо"
+
+msgid "manager.setup.information"
+msgstr "Маалымат"
+
+msgid "manager.setup.information.forAuthors"
+msgstr "Авторлор үчүн"
+
+msgid "manager.setup.information.forLibrarians"
+msgstr "Китепканачылар үчүн"
+
+msgid "manager.setup.information.forReaders"
+msgstr "Окурмандар үчүн"
+
+msgid "manager.setup.information.success"
+msgstr "Бул басманын маалыматы жаңыртылды."
+
+msgid "manager.setup.institution"
+msgstr "Мекеме"
+
+msgid "manager.setup.itemsPerPage"
+msgstr "Бир барактагы элементтер"
+
+msgid "manager.setup.labelName"
+msgstr "Белгинин аты"
+
+msgid "manager.setup.layoutAndGalleys"
+msgstr "Макет редакторлору"
+
+msgid "manager.setup.layoutInstructions"
+msgstr "Макеттөө боюнча көрсөтмөлөр"
+
+msgid "manager.setup.layoutTemplates"
+msgstr "Макет үлгүлөрү"
+
+msgid "manager.setup.layoutTemplates.file"
+msgstr "Үлгү файлы"
+
+msgid "manager.setup.layoutTemplates.title"
+msgstr "Аталышы"
+
+msgid "manager.setup.lists"
+msgstr "Тизмелер"
+
+msgid "manager.setup.lists.success"
+msgstr "Тизмелердин жөндөөлөрү жаңыртылды."
+
+msgid "manager.setup.look"
+msgstr "Тышкы көрүнүш"
+
+msgid "manager.setup.look.description"
+msgstr ""
+"Башкы барактын баш бөлүгү, мазмун, басманын баш бөлүгү, төмөнкү бөлүгү, "
+"навигация панели жана стилдер таблицасы."
+
+msgid "manager.setup.settings"
+msgstr "Жөндөөлөр"
+
+msgid "manager.setup.management.description"
+msgstr ""
+"Жеткиликтүүлүк жана коопсуздук, пландаштыруу, жарыялар, адабий редакциялоо, "
+"макеттөө жана корректура."
+
+msgid "manager.setup.managementOfBasicEditorialSteps"
+msgstr "Негизги редакциялык кадамдарды башкаруу"
+
+msgid "manager.setup.managingPublishingSetup"
+msgstr "Башкаруу жана жарыялоо жөндөөлөрү"
+
+msgid "manager.setup.managingThePress"
+msgstr "4-кадам. Жөндөөлөрдү башкаруу"
+
+msgid "manager.setup.masthead.success"
+msgstr "Бул басманын редакциялык курам маалыматы жаңыртылды."
+
+msgid "manager.setup.noImageFileUploaded"
+msgstr "Сүрөт файлы жүктөлгөн жок."
+
+msgid "manager.setup.noStyleSheetUploaded"
+msgstr "Стилдер таблицасы жүктөлгөн жок."
+
+msgid "manager.setup.note"
+msgstr "Эскертүү"
+
+msgid "manager.setup.noUseCopyeditors"
+msgstr ""
+"Адабий редакциялоону материалга дайындалган редактор же бөлүм редактору "
+"аткарат."
+
+msgid "manager.setup.noUseLayoutEditors"
+msgstr ""
+"Материалга дайындалган редактор же бөлүм редактору HTML, PDF ж.б. файлдарды "
+"даярдайт."
+
+msgid "manager.setup.noUseProofreaders"
+msgstr ""
+"Материалга дайындалган редактор же бөлүм редактору жарыялоо файлдарын "
+"текшерет."
+
+msgid "manager.setup.numPageLinks"
+msgstr "Барак шилтемелери"
+
+msgid "manager.setup.onlineIssn"
+msgstr "Онлайн ISSN"
+
+msgid "manager.setup.policies"
+msgstr "Саясаттар"
+
+msgid "manager.setup.privacyStatement.success"
+msgstr "Купуялуулук саясаты жаңыртылды."
+
+msgid "manager.setup.pressDescription"
+msgstr "Басманын кыскача сыпаттамасы"
+
+msgid "manager.setup.pressDescription.description"
+msgstr "Басмаңыздын кыскача сыпаттамасы."
+
+msgid "manager.setup.aboutPress"
+msgstr "Басма жөнүндө"
+
+msgid "manager.setup.pressArchiving"
+msgstr "Басманы архивдөө"
+
+msgid "manager.setup.homepageContent"
+msgstr "Басманын башкы барагынын мазмуну"
+
+msgid "manager.setup.homepageContentDescription"
+msgstr ""
+"Басманын башкы барагы демейки боюнча навигация шилтемелеринен турат. Төмөнкү "
+"параметрлердин бирин же баарын колдонуп, башкы баракка кошумча мазмун кошсо "
+"болот; алар көрсөтүлгөн тартипте көрүнөт."
+
+msgid "manager.setup.pressHomepageContent"
+msgstr "Басманын башкы барагынын мазмуну"
+
+msgid "manager.setup.contextInitials"
+msgstr "Басманын кыскартылган аталышы"
+
+msgid "manager.setup.selectCountry"
+msgstr ""
+"Бул басма жайгашкан өлкөнү же басманын же басмакананын почта дареги "
+"жайгашкан өлкөнү тандаңыз."
+
+msgid "manager.setup.layout"
+msgstr "Басманын макети"
+
+msgid "manager.setup.pageHeader"
+msgstr "Басма барагынын баш бөлүгү"
+
+msgid "manager.setup.pressPolicies"
+msgstr "2-кадам. Басманын саясаттары"
+
+msgid "manager.setup.pressSetup"
+msgstr "Басманы жөндөө"
+
+msgid "manager.setup.pressSetupUpdated"
+msgstr "Басмаңыздын жөндөөлөрү жаңыртылды."
+
+msgid "manager.setup.styleSheetInvalid"
+msgstr "Стилдер таблицасынын форматы жараксыз. Кабыл алынуучу формат: .css."
+
+msgid "manager.setup.pressTheme"
+msgstr "Басманын темасы"
+
+msgid "manager.setup.pressThumbnail"
+msgstr "Басманын эскизи"
+
+msgid "manager.setup.contextTitle"
+msgstr "Басманын аталышы"
+
+msgid "manager.setup.printIssn"
+msgstr "Басма ISSN"
+
+msgid "manager.setup.proofingInstructions"
+msgstr "Корректура боюнча көрсөтмөлөр"
+
+msgid "manager.setup.publisher"
+msgstr "Басмакана"
+
+msgid "manager.setup.publisherDescription"
+msgstr "Басманы чыгарган уюмдун аталышы \"Басма жөнүндө\" бөлүмүндө көрүнөт."
+
+msgid "manager.setup.referenceLinking"
+msgstr "Адабияттарга шилтеме берүү"
+
+msgid "manager.setup.refLinkInstructions.description"
+msgstr "Адабияттарга шилтеме берүү боюнча макеттөө көрсөтмөлөрү"
+
+msgid "manager.setup.restrictMonographAccess"
+msgstr ""
+"Ачык жеткиликтүү мазмунду көрүү үчүн колдонуучулар катталып, системага "
+"кириши керек."
+
+msgid "manager.setup.restrictSiteAccess"
+msgstr ""
+"Басманын сайтын көрүү үчүн колдонуучулар катталып, системага кириши керек."
+
+msgid "manager.setup.reviewGuidelines"
+msgstr "Тышкы рецензиялоо боюнча көрсөтмөлөр"
+
+msgid "manager.setup.internalReviewGuidelines"
+msgstr "Ички рецензиялоо боюнча көрсөтмөлөр"
+
+msgid "manager.setup.reviewOptions"
+msgstr "Рецензиялоо параметрлери"
+
+msgid "manager.setup.reviewOptions.restrictReviewerFileAccess"
+msgstr "Файлга жеткиликтүүлүктү чектөө"
+
+msgid "manager.setup.reviewOptions.reviewerAccess"
+msgstr "Рецензенттин жеткиликтүүлүгү"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled"
+msgstr "Рецензенттин бир чыкылдатуу менен кирүүсү"
+
+msgid "manager.setup.reviewOptions.reviewerAccessKeysEnabled.label"
+msgstr "Рецензенттерге чакыруу катына коопсуз шилтеме кошуу."
+
+msgid "manager.setup.reviewOptions.reviewerRatings"
+msgstr "Рецензенттердин рейтинги"
+
+msgid "manager.setup.reviewOptions.reviewerReminders"
+msgstr "Рецензенттерге эскертмелер"
+
+msgid "manager.setup.reviewPolicy"
+msgstr "Рецензиялоо саясаты"
+
+msgid "manager.setup.searchEngineIndexing"
+msgstr "Издөө индекстөөсү"
+
+msgid "manager.setup.searchEngineIndexing.description"
+msgstr ""
+"Google сыяктуу издөө системаларына сайтыңызды табууга жана көрсөтүүгө жардам "
+"бериңиз. <a href=\"{$sitemapUrl}\" target=\"_blank\">Сайттын картасын</a> "
+"жөнөтүү сунушталат."
+
+msgid "manager.setup.searchEngineIndexing.success"
+msgstr "Издөө системасынын индекс жөндөөлөрү жаңыртылды."
+
+msgid "manager.setup.sectionsDefaultSectionDescription"
+msgstr ""
+"(Эгер бөлүмдөр кошулбаса, элементтер демейки боюнча Монографиялар бөлүмүнө "
+"жөнөтүлөт.)"
+
+msgid "manager.setup.selectEditorDescription"
+msgstr ""
+"Материалды редакциялык процесс аркылуу алып бара турган басма редактору."
+
+msgid "manager.setup.selectSectionDescription"
+msgstr "Элемент карала турган басманын сериясы."
+
+msgid "manager.setup.showGalleyLinksDescription"
+msgstr ""
+"Жарыялоо файлдарынын шилтемелерин дайыма көрсөтүү жана чектелген "
+"жеткиликтүүлүктү белгилөө."
+
+msgid "manager.setup.siteAccess.view"
+msgstr "Сайтка жеткиликтүүлүк"
+
+msgid "manager.setup.siteAccess.viewContent"
+msgstr "Монографиянын мазмунун көрүү"
+
+msgid "manager.setup.stepsToPressSite"
+msgstr "Басманын веб-сайтына беш кадам"
+
+msgid "manager.setup.subjectKeywordTopic"
+msgstr "Ачкыч сөздөр"
+
+msgid "manager.setup.subjectProvideExamples"
+msgstr ""
+"Авторлорго көрсөтмө катары ачкыч сөздөрдүн же темалардын мисалдарын бериңиз"
+
+msgid "maganer.setup.submissionChecklistItemRequired"
+msgstr "Текшерүү тизмесинин пункту талап кылынат."
+
+msgid "manager.setup.workflow"
+msgstr "Иш агымы"
+
+msgid "manager.setup.typeExamples"
+msgstr ""
+"(Мисалы, Тарыхый изилдөө; Квази-эксперименттик; Адабий талдоо; "
+"Сурамжылоо/Интервью)"
+
+msgid "manager.setup.typeMethodApproach"
+msgstr "Түрү (ыкма/мамиле)"
+
+msgid "manager.setup.useCopyeditors"
+msgstr "Ар бир материал менен иштөө үчүн адабий редактор дайындалат."
+
+msgid "manager.setup.useImageTitle"
+msgstr "Аталыш сүрөтү"
+
+msgid "manager.setup.userRegistration"
+msgstr "Колдонуучуларды каттоо"
+
+msgid "manager.setup.useTextTitle"
+msgstr "Аталыш тексти"
+
+msgid "manager.setup.volumePerYear"
+msgstr "Жылына томдор"
+
+msgid "manager.setup.publicationFormat.code"
+msgstr "Формат"
+
+msgid "manager.setup.publicationFormat.nameRequired"
+msgstr "Бул форматка аталыш беришиңиз керек."
+
+msgid "manager.setup.publicationFormat.physicalFormat"
+msgstr "Бул физикалык (санариптик эмес) форматпы?"
+
+msgid "manager.setup.newPublicationFormat"
+msgstr "Жаңы жарыялоо форматы"
+
+msgid "manager.setup.newPublicationFormatDescription"
+msgstr ""
+"Жаңы жарыялоо форматын түзүү үчүн төмөнкү форманы толтуруп, 'Түзүү' баскычын "
+"басыңыз."
+
+msgid "manager.setup.disableSubmissions.notAccepting"
+msgstr ""
+"Бул басма учурда материалдарды кабыл албайт. Материал кабыл алууга уруксат "
+"берүү үчүн иш агымынын жөндөөлөрүнө өтүңүз."
+
+msgid "manager.setup.genres"
+msgstr "Жанрлар"
+
+msgid "manager.setup.newGenre"
+msgstr "Монографиянын жаңы жанры"
+
+msgid "manager.setup.newGenreDescription"
+msgstr ""
+"Жаңы жанр түзүү үчүн төмөнкү форманы толтуруп, 'Түзүү' баскычын басыңыз."
+
+msgid "manager.setup.deleteSelected"
+msgstr "Тандалгандарды өчүрүү"
+
+msgid "manager.setup.restoreDefaults"
+msgstr "Демейки жөндөөлөрдү калыбына келтирүү"
+
+msgid "manager.setup.prospectus"
+msgstr "Проспект боюнча колдонмо"
+
+msgid "manager.setup.submitToCategories"
+msgstr "Категорияларга жөнөтүүгө уруксат берүү"
+
+msgid "manager.setup.submitToSeries"
+msgstr "Серияларга жөнөтүүгө уруксат берүү"
+
+msgid "manager.setup.currentFormats"
+msgstr "Учурдагы форматтар"
+
+msgid "manager.setup.categoriesAndSeries"
+msgstr "Категориялар жана сериялар"
+
+msgid "manager.setup.series.description"
+msgstr ""
+"Басылмаларыңызды уюштурууга жардам берүү үчүн каалагандай сандагы серияларды "
+"түзө аласыз. Серия кимдир бирөө, адатта бир же эки окутуучу, сунуштаган жана "
+"андан кийин көзөмөлдөгөн темага же темаларга арналган китептердин атайын "
+"топтому. Конокторлор басманы сериялар боюнча издеп, карап чыга алышат."
+
+msgid "manager.setup.reviewForms"
+msgstr "Рецензия формалары"
+
+msgid "manager.setup.roleType"
+msgstr "Ролдун түрү"
+
+msgid "manager.setup.authorRoles"
+msgstr "Автордук ролдор"
+
+msgid "manager.setup.managerialRoles"
+msgstr "Башкаруучу ролдор"
+
+msgid "manager.setup.availableRoles"
+msgstr "Жеткиликтүү ролдор"
+
+msgid "manager.setup.currentRoles"
+msgstr "Учурдагы ролдор"
+
+msgid "manager.setup.internalReviewRoles"
+msgstr "Ички рецензиялоо ролдору"
+
+msgid "manager.setup.files"
+msgstr "Файлдар"
+
+msgid "manager.setup.productionTemplates"
+msgstr "Өндүрүш үлгүлөрү"
+
+msgid "manager.setup.basicEditorialStepsDescription"
+msgstr ""
+"Кадамдар: Материалдардын кезеги &gt; Материалды рецензиялоо &gt; Материалды "
+"түзөтүү &gt; Мазмуну.<br /><br />\n"
+"Редакциялык процесстин бул аспектилерин башкаруу моделин тандаңыз. ("
+"Башкаруучу редакторду жана серия редакторлорун дайындоо үчүн Басманы "
+"башкаруудагы Редакторлор бөлүмүнө өтүңүз.)"
+
+msgid "manager.publication.library"
+msgstr "Басманын китепканасы"
+
+msgid "manager.setup.resetPermissions"
+msgstr "Монографиянын уруксаттарын баштапкы абалга келтирүү"
+
+msgid "manager.setup.resetPermissions.confirm"
+msgstr ""
+"Монографияларга тиркелген уруксаттар маалыматын баштапкы абалга келтирүүнү "
+"каалайсызбы?"
+
+msgid "manager.setup.resetPermissions.success"
+msgstr "Монографиянын уруксаттары ийгиликтүү баштапкы абалга келтирилди."
+
+msgid "grid.genres.title.short"
+msgstr "Компоненттер"
+
+msgid "grid.genres.title"
+msgstr "Монографиянын компоненттери"
+
+msgid "manager.setup.notifications.copyPrimaryContact"
+msgstr "Басманын жөндөөлөрүндө көрсөтүлгөн негизги байланышка көчүрмө жөнөтүү."
+
+msgid "grid.series.pathAlphaNumeric"
+msgstr "Сериянын жолу тамгалардан жана сандардан гана турушу керек."
+
+msgid "manager.navigationMenus.form.navigationMenuItem.series"
+msgstr "Серияны тандоо"
+
+msgid "manager.navigationMenus.form.navigationMenuItem.category"
+msgstr "Категорияны тандоо"
+
+msgid "manager.navigationMenus.form.navigationMenuItemCategoryMessage"
+msgstr "Бул меню элементи шилтеме бере турган категорияны тандаңыз."
+
+msgid "grid.series.urlWillBe"
+msgstr "Сериянын URL дареги: {$sampleUrl}"
+
+msgid "stats.contextStats"
+msgstr "Басманын статистикасы"
+
+msgid "stats.context.tooltip.text"
+msgstr "Басманын жана каталогдун башкы барагын көргөн конокторлордун саны."
+
+msgid "stats.context.downloadReport.downloadContext.description"
+msgstr "Басманын жана каталогдун башкы барагын көрүүлөрдүн саны."
+
+msgid "stats.context.downloadReport.downloadContext"
+msgstr "Басманы жүктөп алуу"
+
+msgid "stats.publications.downloadReport.description"
+msgstr ""
+"Төмөнкү параметрлерге дал келген монографиялардын колдонуу статистикасы "
+"менен CSV/Excel таблицасын жүктөп алуу."
+
+msgid "stats.publications.downloadReport.downloadSubmissions"
+msgstr "Монографияларды жүктөп алуу"
+
+msgid "stats.publicationStats"
+msgstr "Монографиялардын статистикасы"
+
+msgid "stats.publications.details"
+msgstr "Монографиянын деталдары"
+
+msgid "stats.publications.totalAbstractViews.timelineInterval"
+msgstr "Даталар боюнча каталогду көрүүлөрдүн жалпы саны"
+
+msgid "stats.publications.totalGalleyViews.timelineInterval"
+msgstr "Даталар боюнча файлдарды көрүүлөрдүн жалпы саны"
+
+msgid "stats.publications.countOfTotal"
+msgstr "{$total} монографиянын {$count}"
+
+msgid "stats.publications.abstracts"
+msgstr "Каталогдук жазуулар"
+
+msgid "plugins.importexport.common.error.noObjectsSelected"
+msgstr "Эч бир объект тандалган жок."
+
+msgid "plugins.importexport.common.invalidXML"
+msgstr "Жараксыз XML:"
+
+msgid "plugins.importexport.native.exportSubmissions"
+msgstr "Материалдарды экспорттоо"
+
+msgid "manager.setup.notifications.copySubmissionAckPrimaryContact.disabled.description"
+msgstr ""
+"Бул басма үчүн негизги байланыш аныкталган эмес. Негизги байланышты <a href="
+"\"{$url}\">басманын жөндөөлөрүнөн</a> киргизсеңиз болот."
+
+msgid "plugins.importexport.common.error.unknownObjects"
+msgstr "Көрсөтүлгөн объекттер табылган жок."
+
+msgid "plugins.importexport.native.error.unknownUser"
+msgstr "Көрсөтүлгөн \"{$userName}\" колдонуучусу жок."
+
+msgid "plugins.importexport.chapter.exportFailed"
+msgstr "Процесс бөлүмдөрдү талдай алган жок"
+
+msgid "emailTemplate.variable.context.contextName"
+msgstr "Басманын аталышы"
+
+msgid "emailTemplate.variable.context.contextUrl"
+msgstr "Басманын башкы барагынын URL дареги"
+
+msgid "emailTemplate.variable.context.contactName"
+msgstr "Басманын негизги байланышынын аты"
+
+msgid "emailTemplate.variable.context.contextSignature"
+msgstr "Автоматтык каттар үчүн басманын электрондук кол тамгасы"
+
+msgid "emailTemplate.variable.context.mailingAddress"
+msgstr "Басманын почта дареги"
+
+msgid "emailTemplate.variable.queuedPayment.itemName"
+msgstr "Төлөмдүн түрүнүн аталышы"
+
+msgid "emailTemplate.variable.queuedPayment.itemCost"
+msgstr "Төлөмдүн суммасы"
+
+msgid "emailTemplate.variable.queuedPayment.itemCurrencyCode"
+msgstr "Төлөм суммасынын валютасы, мисалы USD"
+
+msgid "emailTemplate.variable.statisticsReportNotify.publicationStatsLink"
+msgstr "Китептердин статистикасы барагына шилтеме"
+
+msgid "mailable.validateEmailContext.name"
+msgstr "Электрондук почтаны ырастоо (басмага катталуу)"
+
+msgid "mailable.validateEmailContext.description"
+msgstr ""
+"Бул кат жөндөөлөр электрондук почта дарегин ырастоону талап кылганда, "
+"басмага катталган жаңы колдонуучуга автоматтык түрдө жөнөтүлөт."
+
+msgid "doi.displayName"
+msgstr "DOI"
+
+msgid "doi.manager.displayName"
+msgstr "DOI'лер"
+
+msgid "doi.readerDisplayName"
+msgstr "DOI:"
+
+msgid "doi.manager.settings.description"
+msgstr "OMPте DOI'лерди башкаруу жана колдонуу үчүн DOI плагинин жөндөңүз:"
+
+msgid "doi.manager.settings.explainDois"
+msgstr ""
+"Санариптик объект идентификаторлору (DOI) ыйгарыла турган жарыялоо "
+"объекттерин тандаңыз:"
+
+msgid "doi.manager.settings.enablePublicationDoi"
+msgstr "Монографиялар"
+
+msgid "doi.manager.settings.enableChapterDoi"
+msgstr "Бөлүмдөр"
+
+msgid "doi.manager.settings.enableRepresentationDoi"
+msgstr "Жарыялоо форматтары"
+
+msgid "doi.manager.settings.enableSubmissionFileDoi"
+msgstr "Файлдар"
+
+msgid "doi.manager.settings.doiPrefix"
+msgstr "DOI префикси"

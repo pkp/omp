@@ -1,0 +1,623 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/submission/"
+"ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "submission.title"
+msgstr "Китептин аталышы"
+
+msgid "submission.select"
+msgstr "Материалды тандоо"
+
+msgid "submission.synopsis"
+msgstr "Кыскача мазмуну"
+
+msgid "submission.workflowType.editedVolume.label"
+msgstr "Түзүлгөн жыйнак"
+
+msgid "submission.workflowType.authoredWork"
+msgstr "Монография: Авторлор бүтүндөй китеп менен байланыштырылат."
+
+msgid "submission.workflowType.change"
+msgstr "Өзгөртүү"
+
+msgid "submission.editorName"
+msgstr "{$editorName} (ред.)"
+
+msgid "submission.monograph"
+msgstr "Монография"
+
+msgid "submission.fairCopy"
+msgstr "Таза көчүрмө"
+
+msgid "submission.authorListSeparator"
+msgstr "; "
+
+msgid "submission.artwork.permissions"
+msgstr "Уруксаттар"
+
+msgid "submission.chapter"
+msgstr "Бөлүм"
+
+msgid "submission.chapters"
+msgstr "Бөлүмдөр"
+
+msgid "submission.chapter.addChapter"
+msgstr "Бөлүм кошуу"
+
+msgid "submission.chapter.editChapter"
+msgstr "Бөлүмдү түзөтүү"
+
+msgid "submission.chapter.pages"
+msgstr "Беттер"
+
+msgid "submission.copyedit"
+msgstr "Адабий редакциялоо"
+
+msgid "submission.proofs"
+msgstr "Корректуралар"
+
+msgid "submission.download"
+msgstr "Жүктөп алуу"
+
+msgid "submission.sharing"
+msgstr "Бөлүшүү"
+
+msgid "manuscript.submission"
+msgstr "Кол жазманы жөнөтүү"
+
+msgid "submissions.queuedReview"
+msgstr "Рецензияда"
+
+msgid "submission.metadata"
+msgstr "Метаберилиштер"
+
+msgid "submission.supportingAgencies"
+msgstr "Колдоочу уюмдар"
+
+msgid "grid.action.addChapter"
+msgstr "Жаңы бөлүм түзүү"
+
+msgid "grid.action.deleteChapter"
+msgstr "Бул бөлүмдү өчүрүү"
+
+msgid "submission.submit"
+msgstr "Жаңы китеп жөнөтүүнү баштоо"
+
+msgid "submission.submit.newSubmissionSingle"
+msgstr "Жаңы материал"
+
+msgid "submission.submit.upload"
+msgstr "Материалды жүктөө"
+
+msgid "author.volumeEditor"
+msgstr "Томдун редактору"
+
+msgid "submission.submit.seriesPosition"
+msgstr "Сериядагы орду"
+
+msgid "submission.submit.seriesPosition.description"
+msgstr "Мисалдар: 2-китеп, 2-том"
+
+msgid "submission.submit.privacyStatement"
+msgstr "Купуялуулук саясаты"
+
+msgid "submission.submit.contributorRole"
+msgstr "Катышуучунун ролу"
+
+msgid "submission.submit.submissionFile"
+msgstr "Материалдын файлы"
+
+msgid "submission.submit.prepare"
+msgstr "Даярдоо"
+
+msgid "submission.submit.catalog"
+msgstr "Каталог"
+
+msgid "submission.submit.finishingUp"
+msgstr "Аяктоо"
+
+msgid "submission.submit.confirmation"
+msgstr "Ырастоо"
+
+msgid "submission.submit.coverNote"
+msgstr "Редакторго кат"
+
+msgid "submission.submit.generalInformation"
+msgstr "Жалпы маалымат"
+
+msgid "submission.submit.checklistErrors"
+msgstr ""
+"Материал жөнөтүүнүн текшерүү тизмесиндеги пункттарды окуп, белгилеңиз. "
+"Белгиленбеген {$itemsRemaining} пункт калды."
+
+msgid "submission.submit.placement"
+msgstr "Материалдын жайгашуусу"
+
+msgid "submission.submit.userGroup"
+msgstr "Материалды төмөнкү ролумда жөнөтөм..."
+
+msgid "submission.submit.noContext"
+msgstr "Бул материалдын басмасы табылган жок."
+
+msgid "grid.chapters.title"
+msgstr "Бөлүмдөр"
+
+msgid "submission.complete"
+msgstr "Бекитилди"
+
+msgid "submission.incomplete"
+msgstr "Бекитүү күтүлүүдө"
+
+msgid "submission.editCatalogEntry"
+msgstr "Жазуу"
+
+msgid "submission.catalogEntry.select"
+msgstr "Каталогго кошуу үчүн монографияларды тандаңыз"
+
+msgid "submission.catalogEntry.viewSubmission"
+msgstr "Материалды көрүү"
+
+msgid "submission.catalogEntry.chapterPublicationDates"
+msgstr "Жарыялоо даталары"
+
+msgid "submission.catalogEntry.disableChapterPublicationDates"
+msgstr "Бардык бөлүмдөр монографиянын жарыялоо датасын колдонот."
+
+msgid "submission.catalogEntry.monographMetadata"
+msgstr "Монография"
+
+msgid "submission.catalogEntry.catalogMetadata"
+msgstr "Каталог"
+
+msgid "submission.catalogEntry.publicationMetadata"
+msgstr "Жарыялоо форматы"
+
+msgid "submission.event.metadataPublished"
+msgstr "Монографиянын метаберилиштери жарыялоо үчүн бекитилди."
+
+msgid "submission.event.metadataUnpublished"
+msgstr "Монографиянын метаберилиштери мындан ары жарыяланбайт."
+
+msgid "submission.event.publicationFormatPublished"
+msgstr "\"{$publicationFormatName}\" жарыялоо форматы жарыялоо үчүн бекитилди."
+
+msgid "submission.event.publicationFormatUnpublished"
+msgstr "\"{$publicationFormatName}\" жарыялоо форматы мындан ары жарыяланбайт."
+
+msgid "submission.event.catalogMetadataUpdated"
+msgstr "Каталогдун метаберилиштери жаңыртылды."
+
+msgid "submission.event.publicationMetadataUpdated"
+msgstr "\"{$formatName}\" жарыялоо форматынын метаберилиштери жаңыртылды."
+
+msgid "submission.event.publicationFormatCreated"
+msgstr "\"{$formatName}\" жарыялоо форматы түзүлдү."
+
+msgid "submission.event.publicationFormatRemoved"
+msgstr "\"{$formatName}\" жарыялоо форматы өчүрүлдү."
+
+msgid "editor.submission.decision.sendExternalReview"
+msgstr "Тышкы рецензияга жөнөтүү"
+
+msgid "workflow.review.externalReview"
+msgstr "Тышкы рецензия"
+
+msgid "submission.dependentFiles"
+msgstr "Көз каранды файлдар"
+
+msgid "section.any"
+msgstr "Каалаган серия"
+
+msgid "submission.list.monographs"
+msgstr "Монографиялар"
+
+msgid "submission.list.orderFeatures"
+msgstr "Өзгөчөлөнгөндөрдү иреттөө"
+
+msgid "submission.list.orderingFeaturesSection"
+msgstr ""
+"{$title} ичиндеги өзгөчөлөнгөндөрдүн ирээтин өзгөртүү үчүн сүйрөп таштаңыз "
+"же өйдө/ылдый баскычтарын басыңыз."
+
+msgid "submission.list.viewEntry"
+msgstr "Жазууну көрүү"
+
+msgid "publication.catalogEntry"
+msgstr "Каталогдук жазуу"
+
+msgid "publication.catalogEntry.success"
+msgstr "Каталогдук жазуунун маалыматтары жаңыртылды."
+
+msgid "publication.inactiveSeries"
+msgstr "{$series} (Активдүү эмес)"
+
+msgid "publication.publishedIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> санында жарыяланган."
+
+msgid "publication.scheduledIn"
+msgstr "<a href=\"{$issueUrl}\">{$issueName}</a> санында жарыялоо пландалган."
+
+msgid "submission.publication"
+msgstr "Басылма"
+
+msgid "publication.status.published"
+msgstr "Жарыяланган"
+
+msgid "submission.status.scheduled"
+msgstr "Пландалган"
+
+msgid "publication.status.unscheduled"
+msgstr "Пландалбаган"
+
+msgid "publication.copyrightYearBasis.submissionDescription"
+msgstr ""
+"Автордук укук жылы жарыялоо датасынын негизинде автоматтык түрдө коюлат."
+
+msgid "publication.datePublished"
+msgstr "Жарыяланган дата"
+
+msgid "publication.event.published"
+msgstr "Материал жарыяланды."
+
+msgid "publication.event.versionPublished"
+msgstr "Жаңы версия жарыяланды."
+
+msgid "publication.event.versionScheduled"
+msgstr "Жаңы версияны жарыялоо пландалды."
+
+msgid "publication.event.versionUnpublished"
+msgstr "Версия жарыялоодон алынды."
+
+msgid "publication.publish"
+msgstr "Жарыялоо"
+
+msgid "publication.required.declined"
+msgstr "Четке кагылган материалды жарыялоого болбойт."
+
+msgid "publication.required.reviewStage"
+msgstr ""
+"Материал жарыялана электе адабий редакциялоо же өндүрүш этабында болушу "
+"керек."
+
+msgid "submission.copyrightHolder.description"
+msgstr ""
+"Бул жарыялангандан кийин автордук укук автоматтык түрдө {$copyright} тарапка "
+"ыйгарылат."
+
+msgid "submission.copyrightOther.description"
+msgstr "Жарыяланган материалдардын автордук укугун төмөнкү тарапка ыйгаруу."
+
+msgid "publication.unpublish"
+msgstr "Жарыялоодон алуу"
+
+msgid "publication.unpublish.confirm"
+msgstr "Муну жарыялабоону каалайсызбы?"
+
+msgid "submission.queries.production"
+msgstr "Өндүрүш талкуулары"
+
+msgid "publication.chapter.hasLandingPage"
+msgstr ""
+"Бул бөлүмдү өз барагында көрсөтүү жана китептин мазмунунан ал баракка "
+"шилтеме берүү."
+
+msgid "publication.publish.success"
+msgstr "Жарыялоо абалы ийгиликтүү өзгөртүлдү."
+
+msgid "chapter.volume"
+msgstr "Том"
+
+msgid "submission.withoutChapter"
+msgstr "{$name}: бул бөлүмсүз"
+
+msgid "submission.chapterCreated"
+msgstr " Бөлүм түзүлдү"
+
+msgid "chapter.pages"
+msgstr "Беттер"
+
+msgid "editor.submission.decision.sendInternalReview"
+msgstr "Ички рецензияга жөнөтүү"
+
+msgid "editor.submission.decision.sendInternalReview.log"
+msgstr "{$editorName} бул материалды ички рецензиялоо этабына жөнөттү."
+
+msgid "editor.submission.decision.sendExternalReview.completed"
+msgstr "Тышкы рецензияга жөнөтүлдү"
+
+msgid "editor.submission.decision.sendExternalReview.completed.description"
+msgstr "{$title} материалы тышкы рецензиялоо этабына жөнөтүлдү."
+
+msgid "editor.submission.decision.backToReview"
+msgstr "Рецензияга кайтаруу"
+
+msgid "editor.submission.decision.backToReview.completed"
+msgstr "Рецензияга кайтарылды"
+
+msgid "editor.submission.decision.backToReview.completed.description"
+msgstr "{$title} материалы рецензиялоо этабына кайтарылды."
+
+msgid "editor.submission.decision.promoteFiles.externalReview"
+msgstr "Рецензиялоо этабына жөнөтүлүүчү файлдарды тандаңыз."
+
+msgid "editor.submission.recommend.sendExternalReview"
+msgstr "Тышкы рецензияга жөнөтүүнү сунуштоо"
+
+msgid "editor.submission.recommend.sendExternalReview.description"
+msgstr "Бул материалды тышкы рецензиялоо этабына жөнөтүүнү сунуштоо."
+
+msgid "publication.chapter.licenseUrl"
+msgstr "Лицензиянын URL дареги"
+
+msgid "publication.chapterDefaultLicenseURL"
+msgstr "Бөлүмдүн демейки лицензиясынын URL дареги"
+
+msgid "submission.copyright.description"
+msgstr ""
+"Бул басмага жөнөтүлгөн материалдардын автордук укук шарттарын окуп, түшүнүп "
+"алыңыз."
+
+msgid "submission.wizard.sectionClosed.message"
+msgstr ""
+"{$contextName} {$section} сериясына материал кабыл албайт. Материалыңызды "
+"калыбына келтирүү үчүн жардам керек болсо, <a "
+"href='mailto:{$email}'>{$name}</a> менен байланышыңыз."
+
+msgid "submission.sectionRestrictedToEditors"
+msgstr "Бул серияга редакция кызматкерлери гана материал жөнөтө алышат."
+
+msgid "submission.wizard.submitting.monograph"
+msgstr "<strong>Монография</strong> жөнөтүлүүдө."
+
+msgid "submission.wizard.submitting.editedVolume"
+msgstr "<strong>Түзүлгөн жыйнак</strong> жөнөтүлүүдө."
+
+msgid "submission.wizard.submitting.editedVolumeInLanguage"
+msgstr ""
+"<strong>{$language}</strong> тилинде <strong>түзүлгөн жыйнак</strong> "
+"жөнөтүлүүдө."
+
+msgid "submission.dashboard.view.reviewInternal"
+msgstr "Ички рецензиядагылардын баары"
+
+msgid "submission.stage.externalReviewWithRound"
+msgstr "Тышкы рецензия ({$round}-раунд)"
+
+msgid "submission.stage.internalReviewWithRound"
+msgstr "Ички рецензия ({$round}-раунд)"
+
+msgid "submission.round"
+msgstr "{$round}&nbsp;-раунд"
+
+msgid "submission.upload.selectComponent"
+msgstr "Компонентти тандоо"
+
+msgid "submission.workflowType"
+msgstr "Материалдын түрү"
+
+msgid "submission.workflowType.description"
+msgstr ""
+"Монография бир же бир нече автор тарабынан толугу менен жазылган эмгек. "
+"Түзүлгөн жыйнакта ар бир бөлүмдүн өз автору болот (бөлүмдөр тууралуу "
+"маалымат бул процесстин кийинки этабында киргизилет.)"
+
+msgid "submission.workflowType.editedVolume"
+msgstr "Түзүлгөн жыйнак: Авторлор өз бөлүмдөрү менен байланыштырылат."
+
+msgid "submission.published"
+msgstr "Өндүрүшкө даяр"
+
+msgid "submission.publicationFormats"
+msgstr "Жарыялоо форматтары"
+
+msgid "manuscript.submissions"
+msgstr "Жөнөтүлгөн кол жазмалар"
+
+msgid "grid.action.editChapter"
+msgstr "Бул бөлүмдү түзөтүү"
+
+msgid "submission.submit.newSubmissionMultiple"
+msgstr "Жаңы материалды бул жерге жөнөтүүнү баштоо:"
+
+msgid "author.isVolumeEditor"
+msgstr "Бул катышуучуну ушул томдун редактору катары белгилөө."
+
+msgid "submission.submit.metadata"
+msgstr "Метаберилиштер"
+
+msgid "submission.submit.nextSteps"
+msgstr "Кийинки кадамдар"
+
+msgid "submission.submit.whatNext.description"
+msgstr ""
+"Басмага материалыңыз тууралуу кабарланды жана сизге ырастоо каты жөнөтүлдү. "
+"Редактор материалды карап чыккандан кийин сиз менен байланышат."
+
+msgid "grid.copyediting.deleteCopyeditorResponse"
+msgstr "Адабий редактордун жүктөгөнүн өчүрүү"
+
+msgid "submission.catalogEntry.new"
+msgstr "Жазуу кошуу"
+
+msgid "submission.catalogEntry.add"
+msgstr "Тандалгандарды каталогго кошуу"
+
+msgid "submission.catalogEntry.selectionMissing"
+msgstr "Каталогго кошуу үчүн жок дегенде бир монография тандашыңыз керек."
+
+msgid "submission.catalogEntry.confirm"
+msgstr "Бул китепти жалпыга ачык каталогго кошуу"
+
+msgid "submission.catalogEntry.confirm.required"
+msgstr "Материал каталогго жайгаштырууга даяр экенин ырастаңыз."
+
+msgid "submission.catalogEntry.isAvailable"
+msgstr "Бул монография жалпыга ачык каталогго кошулууга даяр."
+
+msgid "submission.catalogEntry.enableChapterPublicationDates"
+msgstr "Ар бир бөлүмдүн өз жарыялоо датасы болушу мүмкүн."
+
+msgid "submission.event.publicationFormatMadeAvailable"
+msgstr "\"{$publicationFormatName}\" жарыялоо форматы жеткиликтүү кылынды."
+
+msgid "submission.event.publicationFormatMadeUnavailable"
+msgstr "\"{$publicationFormatName}\" жарыялоо форматы мындан ары жеткиликсиз."
+
+msgid "submission.upload.fileContents"
+msgstr "Материалдын компоненти"
+
+msgid "submission.metadataDescription"
+msgstr ""
+"Бул спецификациялар басманын мазмунун сүрөттөө үчүн колдонулган эл аралык "
+"стандарт болгон Dublin Core метаберилиштер топтомуна негизделген."
+
+msgid "submission.list.countMonographs"
+msgstr "{$count} монография"
+
+msgid "submission.list.itemsOfTotalMonographs"
+msgstr "{$total} монографиянын {$count}"
+
+msgid "submission.list.orderingFeatures"
+msgstr ""
+"Башкы барактагы өзгөчөлөнгөндөрдүн ирээтин өзгөртүү үчүн сүйрөп таштаңыз же "
+"өйдө/ылдый баскычтарын басыңыз."
+
+msgid "submission.list.saveFeatureOrder"
+msgstr "Ирээтти сактоо"
+
+msgid "catalog.browseTitles"
+msgstr "{$numTitles} аталыш"
+
+msgid "publication.invalidSeries"
+msgstr "Бул басылманын сериясы табылган жок."
+
+msgid "publication.required.issue"
+msgstr "Басылма жарыялана электе санга ыйгарылышы керек."
+
+msgid "publication.publish.confirmation"
+msgstr ""
+"Жарыялоонун бардык талаптары аткарылды. Бул каталогдук жазууну жалпыга ачык "
+"кылууну каалайсызбы?"
+
+msgid "submission.publications"
+msgstr "Басылмалар"
+
+msgid "publication.copyrightYearBasis.issueDescription"
+msgstr ""
+"Бул санда жарыялангандан кийин автордук укук жылы автоматтык түрдө коюлат."
+
+msgid "publication.editDisabled"
+msgstr "Бул версия жарыяланган жана аны түзөтүүгө болбойт."
+
+msgid "publication.event.scheduled"
+msgstr "Материалды жарыялоо пландалды."
+
+msgid "publication.event.unpublished"
+msgstr "Материал жарыялоодон алынды."
+
+msgid "publication.invalidSubmission"
+msgstr "Бул басылманын материалы табылган жок."
+
+msgid "publication.publish.requirements"
+msgstr "Муну жарыялоодон мурун төмөнкү талаптар аткарылышы керек."
+
+msgid "submission.license.description"
+msgstr ""
+"Бул жарыялангандан кийин лицензия автоматтык түрдө <a href='{$licenseUrl}' "
+"target='_blank'>{$licenseName}</a> болуп коюлат."
+
+msgid "publication.unschedule.confirm"
+msgstr "Муну жарыялоо пландан алып салууну каалайсызбы?"
+
+msgid "publication.version.details"
+msgstr "{$version} версиясынын жарыялоо маалыматтары"
+
+msgid "publication.chapter.landingPage"
+msgstr "Бөлүмдүн барагы"
+
+msgid "publication.chapter.landingPage.doi.description"
+msgstr "(Бул бөлүмдүн DOI'и болгондуктан, ал дайыма өз барагында көрсөтүлөт.)"
+
+msgid "editor.submission.decision.sendInternalReview.description"
+msgstr "Бул материал ички рецензияга жөнөтүүгө даяр."
+
+msgid "editor.submission.decision.sendInternalReview.completed"
+msgstr "Ички рецензияга жөнөтүлдү"
+
+msgid "editor.submission.decision.sendInternalReview.completed.description"
+msgstr ""
+"{$title} материалы ички рецензиялоо этабына жөнөтүлдү. Эгер ал катты өткөрүп "
+"жиберүүнү тандабасаңыз, авторго кабарланды."
+
+msgid "editor.submission.decision.sendInternalReview.notifyAuthorsDescription"
+msgstr ""
+"Авторлорго бул материал ички рецензияга жөнөтүлө турганын билдирген кат "
+"жөнөтүңүз. Мүмкүн болсо, авторлорго ички рецензиялоо процесси канча убакытка "
+"созулушу мүмкүн экенин жана редакторлордон кийинки жоопту качан күтүүгө "
+"болорун билдириңиз."
+
+msgid "editor.submission.decision.promoteFiles.internalReview"
+msgstr "Ички рецензиялоо этабына жөнөтүлүүчү файлдарды тандаңыз."
+
+msgid "editor.submission.decision.sendExternalReview.log"
+msgstr "{$editorName} бул материалды тышкы рецензиялоо этабына жөнөттү."
+
+msgid "editor.submission.decision.backToReview.description"
+msgstr ""
+"Бул материалды кабыл алуу чечимин жокко чыгарып, аны рецензиялоо этабына "
+"кайтаруу."
+
+msgid "editor.submission.decision.backToReview.log"
+msgstr ""
+"{$editorName} бул материалды кабыл алуу чечимин жокко чыгарып, аны "
+"рецензиялоо этабына кайтарды."
+
+msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
+msgstr ""
+"Авторлорго алардын материалы рецензиялоо этабына кайтарылып жатканын "
+"билдирген кат жөнөтүңүз. Бул чечим эмне үчүн кабыл алынганын түшүндүрүп, "
+"кандай кошумча рецензия жүргүзүлө турганын авторго билдириңиз."
+
+msgid "editor.submission.decision.sendExternalReview.notifyAuthorsDescription"
+msgstr ""
+"Авторлорго бул материал рецензияга жөнөтүлө турганын билдирген кат "
+"жөнөтүңүз. Мүмкүн болсо, авторлорго рецензиялоо процесси канча убакытка "
+"созулушу мүмкүн экенин жана редакторлордон кийинки жоопту качан күтүүгө "
+"болорун билдириңиз."
+
+msgid "editor.submission.recommend.sendExternalReview.log"
+msgstr ""
+"{$editorName} бул материалды тышкы рецензиялоо этабына жөнөтүүнү сунуштады."
+
+msgid "doi.submission.incorrectContext"
+msgstr ""
+"Төмөнкү материал үчүн DOI түзүү мүмкүн болгон жок: {$pubObjectTitle}. Ал "
+"учурдагы басманын контекстинде жок."
+
+msgid "submission.wizard.notAllowed.description"
+msgstr ""
+"Авторлор редакция кызматкерлери тарабынан катталышы керек болгондуктан, бул "
+"басмага материал жөнөтүүгө уруксатыңыз жок. Эгер бул ката деп ойлосоңуз, <a "
+"href='mailto:{$email}'>{$name}</a> менен байланышыңыз."
+
+msgid "submission.sectionNotFound"
+msgstr "Бул материалдын сериясы табылган жок."
+
+msgid "submission.wizard.submitting.monographInLanguage"
+msgstr ""
+"<strong>{$language}</strong> тилинде <strong>монография</strong> жөнөтүлүүдө."
+
+msgid "submission.wizard.chapters.description"
+msgstr ""
+"Бул материалдын бардык бөлүмдөрүн көрсөтүңүз. Эгер түзүлгөн жыйнак жөнөтүп "
+"жатсаңыз, ар бир бөлүм үчүн анын авторлору көрсөтүлгөнүн текшериңиз."

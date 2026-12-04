@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-06 08:08+0000\n"
+"Last-Translator: Petro Bilous <petrobilous@ukr.net>\n"
+"Language-Team: Ukrainian <http://translate.pkp.sfu.ca/projects/omp/"
+"omp-invitation/uk/>\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "acceptInvitation.accountDetails.stepLabel"
+msgstr "{$step} – Створення облікового запису OMP"
+
+msgid "acceptInvitation.accountDetails.stepName"
+msgstr "Створення облікового запису OMP"
+
+msgid "acceptInvitation.detailsReview.nextButtonLabel"
+msgstr "Прийняти та перейти до OMP"
+
+msgid "acceptInvitation.modal.title"
+msgstr "Вам призначено нову роль в OMP"
+
+msgid "userInvitation.enterDetails.stepDescription"
+msgstr "Ви можете запропонувати їм узяти на себе роль в OMP"
+
+msgid "userInvitation.modal.message"
+msgstr ""
+"Користувача {$email} запрошено на нову роль в OMP. Ви зможете дізнатися про "
+"рішення користувача на сторінці «Користувачі та ролі», через сповіщення в "
+"OMP та/або електронною поштою"
+
+msgid "userInvitation.roleTable.journalMasthead"
+msgstr "Редакційний банер е-видавництва"
+
+msgid "userInvitation.search.userFound"
+msgstr "В е-видавництві користувач уже існує"
+
+msgid "userInvitation.search.userNotFound"
+msgstr "У цьому е-видавництві користувач не має жодної ролі"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Знайдіть користувача за допомогою його електронної адреси, імені користувача "
+"або ORCID iD. Для початку введіть принаймні один із цих даних. Якщо такого "
+"користувача не існує, Ви можете запросити його до виконання певних ролей і "
+"долучитися до роботи Вашого е-видавництва. Якщо ж користувач уже є в "
+"системі, Ви можете переглянути інформацію про нього та запросити його до "
+"виконання додаткових ролей."
+
+msgid "userInvitation.sendMail.stepDescription"
+msgstr ""
+"Надішліть користувачеві електронний лист, щоб повідомити про запрошення, "
+"подальші кроки, політику GDPR та верифікацію ORCID"
+
+msgid "acceptInvitation.accountDetails.stepDescription"
+msgstr ""
+"Щоб розпочати роботу з OMP і прийняти нову роль, вам потрібно створити в нас "
+"обліковий запис. Для цього, будь ласка, введіть ім’я користувача й пароль."
+
+msgid "acceptInvitation.detailsReview.stepDescription"
+msgstr "Перегляньте деталі, щоб розпочати виконання нових ролей в OMP"
+
+msgid "acceptInvitation.modal.message"
+msgstr ""
+"Вітаємо з отриманням нової ролі в OMP! Тепер вам можуть бути доступні нові "
+"можливості. Якщо вам знадобиться допомога в опануванні системи, "
+"скористайтеся кнопкою \"Допомога\" (\"Help\"), яка доступна в різних "
+"розділах системи."
+
+msgid "acceptInvitation.verifyOrcid.stepDescription"
+msgstr ""
+"Ви можете підтвердити свій ORCID iD або пропустити цей крок. Якщо Ви "
+"вирішите пропустити це зараз, Ви зможете підтвердити свій ORCID iD пізніше – "
+"у розділі профілю в OMP"
+
+msgid "invitation.role.masthead"
+msgstr "Редакційний банер е-видавництва"
+
+msgid "invitation.wizard.pageTitleDescription"
+msgstr ""
+"Ви запрошуєте користувача обійняти певну роль в OMP, а також бути зазначеним "
+"на редакційному банері е-видавництва"

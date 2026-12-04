@@ -1,0 +1,83 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/"
+"omp-invitation/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "acceptInvitation.accountDetails.stepLabel"
+msgstr "{$step} - OMP каттоо эсебин түзүү"
+
+msgid "acceptInvitation.accountDetails.stepName"
+msgstr "OMP каттоо эсебин түзүү"
+
+msgid "acceptInvitation.detailsReview.nextButtonLabel"
+msgstr "Кабыл алуу жана OMPке өтүү"
+
+msgid "acceptInvitation.detailsReview.stepDescription"
+msgstr "OMPтеги жаңы ролдоруңузду баштоо үчүн маалыматтарды карап чыгыңыз"
+
+msgid "acceptInvitation.modal.title"
+msgstr "Сизге OMPте жаңы роль ыйгарылды"
+
+msgid "invitation.role.masthead"
+msgstr "Басманын редакциялык курамы"
+
+msgid "invitation.wizard.pageTitleDescription"
+msgstr ""
+"Сиз колдонуучуну OMPте роль алууга жана басманын редакциялык курамында "
+"көрсөтүлүүгө чакырып жатасыз"
+
+msgid "userInvitation.roleTable.journalMasthead"
+msgstr "Басманын редакциялык курамы"
+
+msgid "userInvitation.search.userFound"
+msgstr "Колдонуучу басмада мурунтан бар"
+
+msgid "userInvitation.search.userNotFound"
+msgstr "Колдонуучунун бул басмада ролу жок"
+
+msgid "userInvitation.sendMail.stepDescription"
+msgstr ""
+"Колдонуучуга чакыруу, кийинки кадамдар, басманын GDPR саясаттары жана ORCID "
+"ырастоосу тууралуу билдирүү үчүн электрондук кат жөнөтүңүз"
+
+msgid "acceptInvitation.accountDetails.stepDescription"
+msgstr ""
+"OMP менен иштөөнү баштоо жана жаңы ролду кабыл алуу үчүн бизде каттоо эсебин "
+"түзүшүңүз керек. Бул үчүн колдонуучу атын жана сырсөздү киргизиңиз."
+
+msgid "acceptInvitation.modal.message"
+msgstr ""
+"OMPтеги жаңы ролуңуз менен куттуктайбыз! Эми сизге жаңы мүмкүнчүлүктөр "
+"жеткиликтүү болушу мүмкүн. Системаны түшүнүүгө жардам керек болсо, система "
+"боюнча жайгашкан \"Жардам\" баскычын басыңыз."
+
+msgid "acceptInvitation.verifyOrcid.stepDescription"
+msgstr ""
+"ORCID iD'иңизди ырастоону же аны өткөрүп жиберүүнү тандасаңыз болот. Азыр "
+"өткөрүп жиберсеңиз, ORCID iD'иңизди кийинчерээк OMPтеги профилиңизден "
+"ырастай аласыз"
+
+msgid "userInvitation.enterDetails.stepDescription"
+msgstr "Аларды OMPте роль алууга чакырсаңыз болот"
+
+msgid "userInvitation.modal.message"
+msgstr ""
+"{$email} OMPте жаңы ролго чакырылды. Колдонуучунун чечими тууралуу "
+"Колдонуучулар жана ролдор барагынан, OMP билдирүүлөрүңүздөн жана/же "
+"электрондук почтаңыздан маалымат ала аласыз"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Колдонуучуну электрондук почта дареги, колдонуучу аты же ORCID ID аркылуу "
+"издеңиз. Баштоо үчүн жок дегенде бир маалыматты киргизиңиз. Эгер колдонуучу "
+"жок болсо, аны роль алууга жана басмаңыздын бир бөлүгү болууга чакыра "
+"аласыз. Эгер колдонуучу системада мурунтан бар болсо, анын маалыматын көрүп, "
+"кошумча ролдорду алууга чакыра аласыз."
