@@ -1,0 +1,85 @@
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-13 09:06+0000\n"
+"Last-Translator: Cyril Kamburov <cc@intermedia.bg>\n"
+"Language-Team: Bulgarian <http://translate.pkp.sfu.ca/projects/omp/"
+"omp-invitation/bg/>\n"
+"Language: bg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "acceptInvitation.accountDetails.stepLabel"
+msgstr "{$step} - Създаване на OMP акаунт"
+
+msgid "acceptInvitation.detailsReview.nextButtonLabel"
+msgstr "Приемете и продължете към OMP"
+
+msgid "acceptInvitation.detailsReview.stepDescription"
+msgstr "Прегледайте подробностите, за да започнете с новите си роли в OMP"
+
+msgid "acceptInvitation.modal.message"
+msgstr ""
+"Поздравления за новата ви роля в OMP! Вече може да имате достъп до нови "
+"опции. Ако имате нужда от помощ за разбиране на системата, моля, кликнете "
+"върху бутона „Помощ“ в цялата система за насоки."
+
+msgid "acceptInvitation.modal.title"
+msgstr "Назначена ви е нова роля в OMP"
+
+msgid "acceptInvitation.verifyOrcid.stepDescription"
+msgstr ""
+"Можете да изберете да потвърдите вашия ORCID iD или да го пропуснете. Ако "
+"сте избрали да го пропуснете сега, можете да го направите по-късно от "
+"секцията на вашия профил в OMP"
+
+msgid "userInvitation.enterDetails.stepDescription"
+msgstr "Можете да ги поканите да поемат роля в OMP"
+
+msgid "userInvitation.modal.message"
+msgstr ""
+"{$email} е поканен за нова роля в OMP. Можете да получавате актуализации за "
+"решението на потребителя на страницата „Потребители и роли“, в известията си "
+"за OMP и/или на имейл адреса си"
+
+msgid "userInvitation.roleTable.journalMasthead"
+msgstr "Заглавие на издателството (Редакторско каре)"
+
+msgid "invitation.role.masthead"
+msgstr "Заглавие на издателството (Редакторско каре)"
+
+msgid "invitation.wizard.pageTitleDescription"
+msgstr ""
+"Каните потребител да участва в OMP, както и да се появи в заглавието на "
+"издателството (Редакторско каре)"
+
+msgid "userInvitation.search.userFound"
+msgstr "Потребителят вече съществува в това издателство"
+
+msgid "userInvitation.search.userNotFound"
+msgstr "Потребителят няма роля в това издателство"
+
+msgid "userInvitation.searchUser.stepDescription"
+msgstr ""
+"Търсете потребителя, използвайки неговия имейл адрес, потребителско име или "
+"ORCID ID. Въведете поне част от тази информация, за да започнете. Ако "
+"потребителят не съществува, можете да го поканите да поеме роли и да стане "
+"част от вашето електронно издателство. Ако потребителят вече съществува в "
+"системата, можете да видите информацията за него и да го поканите да поеме "
+"допълнителни роли."
+
+msgid "userInvitation.sendMail.stepDescription"
+msgstr ""
+"Изпратете имейл на потребителя, за да го уведомите за поканата, следващите "
+"стъпки, политиките за GDPR и ORCID проверката"
+
+msgid "acceptInvitation.accountDetails.stepDescription"
+msgstr ""
+"За да започнете работа с OMP и да приемете новата роля, ще трябва да "
+"създадете акаунт при нас. За тази цел, моля, въведете потребителско име и "
+"парола."
+
+msgid "acceptInvitation.accountDetails.stepName"
+msgstr "Създаване на OMP акаунт"

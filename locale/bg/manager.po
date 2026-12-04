@@ -1,7 +1,7 @@
 # Cyril Kamburov <cc@intermedia.bg>, 2024, 2025, 2026.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-04-19 01:30+0000\n"
+"PO-Revision-Date: 2026-11-13 09:06+0000\n"
 "Last-Translator: Cyril Kamburov <cc@intermedia.bg>\n"
 "Language-Team: Bulgarian <http://translate.pkp.sfu.ca/projects/omp/manager/"
 "bg/>\n"
@@ -1749,3 +1749,9 @@ msgid "manager.series.form.assignEditors.description"
 msgstr ""
 "Изберете редакторските потребители, които да бъдат автоматично присвоявани "
 "на всички нови публикации в тази поредица."
+
+msgid "manager.setup.enableEnrollmentMasthead.description"
+msgstr ""
+"Ако е необходимо, заглавната част може да се генерира автоматично въз основа "
+"на регистрациите на потребители, включително началната и крайната дата. "
+"Вижте също Настройки > Издателство> Заглавна част."

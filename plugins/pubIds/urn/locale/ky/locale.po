@@ -1,0 +1,250 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/pubIds-urn/"
+"ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "plugins.pubIds.urn.manager.settings.description"
+msgstr "OMPте URN'дерди башкаруу жана колдонуу үчүн URN плагинин жөндөңүз:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjects"
+msgstr "Басманын мазмуну"
+
+msgid "plugins.pubIds.urn.manager.settings.urnObjectsRequired"
+msgstr "URN ыйгарыла турган объекттерди тандаңыз."
+
+msgid "plugins.pubIds.urn.manager.settings.enablePublicationURN"
+msgstr "Монографиялар"
+
+msgid "plugins.pubIds.urn.manager.settings.enableChapterURN"
+msgstr "Бөлүмдөр"
+
+msgid "plugins.pubIds.urn.manager.settings.enableSubmissionFileURN"
+msgstr "Файлдар"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix"
+msgstr "URN префикси"
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnPrefixPattern"
+msgstr ""
+"URN префиксинин үлгүсү \"urn:\"&lt;NID&gt;\":\"&lt;NSS&gt; түрүндө болушу "
+"керек."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix"
+msgstr "URN суффикси"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.example"
+msgstr "Мисалы, press%ppub%r \"pressESPpub100\" URN суффиксин түзөт."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.submissions"
+msgstr "монографиялар үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.chapters"
+msgstr "бөлүмдөр үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.representations"
+msgstr "жарыялоо форматтары үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault"
+msgstr "Демейки үлгүлөрдү колдонуу."
+
+msgid "plugins.pubIds.urn.manager.settings.urnPublicationSuffixPatternRequired"
+msgstr "Монографиялар үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnChapterSuffixPatternRequired"
+msgstr "Бөлүмдөр үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnRepresentationSuffixPatternRequired"
+msgstr "Жарыялоо форматтары үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSubmissionFileSuffixPatternRequired"
+msgstr "Файлдар үчүн URN суффикс үлгүсүн киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo"
+msgstr "Текшерүү саны"
+
+msgid "plugins.pubIds.urn.manager.settings.checkNo.label"
+msgstr ""
+"Текшерүү саны автоматтык түрдө эсептелип, URN'дин акыркы цифрасы катары "
+"аягына кошулат."
+
+msgid "plugins.pubIds.urn.manager.settings.namespace"
+msgstr "Аталыштар мейкиндиги"
+
+msgid "plugins.pubIds.urn.manager.settings.namespace.choose"
+msgstr "Тандоо"
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver.description"
+msgstr "(мисалы, https://nbn-resolving.de)"
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign"
+msgstr "URN'дерди кайра ыйгаруу"
+
+msgid "plugins.pubIds.urn.editor.urn"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.editor.urnObjectTypeRepresentation"
+msgstr "жарыялоо форматы"
+
+msgid "plugins.pubIds.urn.editor.urnObjectTypeSubmissionFile"
+msgstr "файл"
+
+msgid "plugins.pubIds.urn.editor.assigned"
+msgstr "URN бул {$pubObjectType} үчүн ыйгарылды."
+
+msgid "plugins.pubIds.urn.editor.urnSuffixCustomIdentifierNotUnique"
+msgstr ""
+"Берилген URN суффикси башка жарыяланган элемент үчүн колдонулууда. Ар бир "
+"элемент үчүн уникалдуу URN суффиксин киргизиңиз."
+
+msgid "plugins.pubIds.urn.editor.addCheckNo"
+msgstr "Текшерүү санын кошуу"
+
+msgid "plugins.pubIds.urn.editor.assignURN.emptySuffix"
+msgstr "Ыңгайлаштырылган суффикс жок болгондуктан, URN ыйгарууга болбойт."
+
+msgid "plugins.pubIds.urn.editor.assignURN.assigned"
+msgstr "{$pubId} URN'и ыйгарылды."
+
+msgid "plugins.pubIds.urn.form.checkNoRequired"
+msgstr "Текшерүү саны жок."
+
+msgid "plugins.pubIds.urn.editor.urn.description"
+msgstr "URN {$prefix} менен башталышы керек."
+
+msgid "plugins.pubIds.urn.editor.urn.assignUrn"
+msgstr "Ыйгаруу"
+
+msgid "plugins.pubIds.urn.editor.missingPrefix"
+msgstr "URN {$urnPrefix} менен башталышы керек."
+
+msgid "plugins.pubIds.urn.editor.preview.publication"
+msgstr "Бул басылманын URN'и {$urn} болот."
+
+msgid "plugins.pubIds.urn.editor.preview.publication.none"
+msgstr "Бул басылмага URN ыйгарылган эмес."
+
+msgid "plugins.pubIds.urn.editor.preview.chapters"
+msgstr "Бөлүм: {$chapterLabel}"
+
+msgid "plugins.pubIds.urn.editor.preview.submissionFiles"
+msgstr "Файлдар: {$submissionFileLabel}"
+
+msgid "plugins.pubIds.urn.editor.preview.objects"
+msgstr "Элемент"
+
+msgid "plugins.pubIds.urn.displayName"
+msgstr "URN"
+
+msgid "plugins.pubIds.urn.description"
+msgstr ""
+"Бул плагин OMPте монографияларга, бөлүмдөргө, жарыялоо форматтарына жана "
+"файлдарга бирдиктүү ресурс аталыштарын (URN) ыйгарууга мүмкүндүк берет."
+
+msgid "plugins.pubIds.urn.manager.settings.explainURNs"
+msgstr ""
+"Бирдиктүү ресурс аталыштары (URN) ыйгарыла турган жарыялоо объекттерин "
+"тандаңыз:"
+
+msgid "plugins.pubIds.urn.manager.settings.enableRepresentationURN"
+msgstr "Жарыялоо форматтары"
+
+msgid "plugins.pubIds.urn.manager.settings.urnPrefix.description"
+msgstr ""
+"URN префикси URN'дин туруктуу, эч качан өзгөрбөгөн бөлүгү (мисалы, \"urn"
+":nbn:de:0000-\")."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffix.description"
+msgstr ""
+"URN суффикси каалаган түрдө болушу мүмкүн, бирок бирдей URN префикси "
+"ыйгарылган бардык жарыялоо объекттеринин арасында уникалдуу болушу керек:"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern"
+msgstr ""
+"URN суффикстерин түзүү үчүн төмөндө киргизилген үлгүнү колдонуңуз. Басманын "
+"кыскартылган аталышы үчүн %p, монографиянын ID'си үчүн %m, бөлүмдүн ID'си "
+"үчүн %c, жарыялоо форматынын ID'си үчүн %f, файлдын ID'си үчүн %s жана "
+"\"Ыңгайлаштырылган идентификатор\" үчүн %x колдонуңуз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixPattern.files"
+msgstr "файлдар үчүн"
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixDefault.description"
+msgstr ""
+"Монографиялар үчүн %p.%m<br />Бөлүмдөр үчүн %p.%m.c%c<br />Жарыялоо "
+"форматтары үчүн %p.%m.%f<br />Файлдар үчүн %p.%m.%f.%s."
+
+msgid "plugins.pubIds.urn.manager.settings.urnSuffixCustomIdentifier"
+msgstr ""
+"Ар бир жарыяланган элемент үчүн жеке URN суффиксин киргизиңиз. Кошумча URN "
+"киргизүү талаасын ар бир элементтин метаберилиштер барагынан табасыз."
+
+msgid "plugins.pubIds.urn.manager.settings.namespace.description"
+msgstr ""
+"Каттоо үчүн адатта талап кылынуучу туруктуу идентификатордун аталыштар "
+"мейкиндиги (мисалы, Deutsche Nationalbibliothek'те)."
+
+msgid "plugins.pubIds.urn.manager.settings.urnResolver"
+msgstr "Чечүүчүнүн URL дареги"
+
+msgid "plugins.pubIds.urn.manager.settings.form.urnResolverRequired"
+msgstr "Чечүүчүнүн URL дарегин киргизиңиз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.description"
+msgstr ""
+"URN конфигурациясын өзгөртсөңүз, мурунтан ыйгарылган URN'дерге таасир "
+"этпейт. URN конфигурациясы сакталгандан кийин, жаңы жөндөөлөр бардык бар "
+"объекттерге колдонулушу үчүн бардык бар URN'дерди тазалоо максатында бул "
+"баскычты колдонуңуз."
+
+msgid "plugins.pubIds.urn.manager.settings.urnReassign.confirm"
+msgstr "Бардык бар URN'дерди өчүрүүнү каалайсызбы?"
+
+msgid "plugins.pubIds.urn.editor.urnObjectTypeSubmission"
+msgstr "монография"
+
+msgid "plugins.pubIds.urn.editor.urnObjectTypeChapter"
+msgstr "бөлүм"
+
+msgid "plugins.pubIds.urn.editor.customSuffixMissing"
+msgstr "Ыңгайлаштырылган суффикс жок болгондуктан, URN ыйгарууга болбойт."
+
+msgid "plugins.pubIds.urn.editor.patternNotResolved"
+msgstr "URN чечилбеген үлгүнү камтыгандыктан, аны ыйгарууга болбойт."
+
+msgid "plugins.pubIds.urn.editor.canBeAssigned"
+msgstr ""
+"Сиз көрүп жаткан нерсе URN'дин алдын ала көрүнүшү. URN'ди ыйгаруу үчүн "
+"кутучаны белгилеп, форманы сактаңыз."
+
+msgid "plugins.pubIds.urn.editor.clearObjectsURN"
+msgstr "Тазалоо"
+
+msgid "plugins.pubIds.urn.editor.clearObjectsURN.confirm"
+msgstr "Бар URN'ди өчүрүүнү каалайсызбы?"
+
+msgid "plugins.pubIds.urn.editor.assignURN"
+msgstr "{$pubId} URN'ин бул {$pubObjectType} үчүн ыйгаруу"
+
+msgid "plugins.pubIds.urn.editor.assignURN.pattern"
+msgstr "{$pubId} URN'и чечилбеген үлгүнү камтыгандыктан, аны ыйгарууга болбойт."
+
+msgid "plugins.pubIds.urn.editor.missingIssue"
+msgstr "Бул басылма санга ыйгарылмайынча URN түзө албайсыз."
+
+msgid "plugins.pubIds.urn.editor.missingParts"
+msgstr ""
+"URN үлгүсүнүн бир же бир нече бөлүгүндө маалымат жок болгондуктан, URN түзө "
+"албайсыз. Басылманы санга ыйгаруу, басмакананын ID'син коюу же беттердин "
+"номерлерин киргизүү керек болушу мүмкүн."
+
+msgid "plugins.pubIds.urn.editor.preview.publicationFormats"
+msgstr "Жарыялоо форматы: {$publicationFormatLabel}"

@@ -1,0 +1,37 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/"
+"blocks-browse/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "plugins.block.browse"
+msgstr "Карап чыгуу"
+
+msgid "plugins.block.browse.displayName"
+msgstr "Карап чыгуу блогу"
+
+msgid "plugins.block.browse.description"
+msgstr "Бул плагин каптал панелге \"карап чыгуу\" куралдарын кошот."
+
+msgid "plugins.block.browse.settings"
+msgstr "Жөндөөлөр"
+
+msgid "plugins.block.browse.settings.title"
+msgstr "Карап чыгуу мүмкүнчүлүктөрү"
+
+msgid "plugins.block.browse.newReleases"
+msgstr "Жаңы чыгарылыштар"
+
+msgid "plugins.block.browse.category"
+msgstr "Категориялар"
+
+msgid "plugins.block.browse.series"
+msgstr "Сериялар"

@@ -1,16 +1,17 @@
 # Hüseyin Körpeoğlu <yoruyenturk@hotmail.com>, 2021, 2022.
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2022-01-10 09:39+0000\n"
-"Last-Translator: Hüseyin Körpeoğlu <yoruyenturk@hotmail.com>\n"
+"PO-Revision-Date: 2026-11-17 16:58+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
 "Language-Team: Turkish <http://translate.pkp.sfu.ca/projects/omp/submission/"
-"tr_TR/>\n"
-"Language: tr_TR\n"
+"tr/>\n"
+"Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 3.9.1\n"
+"X-Generator: Weblate 4.18.2\n"
 
 msgid "submission.upload.selectComponent"
 msgstr "Bileşeni Seçin"
@@ -131,6 +132,12 @@ msgstr "Yeni Gönderi"
 
 msgid "submission.submit.upload"
 msgstr "Gönderi yükle"
+
+msgid "author.volumeEditor"
+msgstr "Cilt Editörü"
+
+msgid "author.isVolumeEditor"
+msgstr "Bu katılımcıyı bu cildin editörü olarak tanımlayın."
 
 msgid "submission.submit.seriesPosition"
 msgstr "Dizi Konumu"
@@ -453,123 +460,175 @@ msgstr "Kısım Sayfası"
 
 msgid "publication.chapter.hasLandingPage"
 msgstr ""
+"Bu bölümü kendi sayfasında göster ve kitabın içindekiler tablosundan bu "
+"sayfaya bağlantı ver."
 
 msgid "publication.publish.success"
-msgstr ""
+msgstr "Yayın durumu başarıyla değiştirildi."
 
 msgid "chapter.volume"
 msgstr "Cilt"
 
 msgid "submission.withoutChapter"
-msgstr ""
+msgstr "{$name}: Bu bölüm olmadan"
 
 msgid "submission.chapterCreated"
-msgstr ""
+msgstr " Bölüm oluşturuldu"
 
 msgid "chapter.pages"
 msgstr "Sayfalar"
 
 msgid "editor.submission.decision.sendInternalReview"
-msgstr ""
+msgstr "İç Değerlendirmeye Gönder"
 
 msgid "editor.submission.decision.sendInternalReview.description"
-msgstr ""
+msgstr "Bu gönderi iç değerlendirmeye gönderilmeye hazır."
 
 msgid "editor.submission.decision.sendInternalReview.log"
-msgstr ""
+msgstr "{$editorName} bu gönderiyi iç değerlendirme aşamasına gönderdi."
 
 msgid "editor.submission.decision.sendInternalReview.completed"
-msgstr ""
+msgstr "İç Değerlendirmeye Gönderildi"
 
 msgid "editor.submission.decision.sendInternalReview.completed.description"
 msgstr ""
+"{$title} başlıklı gönderi iç değerlendirme aşamasına gönderildi. Bu e-"
+"postayı atlamayı seçmediyseniz yazar bilgilendirildi."
 
 msgid "editor.submission.decision.sendInternalReview.notifyAuthorsDescription"
 msgstr ""
+"Yazarlara bu gönderinin iç değerlendirmeye gönderileceğini bildiren bir e-"
+"posta gönderin. Mümkünse yazarlara iç değerlendirme sürecinin ne kadar "
+"sürebileceği ve editörlerden ne zaman yeniden haber bekleyebilecekleri "
+"hakkında bilgi verin."
 
 msgid "editor.submission.decision.promoteFiles.internalReview"
-msgstr ""
+msgstr "İç değerlendirme aşamasına gönderilecek dosyaları seçin."
 
 msgid "editor.submission.decision.sendExternalReview.log"
-msgstr ""
+msgstr "{$editorName} bu gönderiyi dış değerlendirme aşamasına gönderdi."
 
 msgid "editor.submission.decision.sendExternalReview.completed"
-msgstr ""
+msgstr "Dış Değerlendirmeye Gönderildi"
 
 msgid "editor.submission.decision.sendExternalReview.completed.description"
-msgstr ""
+msgstr "{$title} başlıklı gönderi dış değerlendirme aşamasına gönderildi."
 
 msgid "editor.submission.decision.backToReview"
-msgstr ""
+msgstr "Değerlendirmeye Geri Gönder"
 
 msgid "editor.submission.decision.backToReview.description"
 msgstr ""
+"Bu gönderiyi kabul etme kararını geri al ve gönderiyi değerlendirme "
+"aşamasına geri gönder."
 
 msgid "editor.submission.decision.backToReview.log"
 msgstr ""
+"{$editorName} bu gönderiyi kabul etme kararını geri aldı ve gönderiyi "
+"değerlendirme aşamasına geri gönderdi."
 
 #, fuzzy
 msgid "editor.submission.decision.backToReview.completed"
-msgstr ""
+msgstr "Değerlendirmeye Geri Gönderildi"
 
 #, fuzzy
 msgid "editor.submission.decision.backToReview.completed.description"
-msgstr ""
+msgstr "{$title} başlıklı gönderi değerlendirme aşamasına geri gönderildi."
 
 #, fuzzy
 msgid "editor.submission.decision.backToReview.notifyAuthorsDescription"
 msgstr ""
+"Yazarlara gönderilerinin değerlendirme aşamasına geri gönderildiğini "
+"bildiren bir e-posta gönderin. Bu kararın neden verildiğini açıklayın ve "
+"yazarı hangi ek değerlendirmenin yapılacağı konusunda bilgilendirin."
 
 msgid "editor.submission.decision.sendExternalReview.notifyAuthorsDescription"
 msgstr ""
+"Yazarlara bu gönderinin hakem değerlendirmesine gönderileceğini bildiren bir "
+"e-posta gönderin. Mümkünse yazarlara hakem değerlendirmesi sürecinin ne "
+"kadar sürebileceği ve editörlerden ne zaman yeniden haber bekleyebilecekleri "
+"hakkında bilgi verin."
 
 msgid "editor.submission.decision.promoteFiles.externalReview"
-msgstr ""
+msgstr "Değerlendirme aşamasına gönderilecek dosyaları seçin."
 
 msgid "editor.submission.recommend.sendExternalReview"
-msgstr ""
+msgstr "Dış Değerlendirmeye Gönderilmesini Öner"
 
 msgid "editor.submission.recommend.sendExternalReview.description"
-msgstr ""
+msgstr "Bu gönderinin dış değerlendirme aşamasına gönderilmesini öner."
 
 msgid "editor.submission.recommend.sendExternalReview.log"
 msgstr ""
+"{$editorName} bu gönderinin dış değerlendirme aşamasına gönderilmesini "
+"önerdi."
 
 msgid "doi.submission.incorrectContext"
 msgstr ""
+"Şu gönderi için DOI oluşturulamadı: {$pubObjectTitle}. Gönderi mevcut "
+"yayınevi bağlamında bulunmuyor."
 
 msgid "publication.chapter.licenseUrl"
-msgstr ""
+msgstr "Lisans URL'si"
 
 msgid "publication.chapterDefaultLicenseURL"
-msgstr ""
+msgstr "Varsayılan Bölüm Lisansı URL'si"
 
 msgid "submission.copyright.description"
 msgstr ""
+"Lütfen bu yayınevine yapılan gönderilere ilişkin telif hakkı koşullarını "
+"okuyun ve anlayın."
 
 msgid "submission.wizard.notAllowed.description"
 msgstr ""
+"Yazarların editoryal ekip tarafından kaydedilmesi gerektiğinden bu "
+"yayınevine gönderi yapmanıza izin verilmiyor. Bunun bir hata olduğunu "
+"düşünüyorsanız lütfen <a href='mailto:{$email}'>{$name}</a> ile iletişime "
+"geçin."
 
 msgid "submission.wizard.sectionClosed.message"
 msgstr ""
+"{$contextName}, {$section} serisine gönderi kabul etmiyor. Gönderinizi "
+"kurtarmak için yardıma ihtiyacınız varsa lütfen <a "
+"href='mailto:{$email}'>{$name}</a> ile iletişime geçin."
 
 msgid "submission.sectionNotFound"
-msgstr ""
+msgstr "Bu gönderinin serisi bulunamadı."
 
 msgid "submission.sectionRestrictedToEditors"
-msgstr ""
+msgstr "Bu seriye yalnızca editoryal ekip gönderi yapabilir."
 
 msgid "submission.wizard.submitting.monograph"
-msgstr ""
+msgstr "Bir <strong>Monografi</strong> gönderiliyor."
 
 msgid "submission.wizard.submitting.monographInLanguage"
 msgstr ""
+"<strong>{$language}</strong> dilinde bir <strong>Monografi</strong> "
+"gönderiliyor."
 
 msgid "submission.wizard.submitting.editedVolume"
-msgstr ""
+msgstr "Bir <strong>Editörlü Kitap</strong> gönderiliyor."
 
 msgid "submission.wizard.submitting.editedVolumeInLanguage"
 msgstr ""
+"<strong>{$language}</strong> dilinde bir <strong>Editörlü Kitap</strong> "
+"gönderiliyor."
 
 msgid "submission.wizard.chapters.description"
 msgstr ""
+"Lütfen bu gönderinin tüm bölümlerini girin. Editörlü bir kitap "
+"gönderiyorsanız, her bölüm için o bölümün katkıda bulunanlarının "
+"belirtildiğinden emin olun."
+
+msgid "publication.chapter.landingPage.doi.description"
+msgstr ""
+"(Bu bölümün DOI'si olduğu için her zaman kendi sayfasında gösterilecektir.)"
+
+msgid "submission.stage.externalReviewWithRound"
+msgstr "Dış Değerlendirme ({$round}. Tur)"
+
+msgid "submission.dashboard.view.reviewInternal"
+msgstr "İç değerlendirmedekilerin tümü"
+
+msgid "submission.stage.internalReviewWithRound"
+msgstr "İç Değerlendirme ({$round}. Tur)"

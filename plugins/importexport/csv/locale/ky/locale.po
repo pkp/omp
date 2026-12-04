@@ -1,0 +1,76 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/"
+"importexport-csv/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "plugins.importexport.csv.fileDoesNotExist"
+msgstr "\"{$filename}\" файлы жок. Чыгуу."
+
+msgid "plugins.importexport.csv.unknownUser"
+msgstr "Белгисиз колдонуучу: \"{$username}\". Чыгуу."
+
+msgid "plugins.importexport.csv.unknownLocale"
+msgstr "Белгисиз тил: \"{$locale}\". Өткөрүп жиберилүүдө."
+
+msgid "plugins.importexport.csv.noGenre"
+msgstr "Кол жазма жанры жок. Чыгуу."
+
+msgid "plugins.importexport.csv.import.submission"
+msgstr "Материал: '{$title}' ийгиликтүү импорттолду."
+
+msgid "plugins.importexport.csv.import.success.description"
+msgstr ""
+"Импорттоо ийгиликтүү болду. Ийгиликтүү импорттолгон элементтер төмөндө "
+"келтирилген."
+
+msgid "plugins.importexport.csv.invalidAuthor"
+msgstr "\"{$author}\" автору жараксыз форматта болгондуктан өткөрүп жиберилди."
+
+msgid "plugins.importexport.csv.displayName"
+msgstr "Табуляция менен бөлүнгөн мазмунду импорттоо плагини"
+
+msgid "plugins.importexport.csv.description"
+msgstr ""
+"Табуляция менен бөлүнгөн маалыматтардан басмаларга материалдарды импорттоо."
+
+msgid "plugins.importexport.csv.cliOnly"
+msgstr ""
+"\n"
+"\t\t<p>Бул плагин учурда буйрук сабы аркылуу гана иштейт. Кошумча маалымат "
+"үчүн...\n"
+"<pre>php tools/importExport.php CSVImportExportPlugin</pre>\n"
+"...аткарыңыз.</p>\n"
+"\t"
+
+msgid "plugins.importexport.csv.cliUsage"
+msgstr ""
+"CSV маалыматтарын OMPке импорттоо үчүн буйрук сабынын куралы\n"
+"Колдонуу:\n"
+"{$scriptName} [--dry-run] fileName.csv username\n"
+"--dry-run параметрин өзгөртүүлөрсүз сыноо үчүн колдонсо болот.\n"
+"Материалдарды ыйгаргыңыз келген колдонуучунун атын көрсөтүңүз.\n"
+
+msgid "plugins.importexport.csv.unknownPress"
+msgstr "Белгисиз басма: \"{$contextPath}\". Өткөрүп жиберилүүдө."
+
+msgid "plugins.importexport.csv.noAuthorGroup"
+msgstr ""
+"{$press} басмасында демейки авторлор тобу жок. Бул материал өткөрүп "
+"жиберилүүдө."
+
+msgid "plugins.importexport.csv.noSeries"
+msgstr "{$seriesPath} серия жолу жок. Аны бул материалга кошуу мүмкүн эмес."
+
+msgid "plugins.importexport.csv.invalidHeader"
+msgstr ""
+"CSV файлы жок же анын баш сабы жараксыз; плагин папкасындагы \"sample.csv\" "
+"үлгү файлын караңыз."

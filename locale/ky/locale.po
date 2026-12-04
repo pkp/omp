@@ -1,0 +1,1607 @@
+# Mahmut  VURAL <mahmut.vural@outlook.com>, 2026.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-11-18 15:33+0000\n"
+"Last-Translator: Mahmut  VURAL <mahmut.vural@outlook.com>\n"
+"Language-Team: Kyrgyz <http://translate.pkp.sfu.ca/projects/omp/locale/ky/>\n"
+"Language: ky\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 4.18.2\n"
+
+msgid "monograph.audience.success"
+msgstr "Аудитория тууралуу маалымат жаңыртылды."
+
+msgid "monograph.audience.rangeTo"
+msgstr "Аудитория диапазону (чейин)"
+
+msgid "monograph.languages"
+msgstr "Тилдер (англис, француз, испан)"
+
+msgid "monograph.publicationFormatDetails"
+msgstr "Жеткиликтүү жарыялоо форматы тууралуу маалымат: {$format}"
+
+msgid "monograph.type"
+msgstr "Материалдын түрү"
+
+msgid "monograph.proofReadingDescription"
+msgstr ""
+"Макет редактору бул жерге жарыялоого даярдалган өндүрүшкө даяр файлдарды "
+"жүктөйт. Авторлорду жана башкаларды беттердин корректурасын окууга дайындоо "
+"үчүн <em>+Дайындоо</em> баскычын колдонуңуз; оңдолгон файлдар жарыялоого "
+"чейин бекитүү үчүн жүктөлөт."
+
+msgid "monograph.publicationFormat.imprint"
+msgstr "Импринт (бренд аталышы)"
+
+msgid "monograph.publicationFormat.pageCounts"
+msgstr "Беттердин саны"
+
+msgid "monograph.publicationFormat.productIdentifierType"
+msgstr "Продукттун идентификациясы"
+
+msgid "monograph.publicationFormat.returnInformation"
+msgstr "Кайтарылуучулук белгиси"
+
+msgid "monograph.publicationFormat.productFileSize.override"
+msgstr "Файлдын өлчөмүн өзүңүз киргизесизби?"
+
+msgid "monograph.publicationFormat.productThickness"
+msgstr "Калыңдыгы"
+
+msgid "monograph.publicationFormat.productWeight"
+msgstr "Салмагы"
+
+msgid "monograph.publicationFormat.technicalProtection"
+msgstr "Санариптик техникалык коргоо"
+
+msgid "monograph.publicationFormat.taxType"
+msgstr "Салыктын түрү"
+
+msgid "monograph.publicationFormat.isApproved"
+msgstr ""
+"Бул жарыялоо форматынын метаберилиштерин китептин каталогдук жазуусуна кошуу."
+
+msgid "monograph.publicationFormat.noCodesAssigned"
+msgstr "Идентификациялык код жок."
+
+msgid "monograph.publicationFormat.missingONIXFields"
+msgstr "Айрым метаберилиш талаалары толтурулган эмес."
+
+msgid "monograph.publicationFormat.formatDoesNotExist"
+msgstr ""
+"<p>Сиз тандаган жарыялоо форматы бул монография үчүн мындан ары жок.</p>"
+
+msgid "grid.catalogEntry.remoteURL"
+msgstr "Тышкы сайттагы мазмундун URL дареги"
+
+msgid "grid.catalogEntry.isbn13.description"
+msgstr "13 орундуу ISBN коду, мисалы 978-951-98548-9-2."
+
+msgid "grid.catalogEntry.monographRequired"
+msgstr "Монографиянын ID'си талап кылынат."
+
+msgid "grid.catalogEntry.approvedRepresentation.title"
+msgstr "Форматты бекитүү"
+
+msgid "grid.catalogEntry.approvedRepresentation.message"
+msgstr ""
+"<p>Бул форматтын метаберилиштерин бекитиңиз. Метаберилиштерди ар бир "
+"форматтын Түзөтүү панелинен текшерсе болот.</p>"
+
+msgid "grid.catalogEntry.availableRepresentation.message"
+msgstr ""
+"<p>Бул форматты <em>окурмандарга жеткиликтүү</em> кылыңыз. Жүктөп алынуучу "
+"файлдар жана башка таратуулар китептин каталогдук жазуусунда көрүнөт.</p>"
+
+msgid "grid.catalogEntry.fileSizeRequired"
+msgstr "Санариптик форматтар үчүн файлдын өлчөмү талап кылынат."
+
+msgid "grid.catalogEntry.codeRequired"
+msgstr "Идентификациялык код талап кылынат."
+
+msgid "grid.catalogEntry.salesRightsROW.tip"
+msgstr ""
+"Бул сатуу укуктары жазуусун форматыңыз үчүн жалпы жазуу катары колдонуу үчүн "
+"бул кутучаны белгилеңиз. Бул учурда өлкөлөрдү жана аймактарды тандоонун "
+"кереги жок."
+
+msgid "grid.catalogEntry.publicationDates"
+msgstr "Жарыялоо даталары"
+
+msgid "grid.catalogEntry.roleRequired"
+msgstr "Өкүлдүн ролу талап кылынат."
+
+msgid "grid.catalogEntry.dateRequired"
+msgstr ""
+"Дата талап кылынат жана датанын мааниси тандалган дата форматына дал келиши "
+"керек."
+
+msgid "grid.catalogEntry.representativeName"
+msgstr "Аты"
+
+msgid "grid.catalogEntry.representativePhone"
+msgstr "Телефон"
+
+msgid "grid.catalogEntry.representativeEmail"
+msgstr "Электрондук почта дареги"
+
+msgid "grid.catalogEntry.representativeWebsite"
+msgstr "Веб-сайт"
+
+msgid "grid.catalogEntry.representativeIdType"
+msgstr "Өкүлдүн ID түрү (GLN сунушталат)"
+
+msgid "grid.catalogEntry.representativesDescription"
+msgstr ""
+"Эгер кардарларыңызга кызматтарды өзүңүз көрсөтсөңүз, төмөнкү бөлүмдү бош "
+"калтырсаңыз болот."
+
+msgid "grid.action.formatInCatalogEntry"
+msgstr "Формат каталогдук жазууда көрүнөт"
+
+msgid "grid.action.approveProof"
+msgstr "Корректураны индекстөө жана каталогго кошуу үчүн бекитүү"
+
+msgid "grid.action.featureMonograph"
+msgstr "Муну каталогдун каруселинде өзгөчөлөп көрсөтүү"
+
+msgid "grid.action.addRights"
+msgstr "Сатуу укуктарын кошуу"
+
+msgid "grid.action.editRights"
+msgstr "Бул укуктарды түзөтүү"
+
+msgid "grid.action.editDate"
+msgstr "Бул датаны түзөтүү"
+
+msgid "grid.action.moreAnnouncements"
+msgstr "Басманын жарыялар барагына өтүү"
+
+msgid "grid.action.availableRepresentation"
+msgstr "Бул форматты бекитүү/четке кагуу"
+
+msgid "catalog.manage.filter.searchByAuthorOrTitle"
+msgstr "Аталыш же автор боюнча издөө"
+
+msgid "catalog.manage.isFeatured"
+msgstr "Бул монография өзгөчөлөнгөн. Өзгөчөлөөнү алып салуу."
+
+msgid "series.featured.description"
+msgstr "Бул серия негизги навигацияда көрүнөт"
+
+msgid "catalog.manage.isNewRelease"
+msgstr "Бул монография жаңы чыгарылыш. Жаңы чыгарылыш белгисин алып салуу."
+
+msgid "catalog.manage.findSubmissions"
+msgstr "Каталогго кошуу үчүн монографияларды табуу"
+
+msgid "catalog.noTitlesSearch"
+msgstr "\"{$searchQuery}\" суроосуна дал келген аталыштар табылган жок."
+
+msgid "catalog.manage.series.issn.equalValidation"
+msgstr "Онлайн жана басма ISSN бирдей болбошу керек."
+
+msgid "catalog.foundTitleSearch"
+msgstr "\"{$searchQuery}\" суроосуна дал келген бир аталыш табылды."
+
+msgid "catalog.manage.homepageDescription"
+msgstr ""
+"Тандалган китептердин мукаба сүрөттөрү башкы барактын жогору жагында "
+"жылдырылуучу топтом катары көрүнөт. Китепти каруселге кошуу үчүн 'Өзгөчөлөө' "
+"баскычын, андан кийин жылдызчаны басыңыз; жаңы чыгарылыш катары көрсөтүү "
+"үчүн илеп белгисин басыңыз; ирээтин өзгөртүү үчүн сүйрөп таштаңыз."
+
+msgid "catalog.manage.seriesDescription"
+msgstr ""
+"Бул серия үчүн өзгөчөлөнгөн китепти тандоо үчүн 'Өзгөчөлөө' баскычын, андан "
+"кийин жылдызчаны басыңыз; ирээтин өзгөртүү үчүн сүйрөп таштаңыз. Сериялар "
+"категориянын ичинде же өз алдынча редактор(лор) жана серия аталышы менен "
+"аныкталат."
+
+msgid "catalog.categories"
+msgstr "Категориялар"
+
+msgid "catalog.manage.categoryFeatured"
+msgstr "Категорияда өзгөчөлөнгөн"
+
+msgid "catalog.loginRequiredForPayment"
+msgstr ""
+"Көңүл буруңуз: Нерселерди сатып алуу үчүн адегенде системага кирүү керек. "
+"Сатып алуу үчүн нерсени тандаганда сиз кирүү барагына багытталасыз. Ачык "
+"жеткиликтүүлүк белгиси коюлган нерселерди системага кирбей эле акысыз жүктөп "
+"алууга болот."
+
+msgid "catalog.manage.newReleaseSuccess"
+msgstr "Монография жаңы чыгарылыш катары белгиленди."
+
+msgid "catalog.sortBy.seriesPositionAsc"
+msgstr "Сериядагы орду (эң кичинесинен)"
+
+msgid "catalog.manage.feature.seriesNewRelease"
+msgstr "Сериядагы жаңы чыгарылыш"
+
+msgid "submission.search"
+msgstr "Китеп издөө"
+
+msgid "common.listbuilder.completeForm"
+msgstr "Форманы толук толтуруңуз."
+
+msgid "common.homePageHeader.altText"
+msgstr "Башкы барактын баш бөлүгү"
+
+msgid "navigation.catalog.administration.short"
+msgstr "Администрация"
+
+msgid "navigation.infoForAuthors.long"
+msgstr "Авторлор үчүн маалымат"
+
+msgid "navigation.linksAndMedia"
+msgstr "Шилтемелер жана социалдык тармактар"
+
+msgid "navigation.navigationMenus.newRelease.description"
+msgstr "Жаңы чыгарылыштарыңызга шилтеме."
+
+msgid "context.current"
+msgstr "Учурдагы басма:"
+
+msgid "user.authorization.representationNotFound"
+msgstr "Суралган жарыялоо форматы табылган жок."
+
+msgid "user.noRoles.regReviewerClosed"
+msgstr "Рецензент катары катталуу: Рецензенттерди каттоо учурда өчүрүлгөн."
+
+msgid "user.reviewerPrompt.optin"
+msgstr ""
+"Ооба, бул басмага жөнөтүлгөн материалдарды рецензиялоо өтүнүчтөрү менен мага "
+"кайрылууларын каалайм."
+
+msgid "user.register.noContextReviewerInterests"
+msgstr ""
+"Эгер кайсы бир басмада рецензент болууну сурасаңыз, кызыккан тармактарыңызды "
+"киргизиңиз."
+
+msgid "user.role.copyeditors"
+msgstr "Адабий редакторлор"
+
+msgid "user.register.selectContext"
+msgstr "Катталуу үчүн басманы тандаңыз:"
+
+msgid "user.register.registrationDisabled"
+msgstr "Бул басма учурда колдонуучуларды каттоону кабыл албайт."
+
+msgid "user.register.reviewerDescriptionNoInterests"
+msgstr "Басмага жөнөтүлгөн материалдарды рецензиялоого даяр."
+
+msgid "user.register.reviewerInterests"
+msgstr ""
+"Рецензиялоо кызыкчылыктарын көрсөтүңүз (тармактар жана изилдөө ыкмалары):"
+
+msgid "user.register.form.privacyConsentThisContext"
+msgstr ""
+"Ооба, маалыматтарымдын ушул басманын <a href=\"{$privacyUrl}\" target="
+"\"_blank\">купуялуулук саясатына</a> ылайык чогултулушуна жана сакталышына "
+"макулмун."
+
+msgid "about.onlineSubmissions.viewSubmissions"
+msgstr "күтүүдөгү материалдарыңызды көрүү"
+
+msgid "about.submissionPreparationChecklist.description"
+msgstr ""
+"Материал жөнөтүү процессинин бир бөлүгү катары авторлор материалынын төмөнкү "
+"бардык пункттарга шайкештигин белгилеп чыгышы керек; бул көрсөтмөлөргө "
+"ылайык келбеген материалдар авторлорго кайтарылышы мүмкүн."
+
+msgid "about.aboutThisPublishingSystem"
+msgstr ""
+"OMP/PKP жарыялоо системасы, платформасы жана иш агымы тууралуу кошумча "
+"маалымат."
+
+msgid "about.aboutOMPPress"
+msgstr ""
+"Бул басма Open Monograph Press {$ompVersion} программасын колдонот. Бул "
+"Public Knowledge Project тарабынан иштелип чыккан, колдоого алынган жана GNU "
+"General Public License лицензиясы боюнча акысыз таратылган ачык булактуу "
+"басманы башкаруу жана жарыялоо программасы. <a href=\"https://pkp.sfu.ca/\""
+">Программа тууралуу кененирээк билүү</a> үчүн PKP сайтына кириңиз. Басма "
+"жана басмага материал жөнөтүү боюнча суроолор менен түздөн-түз <a href=\""
+"{$contactUrl}\">басмага кайрылыңыз</a>."
+
+msgid "about.aboutOMPSite"
+msgstr ""
+"Бул басма Open Monograph Press {$ompVersion} программасын колдонот. Бул "
+"Public Knowledge Project тарабынан иштелип чыккан, колдоого алынган жана GNU "
+"General Public License лицензиясы боюнча акысыз таратылган ачык булактуу "
+"басманы башкаруу жана жарыялоо программасы. <a href=\"https://pkp.sfu.ca/\""
+">Программа тууралуу кененирээк билүү</a> үчүн PKP сайтына кириңиз. Сайттагы "
+"басмалар жана аларга материал жөнөтүү боюнча суроолор менен түздөн-түз "
+"сайтка кайрылыңыз."
+
+msgid "installer.installationInstructions"
+msgstr ""
+"<p>Public Knowledge Project'тин <strong>Open Monograph Press {$version}</"
+"strong> программасын жүктөп алганыңыз үчүн рахмат. Улантуудан мурун бул "
+"программа менен келген <a href=\"{$baseUrl}/README.md\">README</a> файлын "
+"окуңуз. Public Knowledge Project жана анын программалык долбоорлору тууралуу "
+"кененирээк маалымат алуу үчүн <a href=\"https://pkp.sfu.ca/\" target=\"_blank"
+"\">PKP сайтына</a> кириңиз. Open Monograph Press боюнча ката тууралуу "
+"билдирүүлөрүңүз же техникалык колдоо суроолоруңуз болсо, <a href=\"https"
+"://forum.pkp.sfu.ca\" target=\"_blank\">колдоо форумуна</a> кайрылыңыз же "
+"PKP'тин онлайн <a href=\"https://github.com/pkp/pkp-lib/issues/\" target="
+"\"_blank\">каталарды каттоо системасына</a> кириңиз. Байланышуунун "
+"артыкчылыктуу жолу колдоо форуму болсо да, командага <a href=\"mailto:pkp."
+"contact@gmail.com\">pkp.contact@gmail.com</a> дарегине кат жазсаңыз "
+"болот.</p>"
+
+msgid "installer.upgradeInstructions"
+msgstr ""
+"<h4>OMP версиясы {$version}</h4>\n"
+"\n"
+"<p>Public Knowledge Project'тин <strong>Open Monograph Press</strong> "
+"программасын жүктөп алганыңыз үчүн рахмат. Улантуудан мурун <a href=\""
+"{$baseUrl}/README.md\">README</a> файлын жана <a href=\"https://docs.pkp.sfu."
+"ca/dev/upgrade-guide)\">Жаңыртуу колдонмосун</a> окуңуз. Public Knowledge "
+"Project жана анын программалык долбоорлору тууралуу кененирээк маалымат алуу "
+"үчүн <a href=\"https://pkp.sfu.ca/\" target=\"_blank\">PKP сайтына</a> "
+"кириңиз. Open Monograph Press боюнча ката тууралуу билдирүүлөрүңүз же "
+"техникалык колдоо суроолоруңуз болсо, <a href=\"https://forum.pkp.sfu.ca\" "
+"target=\"_blank\">колдоо форумуна</a> кайрылыңыз же PKP'тин онлайн <a href="
+"\"https://github.com/pkp/pkp-lib/issues\" target=\"_blank\">каталарды каттоо "
+"системасына</a> кириңиз. Байланышуунун артыкчылыктуу жолу колдоо форуму "
+"болсо да, командага <a href=\"mailto:pkp.contact@gmail.com\">pkp."
+"contact@gmail.com</a> дарегине кат жазсаңыз болот.</p>\n"
+"<p>Улантуудан мурун маалымат базаңыздын, файлдар каталогуңуздун жана OMP "
+"орнотуу каталогуңуздун камдык көчүрмөсүн алуу <strong>катуу "
+"сунушталат</strong>.</p>"
+
+msgid "installer.filesDirInstructions"
+msgstr ""
+"Жүктөлгөн файлдар сактала турган бар каталогдун толук жолун киргизиңиз. Бул "
+"каталогго вебден түздөн-түз кирүүгө мүмкүн болбошу керек. <strong>Орнотуудан "
+"мурун бул каталог бар экенин жана ага жазууга болорун текшериңиз.</strong> "
+"Windows жолдорунда түз сызык колдонулушу керек, мисалы \"C:/mypress/files\"."
+
+msgid "installer.databaseSettingsInstructions"
+msgstr ""
+"OMP өз маалыматтарын сактоо үчүн SQL маалымат базасына кирүүнү талап кылат. "
+"Колдоого алынган маалымат базаларынын тизмеси үчүн жогорудагы системалык "
+"талаптарды караңыз. Төмөнкү талааларга маалымат базасына туташуу үчүн "
+"колдонула турган жөндөөлөрдү киргизиңиз."
+
+msgid "installer.overwriteConfigFileInstructions"
+msgstr ""
+"<h4>МААНИЛҮҮ!</h4>\n"
+"<p>Орноткуч конфигурация файлын автоматтык түрдө кайра жаза алган жок. "
+"Системаны колдонуудан мурун <tt>config.inc.php</tt> файлын ылайыктуу текст "
+"редакторунда ачып, анын мазмунун төмөнкү текст талаасындагы мазмун менен "
+"алмаштырыңыз.</p>"
+
+msgid "installer.installationComplete"
+msgstr ""
+"<p>OMP орнотуу ийгиликтүү аяктады.</p>\n"
+"<p>Системаны колдонууну баштоо үчүн мурунку бетте киргизилген колдонуучу аты "
+"жана сырсөз менен <a href=\"{$loginUrl}\">кириңиз</a>.</p>\n"
+"<p>Коопсуздук эскертүүлөрүн жана келечектеги чыгарылыштар, жаңы плагиндер "
+"жана пландалган мүмкүнчүлүктөр тууралуу жаңылыктарды алуу үчүн <a href="
+"\"https://forum.pkp.sfu.ca\" target=\"_new\">коомчулук форумуна</a> кириңиз "
+"же <a href=\"https://pkp.sfu.ca/developer-newsletter\" target=\"_new\">иштеп "
+"чыгуучулар бюллетенине</a> жазылыңыз.</p>"
+
+msgid "log.editor.decision"
+msgstr ""
+"{$submissionId} монографиясы боюнча редактордун чечими ({$decision}) "
+"{$editorName} тарабынан катталды."
+
+msgid "log.editor.editorAssigned"
+msgstr "{$editorName} {$submissionId} материалына редактор болуп дайындалды."
+
+msgid "log.proofread.assign"
+msgstr ""
+"{$assignerName} {$proofreaderName} колдонуучусун {$submissionId} "
+"материалынын корректурасына дайындады."
+
+msgid "log.proofread.complete"
+msgstr "{$proofreaderName} {$submissionId} материалын пландаштырууга жөнөттү."
+
+msgid "notification.removedIdentificationCode"
+msgstr "Идентификациялык код өчүрүлдү."
+
+msgid "notification.addedPublicationFormat"
+msgstr "Жарыялоо форматы кошулду."
+
+msgid "notification.addedSalesRights"
+msgstr "Сатуу укуктары кошулду."
+
+msgid "notification.removedMarket"
+msgstr "Рынок өчүрүлдү."
+
+msgid "notification.savedPublicationFormatMetadata"
+msgstr "Жарыялоо форматынын метаберилиштери сакталды."
+
+msgid "notification.type.submissions"
+msgstr "Материал окуялары"
+
+msgid "notification.type.editorAssignmentTask"
+msgstr "Редактор дайындалышы керек болгон жаңы монография жөнөтүлдү."
+
+msgid "notification.type.approveSubmission"
+msgstr ""
+"Бул материал жалпыга ачык каталогдо көрүнүшү үчүн учурда Каталогдук жазуу "
+"куралында бекитүүнү күтүүдө."
+
+msgid "notification.type.formatNeedsApprovedSubmission"
+msgstr ""
+"Монография жарыялангандан кийин гана каталогдо көрсөтүлөт. Бул китепти "
+"каталогго кошуу үчүн Жарыялоо өтмөгүн басыңыз."
+
+msgid "notification.type.visitCatalog"
+msgstr ""
+"Монография бекитилди. Анын каталогдук маалыматтарын башкаруу үчүн жогорудагы "
+"шилтемелер аркылуу Маркетинг жана Жарыялоо бөлүмүнө өтүңүз."
+
+msgid "user.authorization.monographReviewer"
+msgstr ""
+"Бул монографияга дайындалган рецензент эмес окшойсуз, ошондуктан кирүүгө "
+"тыюу салынды."
+
+msgid "user.authorization.seriesAssignment"
+msgstr "Сиз сериянызга кирбеген монографияга кирүүгө аракет кылып жатасыз."
+
+msgid "user.authorization.workflowStageSettingMissing"
+msgstr ""
+"Кирүүгө тыюу салынды! Сиз учурда иштеп жаткан колдонуучу тобу иш агымынын "
+"бул этабына дайындалган эмес. Басманын жөндөөлөрүн текшериңиз."
+
+msgid "payment.directSales.price.description"
+msgstr ""
+"Файл форматтарын басманын сайтынан жүктөп алуу үчүн окурмандарга акысыз ачык "
+"жеткиликтүүлүк аркылуу же түз сатуу аркылуу (Таратуу бөлүмүндө жөндөлгөн "
+"онлайн төлөм системасы менен) жеткиликтүү кылууга болот. Бул файл үчүн "
+"жеткиликтүүлүктүн негизин көрсөтүңүз."
+
+msgid "search.cli.rebuildIndex.indexingByPressNotSupported"
+msgstr ""
+"Бул издөө ишке ашыруусу басмалар боюнча өзүнчө кайра индекстөөгө жол бербейт."
+
+msgid "site.upgradeAvailable.admin"
+msgstr ""
+"OMPтин жаңы версиясы жеткиликтүү! Сиз учурда OMP {$currentVersion} колдонуп "
+"жатасыз. Эң акыркы версия: OMP {$latestVersion}. Эң акыркы версияны жүктөп "
+"алуу жана жаңыртуу көрсөтмөлөрүн табуу үчүн <a href=\"https://pkp.sfu.ca/"
+"omp_download\" target=\"_new\">PKP сайтына</a> кириңиз."
+
+msgid "site.upgradeAvailable.manager"
+msgstr ""
+"OMPтин жаңы версиясы жеткиликтүү! Сиз учурда OMP {$currentVersion} колдонуп "
+"жатасыз. Эң акыркы версия: OMP {$latestVersion}. Бул жаңы чыгарылыш тууралуу "
+"кабарлоо үчүн сайттын администраторуна ({$siteAdminName}, <a href=\"mailto"
+":{$siteAdminEmail}\">{$siteAdminEmail}</a>) кайрылыңыз. Кененирээк "
+"маалыматты <a href=\"https://pkp.sfu.ca/omp_download/\" target=\"_new\">PKP "
+"сайтынан</a> табасыз."
+
+msgid "common.payments"
+msgstr "Төлөмдөр"
+
+msgid "monograph.audience"
+msgstr "Аудитория"
+
+msgid "monograph.coverImage"
+msgstr "Мукаба сүрөтү"
+
+msgid "monograph.audience.rangeQualifier"
+msgstr "Аудитория диапазонунун квалификатору"
+
+msgid "monograph.audience.rangeFrom"
+msgstr "Аудитория диапазону (баштап)"
+
+msgid "monograph.audience.rangeExact"
+msgstr "Аудитория диапазону (так)"
+
+msgid "monograph.publicationFormats"
+msgstr "Жарыялоо форматтары"
+
+msgid "monograph.publicationFormat"
+msgstr "Формат"
+
+msgid "monograph.miscellaneousDetails"
+msgstr "Бул монография тууралуу маалымат"
+
+msgid "monograph.carousel.publicationFormats"
+msgstr "Форматтар:"
+
+msgid "submission.pageProofs"
+msgstr "Беттердин корректурасы"
+
+msgid "monograph.task.addNote"
+msgstr "Тапшырмага кошуу"
+
+msgid "monograph.accessLogoOpen.altText"
+msgstr "Ачык жеткиликтүүлүк"
+
+msgid "monograph.publicationFormat.frontMatterCount"
+msgstr "Кириш бөлүк"
+
+msgid "monograph.publicationFormat.backMatterCount"
+msgstr "Аяккы бөлүк"
+
+msgid "monograph.publicationFormat.productComposition"
+msgstr "Продукттун курамы"
+
+msgid "monograph.publicationFormat.productFormDetailCode"
+msgstr "Продукттун деталдары (милдеттүү эмес)"
+
+msgid "monograph.publicationFormat.price"
+msgstr "Баасы"
+
+msgid "monograph.publicationFormat.priceRequired"
+msgstr "Баа талап кылынат."
+
+msgid "monograph.publicationFormat.priceType"
+msgstr "Баанын түрү"
+
+msgid "monograph.publicationFormat.discountAmount"
+msgstr "Арзандатуу пайызы (эгер колдонулса)"
+
+msgid "monograph.publicationFormat.productAvailability"
+msgstr "Продукттун жеткиликтүүлүгү"
+
+msgid "monograph.publicationFormat.digitalInformation"
+msgstr "Санариптик маалымат"
+
+msgid "monograph.publicationFormat.productDimensions"
+msgstr "Физикалык өлчөмдөр"
+
+msgid "monograph.publicationFormat.productDimensionsSeparator"
+msgstr " x "
+
+msgid "monograph.publicationFormat.productFileSize"
+msgstr "Файлдын өлчөмү (Мбайт)"
+
+msgid "monograph.publicationFormat.productHeight"
+msgstr "Бийиктиги"
+
+msgid "monograph.publicationFormat.productWidth"
+msgstr "Туурасы"
+
+msgid "monograph.publicationFormat.countryOfManufacture"
+msgstr "Өндүрүлгөн өлкө"
+
+msgid "monograph.publicationFormat.productRegion"
+msgstr "Продукттун таратылуу аймагы"
+
+msgid "monograph.publicationFormat.taxRate"
+msgstr "Салык чени"
+
+msgid "monograph.publicationFormat.noMarketsAssigned"
+msgstr "Рыноктор жана баалар көрсөтүлгөн эмес."
+
+msgid "monograph.publicationFormat.onixDeprecated"
+msgstr " (Колдонуудан чыгарылган)"
+
+msgid "monograph.publicationFormat.openTab"
+msgstr "Жарыялоо форматынын өтмөгүн ачуу."
+
+msgid "grid.catalogEntry.publicationFormatType"
+msgstr "Жарыялоо форматы"
+
+msgid "grid.catalogEntry.nameRequired"
+msgstr "Аталыш талап кылынат."
+
+msgid "grid.catalogEntry.validPriceRequired"
+msgstr "Жарактуу баа талап кылынат."
+
+msgid "grid.catalogEntry.publicationFormatDetails"
+msgstr "Форматтын деталдары"
+
+msgid "grid.catalogEntry.physicalFormat"
+msgstr "Физикалык формат"
+
+msgid "grid.catalogEntry.remotelyHostedContent"
+msgstr "Бул формат өзүнчө веб-сайтта жеткиликтүү болот"
+
+msgid "grid.catalogEntry.isbn"
+msgstr "ISBN"
+
+msgid "grid.catalogEntry.isbn10.description"
+msgstr "10 орундуу ISBN коду, мисалы 951-98548-9-4."
+
+msgid "grid.catalogEntry.publicationFormatRequired"
+msgstr "Жарыялоо форматын тандоо керек."
+
+msgid "grid.catalogEntry.availability"
+msgstr "Жеткиликтүүлүк"
+
+msgid "grid.catalogEntry.isAvailable"
+msgstr "Жеткиликтүү"
+
+msgid "grid.catalogEntry.isNotAvailable"
+msgstr "Жеткиликсиз"
+
+msgid "grid.catalogEntry.proof"
+msgstr "Корректура"
+
+msgid "grid.catalogEntry.approvedRepresentation.removeMessage"
+msgstr "<p>Бул форматтын метаберилиштери бекитилген эмес экенин белгилеңиз.</p>"
+
+msgid "grid.catalogEntry.availableRepresentation.title"
+msgstr "Форматтын жеткиликтүүлүгү"
+
+msgid "grid.catalogEntry.availableRepresentation.removeMessage"
+msgstr ""
+"<p>Бул формат <em>окурмандарга жеткиликсиз</em> болот. Жүктөп алынуучу "
+"файлдар же башка таратуулар китептин каталогдук жазуусунда мындан ары "
+"көрүнбөйт.</p>"
+
+msgid "grid.catalogEntry.availableRepresentation.catalogNotApprovedWarning"
+msgstr "Каталогдук жазуу бекитилген эмес."
+
+msgid "grid.catalogEntry.availableRepresentation.notApprovedWarning"
+msgstr "Формат каталогдук жазууда жок."
+
+msgid "grid.catalogEntry.availableRepresentation.proofNotApproved"
+msgstr "Корректура бекитилген эмес."
+
+msgid "grid.catalogEntry.availableRepresentation.approved"
+msgstr "Бекитилди"
+
+msgid "grid.catalogEntry.availableRepresentation.notApproved"
+msgstr "Бекитүү күтүлүүдө"
+
+msgid "grid.catalogEntry.productAvailabilityRequired"
+msgstr "Продукттун жеткиликтүүлүк коду талап кылынат."
+
+msgid "grid.catalogEntry.productCompositionRequired"
+msgstr "Продукттун курамынын кодун тандоо керек."
+
+msgid "grid.catalogEntry.identificationCodeValue"
+msgstr "Коддун мааниси"
+
+msgid "grid.catalogEntry.identificationCodeType"
+msgstr "ONIX кодунун түрү"
+
+msgid "grid.catalogEntry.valueRequired"
+msgstr "Маани талап кылынат."
+
+msgid "grid.catalogEntry.salesRights"
+msgstr "Сатуу укуктары"
+
+msgid "grid.catalogEntry.salesRightsValue"
+msgstr "Коддун мааниси"
+
+msgid "grid.catalogEntry.salesRightsType"
+msgstr "Сатуу укуктарынын түрү"
+
+msgid "grid.catalogEntry.salesRightsROW"
+msgstr "Дүйнөнүн калган бөлүгүбү?"
+
+msgid "grid.catalogEntry.oneROWPerFormat"
+msgstr "Бул жарыялоо форматы үчүн ROW сатуу түрү мурунтан эле аныкталган."
+
+msgid "grid.catalogEntry.countries"
+msgstr "Өлкөлөр"
+
+msgid "grid.catalogEntry.regions"
+msgstr "Аймактар"
+
+msgid "grid.catalogEntry.included"
+msgstr "Кошулган"
+
+msgid "grid.catalogEntry.excluded"
+msgstr "Чыгарылган"
+
+msgid "grid.catalogEntry.markets"
+msgstr "Рынок аймактары"
+
+msgid "grid.catalogEntry.marketTerritory"
+msgstr "Аймак"
+
+msgid "grid.catalogEntry.dateFormatRequired"
+msgstr "Дата форматы талап кылынат."
+
+msgid "grid.catalogEntry.dateValue"
+msgstr "Дата"
+
+msgid "grid.catalogEntry.dateRole"
+msgstr "Ролу"
+
+msgid "grid.catalogEntry.dateFormat"
+msgstr "Дата форматы"
+
+msgid "grid.catalogEntry.representatives"
+msgstr "Өкүлдөр"
+
+msgid "grid.catalogEntry.representativeType"
+msgstr "Өкүлдүн түрү"
+
+msgid "grid.catalogEntry.agentsCategory"
+msgstr "Агенттер"
+
+msgid "grid.catalogEntry.suppliersCategory"
+msgstr "Жеткирүүчүлөр"
+
+msgid "grid.catalogEntry.agent"
+msgstr "Агент"
+
+msgid "grid.catalogEntry.agentTip"
+msgstr ""
+"Бул аныкталган аймакта сизди көрсөтүү үчүн агент дайындай аласыз. Бул "
+"милдеттүү эмес."
+
+msgid "grid.catalogEntry.supplier"
+msgstr "Жеткирүүчү"
+
+msgid "grid.catalogEntry.representativeRoleChoice"
+msgstr "Ролду тандаңыз:"
+
+msgid "grid.catalogEntry.representativeRole"
+msgstr "Ролу"
+
+msgid "grid.catalogEntry.representativeIdValue"
+msgstr "Өкүлдүн ID'си"
+
+msgid "grid.action.addRepresentative"
+msgstr "Өкүл кошуу"
+
+msgid "grid.action.editRepresentative"
+msgstr "Бул өкүлдү түзөтүү"
+
+msgid "grid.action.deleteRepresentative"
+msgstr "Бул өкүлдү өчүрүү"
+
+msgid "manager.series.open"
+msgstr "Ачык кабыл алуу"
+
+msgid "manager.series.indexed"
+msgstr "Индекстелген"
+
+msgid "grid.libraryFiles.column.files"
+msgstr "Файлдар"
+
+msgid "grid.action.catalogEntry"
+msgstr "Каталогдук жазуу формасын көрүү"
+
+msgid "grid.action.editFormat"
+msgstr "Бул форматты түзөтүү"
+
+msgid "grid.action.deleteFormat"
+msgstr "Бул форматты өчүрүү"
+
+msgid "grid.action.addFormat"
+msgstr "Жарыялоо форматын кошуу"
+
+msgid "grid.action.pageProofApproved"
+msgstr "Беттердин корректура файлы жарыялоого даяр"
+
+msgid "grid.action.newCatalogEntry"
+msgstr "Жаңы каталогдук жазуу"
+
+msgid "grid.action.publicCatalog"
+msgstr "Бул элементти каталогдон көрүү"
+
+msgid "grid.action.feature"
+msgstr "Өзгөчөлөнгөн көрсөтүүнү которуу"
+
+msgid "grid.action.releaseMonograph"
+msgstr "Бул материалды 'жаңы чыгарылыш' катары белгилөө"
+
+msgid "grid.action.manageCategories"
+msgstr "Бул басманын категорияларын жөндөө"
+
+msgid "grid.action.manageSeries"
+msgstr "Бул басманын серияларын жөндөө"
+
+msgid "grid.action.addCode"
+msgstr "Код кошуу"
+
+msgid "grid.action.editCode"
+msgstr "Бул кодду түзөтүү"
+
+msgid "grid.action.deleteCode"
+msgstr "Бул кодду өчүрүү"
+
+msgid "grid.action.deleteRights"
+msgstr "Бул укуктарды өчүрүү"
+
+msgid "grid.action.addMarket"
+msgstr "Рынок кошуу"
+
+msgid "grid.action.editMarket"
+msgstr "Бул рынокту түзөтүү"
+
+msgid "grid.action.deleteMarket"
+msgstr "Бул рынокту өчүрүү"
+
+msgid "grid.action.addDate"
+msgstr "Жарыялоо датасын кошуу"
+
+msgid "grid.action.deleteDate"
+msgstr "Бул датаны өчүрүү"
+
+msgid "grid.action.createContext"
+msgstr "Жаңы басма түзүү"
+
+msgid "grid.action.publicationFormatTab"
+msgstr "Жарыялоо форматынын өтмөгүн көрсөтүү"
+
+msgid "grid.action.submissionEmail"
+msgstr "Бул катты окуу үчүн басыңыз"
+
+msgid "grid.action.approveProofs"
+msgstr "Корректуралар торчосун көрүү"
+
+msgid "grid.action.proofApproved"
+msgstr "Форматтын корректурасы текшерилди"
+
+msgid "grid.action.formatAvailable"
+msgstr "Бул форматтын жеткиликтүүлүгүн күйгүзүү же өчүрүү"
+
+msgid "grid.reviewAttachments.add"
+msgstr "Рецензияга тиркеме кошуу"
+
+msgid "grid.reviewAttachments.availableFiles"
+msgstr "Жеткиликтүү файлдар"
+
+msgid "series.series"
+msgstr "Серия"
+
+msgid "series.path"
+msgstr "Жол"
+
+msgid "catalog.manage"
+msgstr "Каталогду башкаруу"
+
+msgid "catalog.manage.newReleases"
+msgstr "Жаңы чыгарылыштар"
+
+msgid "catalog.manage.category"
+msgstr "Категория"
+
+msgid "catalog.manage.series"
+msgstr "Серия"
+
+msgid "catalog.manage.series.issn"
+msgstr "ISSN"
+
+msgid "catalog.manage.series.issn.validation"
+msgstr "Жарактуу ISSN киргизиңиз."
+
+msgid "catalog.manage.series.onlineIssn"
+msgstr "Онлайн ISSN"
+
+msgid "catalog.manage.series.printIssn"
+msgstr "Басма ISSN"
+
+msgid "catalog.selectSeries"
+msgstr "Серияны тандоо"
+
+msgid "catalog.selectCategory"
+msgstr "Категорияны тандоо"
+
+msgid "catalog.manage.categoryDescription"
+msgstr ""
+"Бул категория үчүн өзгөчөлөнгөн китепти тандоо үчүн 'Өзгөчөлөө' баскычын, "
+"андан кийин жылдызчаны басыңыз; ирээтин өзгөртүү үчүн сүйрөп таштаңыз."
+
+msgid "catalog.manage.placeIntoCarousel"
+msgstr "Карусель"
+
+msgid "catalog.manage.newRelease"
+msgstr "Чыгарылыш"
+
+msgid "catalog.manage.manageSeries"
+msgstr "Серияларды башкаруу"
+
+msgid "catalog.manage.manageCategories"
+msgstr "Категорияларды башкаруу"
+
+msgid "catalog.manage.isNotFeatured"
+msgstr "Бул монография өзгөчөлөнгөн эмес. Монографияны өзгөчөлөө."
+
+msgid "catalog.manage.isNotNewRelease"
+msgstr "Бул монография жаңы чыгарылыш эмес. Монографияны жаңы чыгарылыш кылуу."
+
+msgid "catalog.manage.noSubmissionsSelected"
+msgstr "Каталогго кошуу үчүн бир да материал тандалган жок."
+
+msgid "catalog.manage.submissionsNotFound"
+msgstr "Бир же бир нече материал табылган жок."
+
+msgid "catalog.noTitles"
+msgstr "Азырынча бир да аталыш жарыяланган жок."
+
+msgid "catalog.noTitlesNew"
+msgstr "Учурда жаңы чыгарылыштар жок."
+
+msgid "catalog.manage.noMonographs"
+msgstr "Дайындалган монографиялар жок."
+
+msgid "catalog.manage.featured"
+msgstr "Өзгөчөлөнгөн"
+
+msgid "catalog.manage.seriesFeatured"
+msgstr "Серияда өзгөчөлөнгөн"
+
+msgid "catalog.manage.featuredSuccess"
+msgstr "Монография өзгөчөлөндү."
+
+msgid "catalog.manage.notFeaturedSuccess"
+msgstr "Монография өзгөчөлөнгөн эмес."
+
+msgid "catalog.manage.notNewReleaseSuccess"
+msgstr "Монографиядан жаңы чыгарылыш белгиси алынды."
+
+msgid "catalog.manage.feature.newRelease"
+msgstr "Жаңы чыгарылыш"
+
+msgid "catalog.manage.feature.categoryNewRelease"
+msgstr "Категориядагы жаңы чыгарылыш"
+
+msgid "catalog.manage.nonOrderable"
+msgstr "Бул монография өзгөчөлөнмөйүнчө аны заказ кылууга болбойт."
+
+msgid "catalog.feature"
+msgstr "Өзгөчөлөө"
+
+msgid "catalog.featured"
+msgstr "Өзгөчөлөнгөн"
+
+msgid "catalog.featuredBooks"
+msgstr "Өзгөчөлөнгөн китептер"
+
+msgid "catalog.foundTitlesSearch"
+msgstr "\"{$searchQuery}\" суроосуна дал келген {$number} аталыш табылды."
+
+msgid "catalog.category.heading"
+msgstr "Бардык китептер"
+
+msgid "catalog.newReleases"
+msgstr "Жаңы чыгарылыштар"
+
+msgid "catalog.dateAdded"
+msgstr "Кошулган"
+
+msgid "catalog.publicationInfo"
+msgstr "Жарыялоо маалыматы"
+
+msgid "catalog.published"
+msgstr "Жарыяланган"
+
+msgid "catalog.forthcoming"
+msgstr "Жакында чыгат"
+
+msgid "catalog.parentCategory"
+msgstr "Негизги категория"
+
+msgid "catalog.category.subcategories"
+msgstr "Ички категориялар"
+
+msgid "catalog.aboutTheAuthor"
+msgstr "{$roleName} жөнүндө"
+
+msgid "catalog.sortBy"
+msgstr "Монографиялардын ирээти"
+
+msgid "catalog.sortBy.seriesDescription"
+msgstr "Бул сериядагы китептерди кантип иреттөөнү тандаңыз."
+
+msgid "catalog.sortBy.categoryDescription"
+msgstr "Бул категориядагы китептерди кантип иреттөөнү тандаңыз."
+
+msgid "catalog.sortBy.catalogDescription"
+msgstr "Каталогдогу китептерди кантип иреттөөнү тандаңыз."
+
+msgid "catalog.sortBy.seriesPositionDesc"
+msgstr "Сериядагы орду (эң чоңунан)"
+
+msgid "catalog.viewableFile.title"
+msgstr "{$title} файлынын {$type} көрүнүшү"
+
+msgid "catalog.viewableFile.return"
+msgstr "{$monographTitle} тууралуу маалыматка кайтуу"
+
+msgid "common.publication"
+msgstr "Монография"
+
+msgid "common.publications"
+msgstr "Монографиялар"
+
+msgid "common.prefix"
+msgstr "Префикс"
+
+msgid "common.preview"
+msgstr "Алдын ала көрүү"
+
+msgid "common.feature"
+msgstr "Өзгөчөлөө"
+
+msgid "common.searchCatalog"
+msgstr "Каталогдон издөө"
+
+msgid "common.moreInfo"
+msgstr "Кошумча маалымат"
+
+msgid "common.listbuilder.selectValidOption"
+msgstr "Тизмеден жарактуу вариантты тандаңыз."
+
+msgid "common.listbuilder.itemExists"
+msgstr "Бир эле элементти эки жолу кошууга болбойт."
+
+msgid "common.software"
+msgstr "Open Monograph Press"
+
+msgid "common.omp"
+msgstr "OMP"
+
+msgid "navigation.catalog"
+msgstr "Каталог"
+
+msgid "navigation.competingInterestPolicy"
+msgstr "Кызыкчылыктардын кагылышуусу саясаты"
+
+msgid "navigation.catalog.allMonographs"
+msgstr "Бардык монографиялар"
+
+msgid "navigation.catalog.manage"
+msgstr "Башкаруу"
+
+msgid "navigation.catalog.administration"
+msgstr "Каталогдун администрациясы"
+
+msgid "navigation.catalog.administration.categories"
+msgstr "Категориялар"
+
+msgid "navigation.catalog.administration.series"
+msgstr "Сериялар"
+
+msgid "navigation.infoForAuthors"
+msgstr "Авторлор үчүн"
+
+msgid "navigation.infoForLibrarians"
+msgstr "Китепканачылар үчүн"
+
+msgid "navigation.infoForLibrarians.long"
+msgstr "Китепканачылар үчүн маалымат"
+
+msgid "navigation.newReleases"
+msgstr "Жаңы чыгарылыштар"
+
+msgid "navigation.published"
+msgstr "Жарыяланган"
+
+msgid "navigation.wizard"
+msgstr "Чебер"
+
+msgid "navigation.navigationMenus.catalog.description"
+msgstr "Каталогуңузга шилтеме."
+
+msgid "navigation.navigationMenus.series.generic"
+msgstr "Серия"
+
+msgid "navigation.navigationMenus.series.description"
+msgstr "Серияга шилтеме."
+
+msgid "navigation.navigationMenus.category.generic"
+msgstr "Категория"
+
+msgid "navigation.navigationMenus.category.description"
+msgstr "Категорияга шилтеме."
+
+msgid "navigation.navigationMenus.newRelease"
+msgstr "Жаңы чыгарылыштар"
+
+msgid "navigation.skip.about"
+msgstr "Басма жөнүндө бөлүмгө өтүү"
+
+msgid "context.contexts"
+msgstr "Басмалар"
+
+msgid "context.context"
+msgstr "Басма"
+
+msgid "context.select"
+msgstr "Башка басмага өтүү:"
+
+msgid "user.noRoles.selectUsersWithoutRoles"
+msgstr "Бул басмада ролу жок колдонуучуларды да кошуу."
+
+msgid "user.noRoles.submitMonograph"
+msgstr "Сунуш жөнөтүү"
+
+msgid "user.noRoles.submitMonographRegClosed"
+msgstr "Монография жөнөтүү: Авторлорду каттоо учурда өчүрүлгөн."
+
+msgid "user.noRoles.regReviewer"
+msgstr "Рецензент катары катталуу"
+
+msgid "user.reviewerPrompt"
+msgstr "Бул басмага жөнөтүлгөн материалдарды рецензиялоого макулсузбу?"
+
+msgid "user.reviewerPrompt.userGroup"
+msgstr "Ооба, {$userGroup} ролун сурайм."
+
+msgid "user.register.contextsPrompt"
+msgstr "Бул сайттагы кайсы басмаларга катталууну каалайсыз?"
+
+msgid "user.register.otherContextRoles"
+msgstr "Төмөнкү ролдорду суроо."
+
+msgid "user.role.manager"
+msgstr "Басма менеджери"
+
+msgid "user.role.pressEditor"
+msgstr "Басма редактору"
+
+msgid "user.role.subEditor"
+msgstr "Серия редактору"
+
+msgid "user.role.copyeditor"
+msgstr "Адабий редактор"
+
+msgid "user.role.proofreader"
+msgstr "Корректор"
+
+msgid "user.role.productionEditor"
+msgstr "Өндүрүш редактору"
+
+msgid "user.role.managers"
+msgstr "Басма менеджерлери"
+
+msgid "user.role.subEditors"
+msgstr "Серия редакторлору"
+
+msgid "user.role.editors"
+msgstr "Редакторлор"
+
+msgid "user.role.proofreaders"
+msgstr "Корректорлор"
+
+msgid "user.role.productionEditors"
+msgstr "Өндүрүш редакторлору"
+
+msgid "user.register.noContexts"
+msgstr "Бул сайтта катталууга мүмкүн болгон басмалар жок."
+
+msgid "user.register.privacyStatement"
+msgstr "Купуялуулук саясаты"
+
+msgid "user.register.form.passwordLengthTooShort"
+msgstr "Сиз киргизген сырсөз жетишерлик узун эмес."
+
+msgid "user.register.readerDescription"
+msgstr "Монография жарыяланганда электрондук почта аркылуу кабарланат."
+
+msgid "user.register.authorDescription"
+msgstr "Басмага материал жөнөтө алат."
+
+msgid "user.register.reviewerDescription"
+msgstr "Сайтка жөнөтүлгөн материалдарды рецензиялоого даяр."
+
+msgid "user.register.form.userGroupRequired"
+msgstr "Жок дегенде бир ролду тандашыңыз керек"
+
+msgid "site.noPresses"
+msgstr "Жеткиликтүү басмалар жок."
+
+msgid "site.pressView"
+msgstr "Басманын веб-сайтын көрүү"
+
+msgid "about.pressContact"
+msgstr "Басманын байланыш маалыматы"
+
+msgid "about.aboutContext"
+msgstr "Басма жөнүндө"
+
+msgid "about.editorialPolicies"
+msgstr "Редакциялык саясат"
+
+msgid "about.focusAndScope"
+msgstr "Максаты жана тематикасы"
+
+msgid "about.seriesPolicies"
+msgstr "Серия жана категория саясаты"
+
+msgid "about.submissions"
+msgstr "Материал жөнөтүү"
+
+msgid "about.onlineSubmissions"
+msgstr "Онлайн жөнөтүү"
+
+msgid "about.onlineSubmissions.login"
+msgstr "Кирүү"
+
+msgid "about.onlineSubmissions.register"
+msgstr "Катталуу"
+
+msgid "about.onlineSubmissions.registrationRequired"
+msgstr "Материал жөнөтүү үчүн {$login} же {$register}."
+
+msgid "about.onlineSubmissions.submissionActions"
+msgstr "{$newSubmission} же {$viewSubmissions}."
+
+msgid "about.onlineSubmissions.newSubmission"
+msgstr "Жаңы материал жөнөтүү"
+
+msgid "about.authorGuidelines"
+msgstr "Авторлор үчүн көрсөтмөлөр"
+
+msgid "about.submissionPreparationChecklist"
+msgstr "Материалды даярдоонун текшерүү тизмеси"
+
+msgid "about.copyrightNotice"
+msgstr "Автордук укук жөнүндө эскертүү"
+
+msgid "about.privacyStatement"
+msgstr "Купуялуулук саясаты"
+
+msgid "about.reviewPolicy"
+msgstr "Рецензиялоо процесси"
+
+msgid "about.publicationFrequency"
+msgstr "Жарыялоо мезгилдүүлүгү"
+
+msgid "about.openAccessPolicy"
+msgstr "Ачык жеткиликтүүлүк саясаты"
+
+msgid "about.pressSponsorship"
+msgstr "Басманын демөөрчүлөрү"
+
+msgid "about.aboutThisPublishingSystem.altText"
+msgstr "OMP редакциялык жана жарыялоо процесси"
+
+msgid "about.aboutSoftware"
+msgstr "Open Monograph Press жөнүндө"
+
+msgid "help.searchReturnResults"
+msgstr "Издөө натыйжаларына кайтуу"
+
+msgid "help.goToEditPage"
+msgstr "Бул маалыматты түзөтүү үчүн жаңы барак ачуу"
+
+msgid "installer.appInstallation"
+msgstr "OMP орнотуу"
+
+msgid "installer.ompUpgrade"
+msgstr "OMP жаңыртуу"
+
+msgid "installer.installApplication"
+msgstr "Open Monograph Press орнотуу"
+
+msgid "installer.updatingInstructions"
+msgstr ""
+"Эгер OMPтин бар орнотмосун жаңыртып жатсаңыз, улантуу үчүн <a href=\""
+"{$upgradeUrl}\">бул жерди басыңыз</a>."
+
+msgid "installer.preInstallationInstructionsTitle"
+msgstr "Орнотуудан мурунку кадамдар"
+
+msgid "installer.preInstallationInstructions"
+msgstr ""
+"<p>1. Төмөнкү файлдар жана каталогдор (жана алардын мазмуну) жазууга "
+"жеткиликтүү болушу керек:</p>\n"
+"<ul>\n"
+"<li><tt>config.inc.php</tt> жазууга жеткиликтүү (милдеттүү эмес): "
+"{$writable_config}</li>\n"
+"<li><tt>public/</tt> жазууга жеткиликтүү: {$writable_public}</li>\n"
+"<li><tt>cache/</tt> жазууга жеткиликтүү: {$writable_cache}</li>\n"
+"<li><tt>cache/t_cache/</tt> жазууга жеткиликтүү: "
+"{$writable_templates_cache}</li>\n"
+"<li><tt>cache/t_compile/</tt> жазууга жеткиликтүү: "
+"{$writable_templates_compile}</li>\n"
+"<li><tt>cache/_db</tt> жазууга жеткиликтүү: {$writable_db_cache}</li>\n"
+"</ul>\n"
+"\n"
+"<p>2. Жүктөлгөн файлдарды сактоо үчүн каталог түзүлүп, жазууга жеткиликтүү "
+"кылынышы керек (төмөндөгү \"Файл жөндөөлөрүн\" караңыз).</p>"
+
+msgid "installer.localeSettingsInstructions"
+msgstr ""
+"Толук Unicode колдоосу үчүн PHP <a href=\"https://www.php.net/mbstring\" "
+"target=\"_blank\">mbstring</a> китепканасын колдоо менен компиляцияланышы "
+"керек (акыркы PHP орнотмолорунун көбүндө демейки боюнча иштетилген). "
+"Сервериңиз бул талаптарга жооп бербесе, кеңейтилген символдор топтомун "
+"колдонууда көйгөйлөр болушу мүмкүн.\n"
+"<br /><br />\n"
+"Сервериңиз учурда mbstring колдойт: <strong>{$supportsMBString}</strong>"
+
+msgid "installer.allowFileUploads"
+msgstr ""
+"Сервериңиз учурда файл жүктөөгө уруксат берет: "
+"<strong>{$allowFileUploads}</strong>"
+
+msgid "installer.maxFileUploadSize"
+msgstr ""
+"Сервериңиз учурда жүктөлүүчү файлдын эң чоң өлчөмүнө уруксат берет: "
+"<strong>{$maxFileUploadSize}</strong>"
+
+msgid "installer.localeInstructions"
+msgstr ""
+"Бул системада колдонула турган негизги тил. Бул жерде көрсөтүлбөгөн тилдерди "
+"колдоого кызыксаңыз, OMP документациясын караңыз."
+
+msgid "installer.additionalLocalesInstructions"
+msgstr ""
+"Бул системада колдоого алынуучу кошумча тилдерди тандаңыз. Бул тилдер сайтта "
+"жайгашкан басмаларга жеткиликтүү болот. Кошумча тилдерди сайтты башкаруу "
+"интерфейсинен каалаган убакта орнотсо да болот. * белгиси коюлган тилдер "
+"толук болбошу мүмкүн."
+
+msgid "installer.upgradeApplication"
+msgstr "Open Monograph Press жаңыртуу"
+
+msgid "installer.upgradeComplete"
+msgstr ""
+"<p>OMPти {$version} версиясына жаңыртуу ийгиликтүү аяктады.</p>\n"
+"<p><tt>config.inc.php</tt> конфигурация файлыңыздагы \"installed\" жөндөөсүн "
+"кайра <em>On</em> маанисине коюуну унутпаңыз.</p>\n"
+"<p>Коопсуздук эскертүүлөрүн жана келечектеги чыгарылыштар, жаңы плагиндер "
+"жана пландалган мүмкүнчүлүктөр тууралуу жаңылыктарды алуу үчүн <a href="
+"\"https://forum.pkp.sfu.ca\" target=\"_new\">коомчулук форумуна</a> кириңиз "
+"же <a href=\"https://pkp.sfu.ca/developer-newsletter\" target=\"_new\">иштеп "
+"чыгуучулар бюллетенине</a> жазылыңыз.</p>"
+
+msgid "log.review.reviewDueDateSet"
+msgstr ""
+"{$reviewerName} тарабынан {$submissionId} материалынын {$round}-раунд "
+"рецензиясынын мөөнөтү {$dueDate} деп белгиленди."
+
+msgid "log.review.reviewDeclined"
+msgstr ""
+"{$reviewerName} {$submissionId} материалынын {$round}-раунд рецензиясынан "
+"баш тартты."
+
+msgid "log.review.reviewAccepted"
+msgstr ""
+"{$reviewerName} {$submissionId} материалынын {$round}-раунд рецензиясын "
+"кабыл алды."
+
+msgid "log.review.reviewUnconsidered"
+msgstr ""
+"{$editorName} {$submissionId} материалынын {$round}-раунд рецензиясын "
+"каралбаган деп белгиледи."
+
+msgid "log.editor.recommendation"
+msgstr ""
+"{$submissionId} монографиясы боюнча редактордун сунушу ({$decision}) "
+"{$editorName} тарабынан катталды."
+
+msgid "log.editor.archived"
+msgstr "{$submissionId} материалы архивге жөнөтүлдү."
+
+msgid "log.editor.restored"
+msgstr "{$submissionId} материалы кайра кезекке калыбына келтирилди."
+
+msgid "log.imported"
+msgstr "{$userName} {$submissionId} монографиясын импорттоду."
+
+msgid "notification.addedIdentificationCode"
+msgstr "Идентификациялык код кошулду."
+
+msgid "notification.editedIdentificationCode"
+msgstr "Идентификациялык код түзөтүлдү."
+
+msgid "notification.addedPublicationDate"
+msgstr "Жарыялоо датасы кошулду."
+
+msgid "notification.editedPublicationDate"
+msgstr "Жарыялоо датасы түзөтүлдү."
+
+msgid "notification.removedPublicationDate"
+msgstr "Жарыялоо датасы өчүрүлдү."
+
+msgid "notification.editedPublicationFormat"
+msgstr "Жарыялоо форматы түзөтүлдү."
+
+msgid "notification.removedPublicationFormat"
+msgstr "Жарыялоо форматы өчүрүлдү."
+
+msgid "notification.editedSalesRights"
+msgstr "Сатуу укуктары түзөтүлдү."
+
+msgid "notification.removedSalesRights"
+msgstr "Сатуу укуктары өчүрүлдү."
+
+msgid "notification.addedRepresentative"
+msgstr "Өкүл кошулду."
+
+msgid "notification.editedRepresentative"
+msgstr "Өкүл түзөтүлдү."
+
+msgid "notification.removedRepresentative"
+msgstr "Өкүл өчүрүлдү."
+
+msgid "notification.addedMarket"
+msgstr "Рынок кошулду."
+
+msgid "notification.editedMarket"
+msgstr "Рынок түзөтүлдү."
+
+msgid "notification.savedCatalogMetadata"
+msgstr "Каталогдун метаберилиштери сакталды."
+
+msgid "notification.proofsApproved"
+msgstr "Корректуралар бекитилди."
+
+msgid "notification.removedSubmission"
+msgstr "Материал өчүрүлдү."
+
+msgid "notification.type.submissionSubmitted"
+msgstr "\"{$title}\" аттуу жаңы монография жөнөтүлдү."
+
+msgid "notification.type.editing"
+msgstr "Түзөтүү окуялары"
+
+msgid "notification.type.reviewing"
+msgstr "Рецензиялоо окуялары"
+
+msgid "notification.type.site"
+msgstr "Сайт окуялары"
+
+msgid "notification.type.userComment"
+msgstr "Окурман \"{$title}\" боюнча комментарий калтырды."
+
+msgid "notification.type.public"
+msgstr "Жалпыга ачык жарыялар"
+
+msgid "notification.type.layouteditorRequest"
+msgstr "Сизден \"{$title}\" үчүн макеттерди карап чыгуу суралды."
+
+msgid "notification.type.indexRequest"
+msgstr "Сизден \"{$title}\" үчүн көрсөткүч түзүү суралды."
+
+msgid "notification.type.editorDecisionInternalReview"
+msgstr "Ички рецензиялоо процесси башталды."
+
+msgid "notification.type.approveSubmissionTitle"
+msgstr "Бекитүү күтүлүүдө."
+
+msgid "notification.type.configurePaymentMethod.title"
+msgstr "Төлөм ыкмасы жөндөлгөн эмес."
+
+msgid "notification.type.configurePaymentMethod"
+msgstr ""
+"Электрондук соода жөндөөлөрүн аныктоодон мурун төлөм ыкмасын жөндөө керек."
+
+msgid "notification.type.visitCatalogTitle"
+msgstr "Каталогду башкаруу"
+
+msgid "user.authorization.invalidReviewAssignment"
+msgstr ""
+"Бул монография үчүн жарактуу рецензент эмес окшойсуз, ошондуктан кирүүгө "
+"тыюу салынды."
+
+msgid "user.authorization.monographAuthor"
+msgstr ""
+"Бул монографиянын автору эмес окшойсуз, ошондуктан кирүүгө тыюу салынды."
+
+msgid "user.authorization.monographFile"
+msgstr "Көрсөтүлгөн монография файлына кирүүгө тыюу салынды."
+
+msgid "user.authorization.invalidMonograph"
+msgstr "Монография жараксыз же монография суралган жок!"
+
+msgid "user.authorization.noContext"
+msgstr "Сурооңузга дал келген басма табылган жок."
+
+msgid "user.authorization.workflowStageAssignmentMissing"
+msgstr "Кирүүгө тыюу салынды! Сиз иш агымынын бул этабына дайындалган эмессиз."
+
+msgid "payment.directSales"
+msgstr "Басманын сайтынан жүктөп алуу"
+
+msgid "payment.directSales.price"
+msgstr "Баасы"
+
+msgid "payment.directSales.availability"
+msgstr "Жеткиликтүүлүк"
+
+msgid "payment.directSales.catalog"
+msgstr "Каталог"
+
+msgid "payment.directSales.approved"
+msgstr "Бекитилди"
+
+msgid "payment.directSales.priceCurrency"
+msgstr "Баасы ({$currency})"
+
+msgid "payment.directSales.numericOnly"
+msgstr "Баалар сан гана болушу керек. Валюта белгилерин кошпоңуз."
+
+msgid "payment.directSales.directSales"
+msgstr "Түз сатуу"
+
+msgid "payment.directSales.amount"
+msgstr "{$amount} ({$currency})"
+
+msgid "payment.directSales.notAvailable"
+msgstr "Жеткиликсиз"
+
+msgid "payment.directSales.notSet"
+msgstr "Белгиленген эмес"
+
+msgid "payment.directSales.openAccess"
+msgstr "Ачык жеткиликтүүлүк"
+
+msgid "payment.directSales.validPriceRequired"
+msgstr "Жарактуу сандык баа талап кылынат."
+
+msgid "payment.directSales.purchase"
+msgstr "{$format} сатып алуу ({$amount} {$currency})"
+
+msgid "payment.directSales.download"
+msgstr "{$format} жүктөп алуу"
+
+msgid "payment.directSales.monograph.name"
+msgstr "Монографияны же бөлүмдү жүктөп алууну сатып алуу"
+
+msgid "payment.directSales.monograph.description"
+msgstr ""
+"Бул транзакция бир монографияны же монографиянын бир бөлүмүн түз жүктөп "
+"алууну сатып алуу үчүн."
+
+msgid "debug.notes.helpMappingLoad"
+msgstr "{$id} издөө үчүн {$filename} XML жардам картасы файлы кайра жүктөлдү."
+
+msgid "rt.metadata.pkp.dctype"
+msgstr "Китеп"
+
+msgid "submission.pdf.download"
+msgstr "Бул PDF файлын жүктөп алуу"
+
+msgid "user.profile.form.showOtherContexts"
+msgstr "Башка басмаларга катталуу"
+
+msgid "user.profile.form.hideOtherContexts"
+msgstr "Башка басмаларды жашыруу"
+
+msgid "submission.round"
+msgstr "{$round}&nbsp;-раунд"
+
+msgid "user.authorization.invalidPublishedSubmission"
+msgstr "Жараксыз жарыяланган материал көрсөтүлдү."
+
+msgid "catalog.coverImageTitle"
+msgstr "Мукаба сүрөтү"
+
+msgid "grid.catalogEntry.chapters"
+msgstr "Бөлүмдөр"
+
+msgid "search.results.orderBy.article"
+msgstr "Макаланын аталышы"
+
+msgid "search.results.orderBy.author"
+msgstr "Автор"
+
+msgid "search.results.orderBy.date"
+msgstr "Жарыялоо датасы"
+
+msgid "search.results.orderBy.monograph"
+msgstr "Монографиянын аталышы"
+
+msgid "search.results.orderBy.press"
+msgstr "Басманын аталышы"
+
+msgid "search.results.orderBy.popularityAll"
+msgstr "Популярдуулук (бардык убакыт)"
+
+msgid "search.results.orderBy.popularityMonth"
+msgstr "Популярдуулук (акыркы ай)"
+
+msgid "search.results.orderBy.relevance"
+msgstr "Тиешелүүлүк"
+
+msgid "search.results.orderDir.asc"
+msgstr "Өсүү тартибинде"
+
+msgid "search.results.orderDir.desc"
+msgstr "Кемүү тартибинде"
+
+msgid "section.section"
+msgstr "Серия"
+
+msgid "search.cli.rebuildIndex.indexing"
+msgstr "\"{$pressName}\" индекстелүүдө"
+
+msgid "search.cli.rebuildIndex.unknownPress"
+msgstr "Берилген \"{$pressPath}\" басма жолу эч бир басмага туура келген жок."
