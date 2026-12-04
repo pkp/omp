@@ -67,10 +67,22 @@ class PublicationService extends PKPPublicationService {
 		foreach ($props as $prop) {
 			switch ($prop) {
 				case 'chapters':
+					// Users assigned as reviewers should not receive author details
+					$currentUser = $request->getUser();
+					$currentUserReviewAssignment = isset($dependencies['currentUserReviewAssignment'])
+						? $dependencies['currentUserReviewAssignment']
+						: ($currentUser
+							? DAORegistry::getDAO('ReviewAssignmentDAO')
+								->getLastReviewRoundReviewAssignmentByReviewer(
+									$publication->getData('submissionId'),
+									$currentUser->getId()
+								)
+							: null);
+					$anonymize = $currentUserReviewAssignment && $currentUserReviewAssignment->getReviewMethod() === SUBMISSION_REVIEW_METHOD_DOUBLEANONYMOUS;
 					$values[$prop] = array_map(
-						function($chapter) use ($publication) {
+						function($chapter) use ($publication, $anonymize) {
 							$data = $chapter->_data;
-							$data['authors'] = array_map(
+							$data['authors'] = $anonymize ? [] : array_map(
 								function($chapterAuthor) {
 									return $chapterAuthor->_data;
 								},
