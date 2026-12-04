@@ -1434,7 +1434,7 @@ msgstr "Thema Subjects"
 
 msgid "manager.setup.metadata.subjects.thema.description"
 msgstr ""
-"Thema is a subject classification scheme for books. When enabled, Thema subject categories can be selected in the Subjects field and included in exported metadata."
+"Thema is a subject classification scheme for books maintained by EDItEUR. When enabled, Thema subject categories can be selected in the Subjects field and included in exported metadata."
 
 msgid "manager.setup.metadata.subjects.thema.enable"
 msgstr "Enable Thema subject categories"

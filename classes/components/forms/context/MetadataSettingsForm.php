@@ -42,6 +42,7 @@ class MetadataSettingsForm extends PKPMetadataSettingsForm
                 ['value' => Context::METADATA_REQUIRE, 'label' => __('manager.setup.metadata.subjects.thema.require')],
             ],
             'value' => $context->getData(Thema::SETTING) ?: Context::METADATA_DISABLE,
+            'showWhen' => 'subjects',
         ]), [FIELD_POSITION_AFTER, 'subjects']);
 
         $this->addField(new FieldOptions('enablePublisherId', [
