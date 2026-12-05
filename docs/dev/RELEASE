@@ -73,7 +73,6 @@ file and commit it to the new stable branch.
 
 6. Place the release notes, upgrade instructions, and readme on the OMP website:
 
-    https://pkp.sfu.ca/omp/README-<VERSION>
     https://pkp.sfu.ca/omp/RELEASE-<VERSION>
     https://pkp.sfu.ca/omp/UPGRADE-<VERSION>
 
