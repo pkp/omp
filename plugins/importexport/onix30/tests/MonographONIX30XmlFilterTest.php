@@ -132,13 +132,13 @@ class MonographONIX30XmlFilterTest extends PKPTestCase
 
     /**
      * Subjects chosen from the Thema vocabulary are exported as coded subjects
-     * (subject scheme 93) when the press has enabled or required Thema, with the
-     * first flagged as the main subject and the code list's description as the
+     * (subject scheme 93) whatever the press's Thema setting, with the first
+     * flagged as the main subject and the code list's description as the
      * heading text, while free-text and legacy string subjects are never
      * exported as coded subjects.
      */
     #[DataProvider('themaSettingsProvider')]
-    public function testProcessExportsThemaSubjectsWhenEnabled(array $pressData): void
+    public function testProcessExportsThemaSubjects(array $pressData): void
     {
         $this->registerMockDaos();
         $this->registerMockRequest();
@@ -179,32 +179,49 @@ class MonographONIX30XmlFilterTest extends PKPTestCase
     }
 
     /**
-     * Press settings under which Thema subjects are exported.
+     * Press Thema settings, all of which export stored Thema subjects.
      */
     public static function themaSettingsProvider(): array
     {
         return [
+            'disabled' => [[]],
             'enabled' => [[Thema::SETTING => Context::METADATA_ENABLE]],
             'required' => [[Thema::SETTING => Context::METADATA_REQUIRE]],
         ];
     }
 
     /**
-     * No coded Thema subjects are exported when the press has not enabled Thema,
-     * even if Thema entries are stored on the publication.
+     * No coded Thema subjects are exported when the publication has no Thema
+     * subjects in its locale, whatever the press's Thema setting.
      */
-    public function testProcessOmitsThemaSubjectsWhenDisabled(): void
+    #[DataProvider('noThemaSubjectsProvider')]
+    public function testProcessSkipsThemaWithoutThemaSubjects(array $pressData, array $subjects): void
     {
         $this->registerMockDaos();
         $this->registerMockRequest();
 
-        $filter = $this->createFilter();
-        $submission = $this->createMonograph(['subjects' => ['en' => self::SUBJECTS]]);
+        $filter = $this->createFilter($pressData);
+        $submission = $this->createMonograph(['subjects' => $subjects]);
 
         $xpath = $this->processToXPath($filter, $submission);
 
         self::assertSame(0, $xpath->query(self::THEMA_SUBJECT_XPATH)->length);
         self::assertSame(0, $xpath->query('//onix:Subject/onix:SubjectCode')->length);
+        self::assertSame(0, $xpath->query('//onix:Subject/onix:MainSubject')->length);
+    }
+
+    /**
+     * Press Thema settings and stored subjects that include no Thema subjects
+     * in the publication's locale.
+     */
+    public static function noThemaSubjectsProvider(): array
+    {
+        return [
+            'disabled, no subjects' => [[], []],
+            'disabled, free text only' => [[], ['en' => [['name' => 'Free text subject'], 'Legacy string subject']]],
+            'enabled, free text only' => [[Thema::SETTING => Context::METADATA_ENABLE], ['en' => [['name' => 'Free text subject']]]],
+            'Thema subject only in another locale' => [[], ['fr_CA' => [['name' => 'Théorie de l’art', 'source' => Thema::SOURCE, 'identifier' => 'ABA']]]],
+        ];
     }
 
     /**
