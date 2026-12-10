@@ -35,14 +35,14 @@ class Schema extends \PKP\publication\maps\Schema
                 if ($anonymizeAuthors) {
                     $data['authors'] = [];
                 } else {
-                    $data['authors'] = Repo::author()
-                        ->getCollector()
-                        ->filterByChapterId($chapter->getId())
-                        ->filterByPublicationIds([$publication->getId()])
-                        ->getMany()
-                        ->map(function ($chapterAuthor) {
-                            return $chapterAuthor->_data;
-                        });
+                    $data['authors'] = Repo::author()->getSchemaMap($this->submission)
+                        ->summarizeMany(
+                            Repo::author()
+                                ->getCollector()
+                                ->filterByChapterId($chapter->getId())
+                                ->filterByPublicationIds([$publication->getId()])
+                                ->getMany()
+                        );
                 }
                 if ($data['doiId'] !== null) {
                     $data['doiObject'] = Repo::doi()->getSchemaMap()->summarize($data['doiObject']);
