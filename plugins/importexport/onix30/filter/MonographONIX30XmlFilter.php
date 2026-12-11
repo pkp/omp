@@ -488,27 +488,23 @@ class MonographONIX30XmlFilter extends NativeExportFilter
             $descDetailNode->appendChild($keywordNode);
         }
 
-        // Export Thema subject categories (subject scheme 93) when the press has enabled Thema.
-        // Only subjects chosen from the Thema controlled vocabulary (source "thema") are exported as coded subjects.
+        // Export Thema subject categories (subject scheme 93) stored on the publication, whatever the
+        // press's Thema setting, as with other metadata. Only subjects chosen from the Thema controlled
+        // vocabulary (source "thema") are exported as coded subjects, and the code list is only loaded
+        // when the publication has at least one of them.
         // The first Thema subject is flagged as the main subject. The heading text is the
         // code's description in the current code list, falling back to the stored name.
-        if (Thema::isEnabled($context)) {
+        $themaSubjects = collect($publication->getData('subjects')[$pubLocale] ?? [])
+            ->filter(fn (mixed $subject): bool => is_array($subject) && ($subject['source'] ?? null) === Thema::SOURCE && !empty($subject['identifier']))
+            ->values();
+        if ($themaSubjects->isNotEmpty()) {
             $thema = new Thema();
             $themaVersion = $thema->getVersion($pubLocale);
             $themaDescriptions = $thema->getEntries($pubLocale);
-            $isMainSubject = true;
-            foreach ($publication->getData('subjects')[$pubLocale] ?? [] as $subject) {
-                if (
-                    !is_array($subject) ||
-                    (($subject['source'] ?? null) !== Thema::SOURCE) ||
-                    empty($subject['identifier'])
-                ) {
-                    continue;
-                }
+            foreach ($themaSubjects as $index => $subject) {
                 $themaNode = $doc->createElementNS($deployment->getNamespace(), 'Subject');
-                if ($isMainSubject) {
+                if ($index === 0) {
                     $themaNode->appendChild($doc->createElementNS($deployment->getNamespace(), 'MainSubject')); // empty flag element
-                    $isMainSubject = false;
                 }
                 $themaNode->appendChild($this->buildTextNode($doc, 'SubjectSchemeIdentifier', '93')); // Thema subject category
                 if ($themaVersion) {
