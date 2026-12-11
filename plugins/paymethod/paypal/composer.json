@@ -7,7 +7,7 @@
 	},
 	"config": {
 		"platform": {
-			"php": "8.2.0"
+			"php": "8.3.0"
 		},
 		"allow-plugins": {
 			"php-http/discovery": true
