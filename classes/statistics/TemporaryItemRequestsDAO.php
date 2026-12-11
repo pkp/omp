@@ -17,11 +17,10 @@
 namespace APP\statistics;
 
 use APP\core\Application;
+use Illuminate\Database\Query\JoinClause;
 use Illuminate\Support\Facades\DB;
 use PKP\config\Config;
-use PKP\db\DAORegistry;
 use PKP\statistics\PKPTemporaryItemRequestsDAO;
-use PKP\statistics\TemporaryInstitutionsDAO;
 
 class TemporaryItemRequestsDAO extends PKPTemporaryItemRequestsDAO
 {
@@ -48,88 +47,39 @@ class TemporaryItemRequestsDAO extends PKPTemporaryItemRequestsDAO
      */
     public function compileBookItemUniqueClicks(string $loadId): void
     {
-        if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
-            DB::statement(
-                "
-                DELETE FROM {$this->table} usur
-                WHERE EXISTS (
-                    SELECT * FROM (
-                        SELECT 1 FROM {$this->table} usurt
-                        WHERE usur.load_id = ? AND usurt.load_id = usur.load_id AND
-                            usurt.context_id = usur.context_id AND
-                            usurt.ip = usur.ip AND
-                            usurt.user_agent = usur.user_agent AND
-                            usurt.submission_id = usur.submission_id AND
-                            usurt.chapter_id IS NULL AND usur.chapter_id IS NULL AND
-                            EXTRACT(HOUR FROM usurt.date) = EXTRACT(HOUR FROM usur.date) AND
-                            usur.line_number < usurt.line_number
-                    ) AS tmp
-                )
-                ",
-                [$loadId]
-            );
-        } else {
-            DB::statement(
-                "
-                DELETE FROM usur USING {$this->table} usur
-                INNER JOIN {$this->table} usurt ON (
-                    usurt.load_id = usur.load_id AND
-                    usurt.context_id = usur.context_id AND
-                    usurt.ip = usur.ip AND
-                    usurt.user_agent = usur.user_agent AND
-                    usurt.submission_id = usur.submission_id
-                )
-                WHERE usur.load_id = ? AND
-                    usurt.chapter_id IS NULL AND usur.chapter_id IS NULL AND
-                    TIMESTAMPDIFF(HOUR, usur.date, usurt.date) = 0 AND
-                    usur.line_number < usurt.line_number
-                ",
-                [$loadId]
-            );
-        }
+        $this->analyzeTable();
+        DB::table("{$this->table} as usur")
+            ->join("{$this->table} as usurt", function (JoinClause $join) {
+                $join->on('usurt.load_id', '=', 'usur.load_id')
+                    ->on('usurt.context_id', '=', 'usur.context_id')
+                    ->on('usurt.ip', '=', 'usur.ip')
+                    ->on('usurt.user_agent', '=', 'usur.user_agent')
+                    ->on('usurt.submission_id', '=', 'usur.submission_id')
+                    ->on('usurt.line_number', '>', 'usur.line_number');
+            })
+            ->where('usur.load_id', '=', $loadId)
+            ->whereNull('usur.chapter_id')
+            ->whereNull('usurt.chapter_id')
+            ->whereRaw($this->getSameHourCondition('usur.date', 'usurt.date'))
+            ->delete();
     }
     public function compileChapterItemUniqueClicks(string $loadId): void
     {
-        if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
-            DB::statement(
-                "
-                DELETE FROM {$this->table} usur
-                WHERE EXISTS (
-                    SELECT * FROM (
-                        SELECT 1 FROM {$this->table} usurt
-                        WHERE usur.load_id = ? AND usurt.load_id = usur.load_id AND
-                            usurt.context_id = usur.context_id AND
-                            usurt.ip = usur.ip AND
-                            usurt.user_agent = usur.user_agent AND
-                            usurt.submission_id = usur.submission_id AND
-                            usurt.chapter_id = usur.chapter_id AND usurt.chapter_id IS NOT NULL AND
-                            EXTRACT(HOUR FROM usurt.date) = EXTRACT(HOUR FROM usur.date) AND
-                            usur.line_number < usurt.line_number
-                    ) AS tmp
-                )
-                ",
-                [$loadId]
-            );
-        } else {
-            DB::statement(
-                "
-                DELETE FROM usur USING {$this->table} usur
-                INNER JOIN {$this->table} usurt ON (
-                    usurt.load_id = usur.load_id AND
-                    usurt.context_id = usur.context_id AND
-                    usurt.ip = usur.ip AND
-                    usurt.user_agent = usur.user_agent AND
-                    usurt.submission_id = usur.submission_id AND
-                    usurt.chapter_id = usur.chapter_id
-                )
-                WHERE usur.load_id = ? AND
-                    usurt.chapter_id IS NOT NULL AND
-                    TIMESTAMPDIFF(HOUR, usur.date, usurt.date) = 0 AND
-                    usur.line_number < usurt.line_number
-                ",
-                [$loadId]
-            );
-        }
+        $this->analyzeTable();
+        DB::table("{$this->table} as usur")
+            ->join("{$this->table} as usurt", function (JoinClause $join) {
+                $join->on('usurt.load_id', '=', 'usur.load_id')
+                    ->on('usurt.context_id', '=', 'usur.context_id')
+                    ->on('usurt.ip', '=', 'usur.ip')
+                    ->on('usurt.user_agent', '=', 'usur.user_agent')
+                    ->on('usurt.submission_id', '=', 'usur.submission_id')
+                    ->on('usurt.chapter_id', '=', 'usur.chapter_id')
+                    ->on('usurt.line_number', '>', 'usur.line_number');
+            })
+            ->where('usur.load_id', '=', $loadId)
+            ->whereNotNull('usur.chapter_id')
+            ->whereRaw($this->getSameHourCondition('usur.date', 'usurt.date'))
+            ->delete();
     }
 
     /**
@@ -193,7 +143,7 @@ class TemporaryItemRequestsDAO extends PKPTemporaryItemRequestsDAO
                     SELECT usur.load_id, usur.context_id, usur.submission_id, DATE(usur.date) as date, usi.institution_id, 0 as metric_book_investigations, 0 as metric_book_investigations_unique, 0 as metric_book_requests, count(*) as metric, 0 as metric_chapter_investigations, 0 as metric_chapter_investigations_unique, 0 as metric_chapter_requests, 0 as metric_chapter_requests_unique, 0 as metric_title_investigations_unique, 0 as metric_title_requests_unique
                     FROM {$this->table} usur
                     JOIN usage_stats_institution_temporary_records usi on (usi.load_id = usur.load_id AND usi.line_number = usur.line_number)
-                    WHERE usur.load_id = ? AND usur.assoc_type = ? AND chapter_id IS NULL AND usi.institution_id = ?
+                    WHERE usur.load_id = ? AND usur.assoc_type = ? AND chapter_id IS NULL
                     GROUP BY usur.load_id, usur.context_id, usur.submission_id, DATE(usur.date), usi.institution_id) AS t
             ";
         if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
@@ -215,7 +165,7 @@ class TemporaryItemRequestsDAO extends PKPTemporaryItemRequestsDAO
                 SELECT usucr.load_id, usucr.context_id, usucr.submission_id, DATE(usucr.date) as date, usi.institution_id, 0 as metric_book_investigations, 0 as metric_book_investigations_unique, 0 as metric_book_requests, 0 as metric_book_requests_unique, 0 as metric_chapter_investigations, 0 as metric_chapter_investigations_unique, 0 as metric_chapter_requests, count(*) as metric, 0 as metric_title_investigations_unique, 0 as metric_title_requests_unique
                 FROM {$this->table} usucr
                 JOIN usage_stats_institution_temporary_records usi on (usi.load_id = usucr.load_id AND usi.line_number = usucr.line_number)
-                WHERE usucr.load_id = ? AND usucr.assoc_type = ? AND chapter_id IS NOT NULL AND usi.institution_id = ?
+                WHERE usucr.load_id = ? AND usucr.assoc_type = ? AND chapter_id IS NOT NULL
                 GROUP BY usucr.load_id, usucr.context_id, usucr.submission_id, DATE(usucr.date), usi.institution_id) AS t
             ";
         if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
@@ -229,11 +179,8 @@ class TemporaryItemRequestsDAO extends PKPTemporaryItemRequestsDAO
                 ';
         }
 
-        $temporaryInstitutionsDAO = DAORegistry::getDAO('TemporaryInstitutionsDAO'); /** @var TemporaryInstitutionsDAO $temporaryInstitutionsDAO */
-        $institutionIds = $temporaryInstitutionsDAO->getInstitutionIdsByLoadId($loadId);
-        foreach ($institutionIds as $institutionId) {
-            DB::statement($metricBookRequestsUniqueUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE, (int) $institutionId]);
-            DB::statement($metricChapterRequestsUniqueUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE, (int) $institutionId]);
-        }
+        // One statement for all institutions of the log file: the rows are grouped by institution
+        DB::statement($metricBookRequestsUniqueUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE]);
+        DB::statement($metricChapterRequestsUniqueUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE]);
     }
 }
