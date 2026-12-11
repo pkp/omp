@@ -238,7 +238,7 @@ class SubmissionHandler extends PKPSubmissionHandler
     {
         return new ContributorsListPanel(
             'contributors',
-            __('publication.contributors'),
+            __('submission.contributors'),
             $submission,
             $request->getContext(),
             $locales,
