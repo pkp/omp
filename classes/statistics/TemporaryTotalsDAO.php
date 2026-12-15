@@ -25,12 +25,9 @@
 namespace APP\statistics;
 
 use APP\core\Application;
-use DateTimeImmutable;
 use Illuminate\Support\Facades\DB;
 use PKP\config\Config;
-use PKP\db\DAORegistry;
 use PKP\statistics\PKPTemporaryTotalsDAO;
-use PKP\statistics\TemporaryInstitutionsDAO;
 
 class TemporaryTotalsDAO extends PKPTemporaryTotalsDAO
 {
@@ -53,8 +50,8 @@ class TemporaryTotalsDAO extends PKPTemporaryTotalsDAO
      */
     public function compileSeriesMetrics(string $loadId): void
     {
-        $date = DateTimeImmutable::createFromFormat('Ymd', substr($loadId, -12, 8));
-        DB::table('metrics_series')->where('load_id', '=', $loadId)->orWhereDate('date', '=', $date)->delete();
+        $date = $this->getLogFileDate($loadId);
+        DB::table('metrics_series')->where('load_id', '=', $loadId)->orWhere('date', '=', $date)->delete();
         $selectSeriesMetrics = DB::table($this->table)
             ->select(DB::raw('load_id, context_id, series_id, DATE(date) as date, count(*) as metric'))
             ->where('load_id', '=', $loadId)
@@ -68,8 +65,8 @@ class TemporaryTotalsDAO extends PKPTemporaryTotalsDAO
      */
     public function compileSubmissionMetrics(string $loadId): void
     {
-        $date = DateTimeImmutable::createFromFormat('Ymd', substr($loadId, -12, 8));
-        DB::table('metrics_submission')->where('load_id', '=', $loadId)->orWhereDate('date', '=', $date)->delete();
+        $date = $this->getLogFileDate($loadId);
+        DB::table('metrics_submission')->where('load_id', '=', $loadId)->orWhere('date', '=', $date)->delete();
         $selectSubmissionMetrics = DB::table($this->table)
             ->select(DB::raw('load_id, context_id, submission_id, assoc_type, DATE(date) as date, count(*) as metric'))
             ->where('load_id', '=', $loadId)
@@ -197,7 +194,7 @@ class TemporaryTotalsDAO extends PKPTemporaryTotalsDAO
                     SELECT ustt.load_id, ustt.context_id, ustt.submission_id, DATE(ustt.date) as date, usit.institution_id, count(*) as metric, 0 as metric_book_investigations_unique, 0 as metric_book_requests, 0 as metric_book_requests_unique, 0 as metric_chapter_investigations, 0 as metric_chapter_investigations_unique, 0 as metric_chapter_requests, 0 as metric_chapter_requests_unique, 0 as metric_title_investigations_unique, 0 as metric_title_requests_unique
                     FROM {$this->table} ustt
                     JOIN usage_stats_institution_temporary_records usit on (usit.load_id = ustt.load_id AND usit.line_number = ustt.line_number)
-                    WHERE ustt.load_id = ? AND submission_id IS NOT NULL AND chapter_id IS NULL AND usit.institution_id = ?
+                    WHERE ustt.load_id = ? AND submission_id IS NOT NULL AND chapter_id IS NULL
                     GROUP BY ustt.load_id, ustt.context_id, ustt.submission_id, DATE(ustt.date), usit.institution_id) AS t
             ";
         if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
@@ -218,7 +215,7 @@ class TemporaryTotalsDAO extends PKPTemporaryTotalsDAO
                 SELECT ustt.load_id, ustt.context_id, ustt.submission_id, DATE(ustt.date) as date, usit.institution_id, 0 as metric_book_investigations, 0 as metric_book_investigations_unique, count(*) as metric, 0 as metric_book_requests_unique, 0 as metric_chapter_investigations, 0 as metric_chapter_investigations_unique, 0 as metric_chapter_requests, 0 as metric_chapter_requests_unique, 0 as metric_title_investigations_unique, 0 as metric_title_requests_unique
                 FROM {$this->table} ustt
                 JOIN usage_stats_institution_temporary_records usit on (usit.load_id = ustt.load_id AND usit.line_number = ustt.line_number)
-                WHERE ustt.load_id = ? AND ustt.assoc_type = ? AND chapter_id IS NULL AND usit.institution_id = ?
+                WHERE ustt.load_id = ? AND ustt.assoc_type = ? AND chapter_id IS NULL
                 GROUP BY ustt.load_id, ustt.context_id, ustt.submission_id, DATE(ustt.date), usit.institution_id) AS t
             ";
         if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
@@ -239,7 +236,7 @@ class TemporaryTotalsDAO extends PKPTemporaryTotalsDAO
                     SELECT ustt.load_id, ustt.context_id, ustt.submission_id, DATE(ustt.date) as date, usit.institution_id, 0 as metric_book_investigations, 0 as metric_book_investigations_unique, 0 as metric_book_requests, 0 as metric_book_requests_unique, count(*) as metric, 0 as metric_chapter_investigations_unique, 0 as metric_chapter_requests, 0 as metric_chapter_requests_unique, 0 as metric_title_investigations_unique, 0 as metric_title_requests_unique
                     FROM {$this->table} ustt
                     JOIN usage_stats_institution_temporary_records usit on (usit.load_id = ustt.load_id AND usit.line_number = ustt.line_number)
-                    WHERE ustt.load_id = ? AND submission_id IS NOT NULL AND chapter_id IS NOT NULL AND usit.institution_id = ?
+                    WHERE ustt.load_id = ? AND submission_id IS NOT NULL AND chapter_id IS NOT NULL
                     GROUP BY ustt.load_id, ustt.context_id, ustt.submission_id, DATE(ustt.date), usit.institution_id) AS t
             ";
         if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
@@ -260,7 +257,7 @@ class TemporaryTotalsDAO extends PKPTemporaryTotalsDAO
                 SELECT ustt.load_id, ustt.context_id, ustt.submission_id, DATE(ustt.date) as date, usit.institution_id, 0 as metric_book_investigations, 0 as metric_book_investigations_unique, 0 as metric_book_requests, 0 as metric_book_requests_unique, 0 as metric_chapter_investigations, 0 as metric_chapter_investigations_unique, count(*) as metric, 0 as metric_chapter_requests_unique, 0 as metric_title_investigations_unique, 0 as metric_title_requests_unique
                 FROM {$this->table} ustt
                 JOIN usage_stats_institution_temporary_records usit on (usit.load_id = ustt.load_id AND usit.line_number = ustt.line_number)
-                WHERE ustt.load_id = ? AND ustt.assoc_type = ? AND chapter_id IS NOT NULL AND usit.institution_id = ?
+                WHERE ustt.load_id = ? AND ustt.assoc_type = ? AND chapter_id IS NOT NULL
                 GROUP BY ustt.load_id, ustt.context_id, ustt.submission_id, DATE(ustt.date), usit.institution_id) AS t
             ";
         if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
@@ -274,13 +271,10 @@ class TemporaryTotalsDAO extends PKPTemporaryTotalsDAO
                 ';
         }
 
-        $temporaryInstitutionsDAO = DAORegistry::getDAO('TemporaryInstitutionsDAO'); /** @var TemporaryInstitutionsDAO $temporaryInstitutionsDAO */
-        $institutionIds = $temporaryInstitutionsDAO->getInstitutionIdsByLoadId($loadId);
-        foreach ($institutionIds as $institutionId) {
-            DB::statement($metricBookInvestigationsUpsertSql, [$loadId, (int) $institutionId]);
-            DB::statement($metricBookRequestsUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE, (int) $institutionId]);
-            DB::statement($metricChapterInvestigationsUpsertSql, [$loadId, (int) $institutionId]);
-            DB::statement($metricChapterRequestsUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE, (int) $institutionId]);
-        }
+        // One statement for all institutions of the log file: the rows are grouped by institution
+        DB::statement($metricBookInvestigationsUpsertSql, [$loadId]);
+        DB::statement($metricBookRequestsUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE]);
+        DB::statement($metricChapterInvestigationsUpsertSql, [$loadId]);
+        DB::statement($metricChapterRequestsUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE]);
     }
 }

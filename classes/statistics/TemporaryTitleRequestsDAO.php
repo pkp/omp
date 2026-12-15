@@ -17,12 +17,12 @@
 namespace APP\statistics;
 
 use APP\core\Application;
+use Illuminate\Database\Query\JoinClause;
 use Illuminate\Support\Facades\DB;
 use PKP\config\Config;
-use PKP\db\DAORegistry;
-use PKP\statistics\TemporaryInstitutionsDAO;
+use PKP\statistics\PKPTemporaryRecordsDAO;
 
-class TemporaryTitleRequestsDAO
+class TemporaryTitleRequestsDAO extends PKPTemporaryRecordsDAO
 {
     /** This temporary table contains all (book and chapter) requests */
     /**
@@ -76,43 +76,19 @@ class TemporaryTitleRequestsDAO
      */
     public function compileTitleUniqueClicks(string $loadId): void
     {
-        if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
-            DB::statement(
-                "
-                DELETE FROM {$this->table} usutr
-                WHERE EXISTS (
-                    SELECT * FROM (
-                        SELECT 1 FROM {$this->table} usutrt
-                        WHERE usutr.load_id = ? AND usutrt.load_id = usutr.load_id AND
-                            usutrt.context_id = usutr.context_id AND
-                            usutrt.ip = usutr.ip AND
-                            usutrt.user_agent = usutr.user_agent AND
-                            usutrt.submission_id = usutr.submission_id AND
-                            EXTRACT(HOUR FROM usutrt.date) = EXTRACT(HOUR FROM usutr.date) AND
-                            usutr.line_number < usutrt.line_number
-                    ) AS tmp
-                )
-                ",
-                [$loadId]
-            );
-        } else {
-            DB::statement(
-                "
-                DELETE FROM usutr USING {$this->table} usutr
-                INNER JOIN {$this->table} usutrt ON (
-                    usutrt.load_id = usutr.load_id AND
-                    usutrt.context_id = usutr.context_id AND
-                    usutrt.ip = usutr.ip AND
-                    usutrt.user_agent = usutr.user_agent AND
-                    usutrt.submission_id = usutr.submission_id
-                )
-                WHERE usutr.load_id = ? AND
-                    TIMESTAMPDIFF(HOUR, usutr.date, usutrt.date) = 0 AND
-                    usutr.line_number < usutrt.line_number
-                ",
-                [$loadId]
-            );
-        }
+        $this->analyzeTable();
+        DB::table("{$this->table} as usutr")
+            ->join("{$this->table} as usutrt", function (JoinClause $join) {
+                $join->on('usutrt.load_id', '=', 'usutr.load_id')
+                    ->on('usutrt.context_id', '=', 'usutr.context_id')
+                    ->on('usutrt.ip', '=', 'usutr.ip')
+                    ->on('usutrt.user_agent', '=', 'usutr.user_agent')
+                    ->on('usutrt.submission_id', '=', 'usutr.submission_id')
+                    ->on('usutrt.line_number', '>', 'usutr.line_number');
+            })
+            ->where('usutr.load_id', '=', $loadId)
+            ->whereRaw($this->getSameHourCondition('usutr.date', 'usutrt.date'))
+            ->delete();
     }
 
     /**
@@ -155,7 +131,7 @@ class TemporaryTitleRequestsDAO
                 SELECT usutr.load_id, usutr.context_id, usutr.submission_id, DATE(usutr.date) as date, usi.institution_id, 0 as metric_book_investigations, 0 as metric_book_investigations_unique, 0 as metric_book_requests, 0 as metric_book_requests_unique, 0 as metric_chapter_investigations, 0 as metric_chapter_investigations_unique, 0 as metric_chapter_requests, 0 as metric_chapter_requests_unique, 0 as metric_title_investigations_unique, count(*) as metric
                 FROM {$this->table} usutr
                 JOIN usage_stats_institution_temporary_records usi on (usi.load_id = usutr.load_id AND usi.line_number = usutr.line_number)
-                WHERE usutr.load_id = ? AND usutr.assoc_type = ? AND usi.institution_id = ?
+                WHERE usutr.load_id = ? AND usutr.assoc_type = ?
                 GROUP BY usutr.load_id, usutr.context_id, usutr.submission_id, DATE(usutr.date), usi.institution_id) AS t
             ";
         if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
@@ -169,10 +145,7 @@ class TemporaryTitleRequestsDAO
                 ';
         }
 
-        $temporaryInstitutionsDAO = DAORegistry::getDAO('TemporaryInstitutionsDAO'); /** @var TemporaryInstitutionsDAO $temporaryInstitutionsDAO */
-        $institutionIds = $temporaryInstitutionsDAO->getInstitutionIdsByLoadId($loadId);
-        foreach ($institutionIds as $institutionId) {
-            DB::statement($metricTitleRequestsUniqueUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE, (int) $institutionId]);
-        }
+        // One statement for all institutions of the log file: the rows are grouped by institution
+        DB::statement($metricTitleRequestsUniqueUpsertSql, [$loadId, Application::ASSOC_TYPE_SUBMISSION_FILE]);
     }
 }
