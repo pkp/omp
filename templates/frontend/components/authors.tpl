@@ -1,8 +1,8 @@
 {**
  * templates/frontend/components/authors.tpl
  *
- * Copyright (c) 2014-2025 Simon Fraser University
- * Copyright (c) 2003-2025 John Willinsky
+ * Copyright (c) 2014-2026 Simon Fraser University
+ * Copyright (c) 2003-2026 John Willinsky
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
  *
  * @brief Display authors of book or chapter
@@ -102,7 +102,7 @@
 						{capture assign="authorName"}<span class="label">{$author->getFullName()|escape}</span>{/capture}
 					{/if}
 					{capture assign="authorAffiliations"}<span class="value">{$author->getLocalizedAffiliationNamesAsString(null, ', ')|escape}</span>{/capture}
-					{translate key="submission.authorWithAffiliation" name=$authorName affiliation=$authorAffiliation}
+					{translate key="submission.authorWithAffiliation" name=$authorName affiliation=$authorAffiliations}
 				{else}
 					<span class="label">{$author->getFullName()|escape}</span>
 				{/if}
