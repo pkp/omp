@@ -236,11 +236,11 @@ class OAIDAO extends PKPOAIDAO
             ->leftJoin('series AS s', 's.series_id', '=', 'pub.series_id')
             ->join('presses AS p', 'p.press_id', '=', 'ms.context_id')
             ->where('p.enabled', '=', 1)
-            ->when($pressId, function ($query, $pressId) {
-                return $query->where('p.press_id', '=', $pressId);
+            ->when(isset($pressId), function ($query) use ($pressId) {
+                return $query->where('p.press_id', '=', (int) $pressId);
             })
-            ->when($seriesId, function ($query, $seriesId) {
-                return $query->where('pub.series_id', '=', $seriesId);
+            ->when(isset($seriesId), function ($query) use ($seriesId) {
+                return $query->where('pub.series_id', '=', (int) $seriesId);
             })
             ->where('ms.status', '=', PKPSubmission::STATUS_PUBLISHED)
             ->where('pf.is_available', '=', 1)
@@ -283,7 +283,10 @@ class OAIDAO extends PKPOAIDAO
                         return $query->addSelect([DB::raw('NULL AS series_id')]);
                     })
                     ->when(isset($set), function ($query) use ($set) {
-                        return $query->where('dot.set_spec', '=', $set);
+                        return $query->where(function ($query) use ($set) {
+                            $query->where('dot.set_spec', '=', $set)
+                                ->orWhere('dot.set_spec', 'like', $set . ':%');
+                        });
                     })
                     ->when($from, function ($query, $from) {
                         return $query->where('dot.date_deleted', '>=', date('Y-m-d H:i:s', $from));
