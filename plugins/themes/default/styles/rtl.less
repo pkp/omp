@@ -75,9 +75,14 @@ body[dir="rtl"] {
 			text-align: right;
 		}
 
-		> li:first-child a {
+		> li:first-child > a {
 			margin-left: 1em;
 			margin-right: 0;
+		}
+
+		// Open the first dropdown under its toggle, as from the keyboard
+		> li:first-child:hover ul {
+			transform: translate3d(14px, 40px, 0px);
 		}
 	}
 
