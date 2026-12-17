@@ -38,7 +38,6 @@ lib/pkp/js/classes/features/Feature.js
 lib/pkp/js/classes/features/OrderItemsFeature.js
 lib/pkp/js/classes/features/OrderGridItemsFeature.js
 lib/pkp/js/classes/features/OrderCategoryGridItemsFeature.js
-lib/pkp/js/classes/features/OrderListbuilderItemsFeature.js
 lib/pkp/js/classes/features/GeneralPagingFeature.js
 lib/pkp/js/classes/features/PagingFeature.js
 lib/pkp/js/classes/features/InfiniteScrollingFeature.js
@@ -73,7 +72,6 @@ lib/pkp/js/controllers/modal/ConfirmationModalHandler.js
 lib/pkp/js/controllers/modal/RedirectConfirmationModalHandler.js
 lib/pkp/js/controllers/modal/RemoteActionConfirmationModalHandler.js
 lib/pkp/js/controllers/modal/ButtonConfirmationModalHandler.js
-lib/pkp/js/controllers/modal/JsEventConfirmationModalHandler.js
 lib/pkp/js/controllers/modal/AjaxModalHandler.js
 lib/pkp/js/controllers/modal/VueModalHandler.js
 lib/pkp/js/controllers/modal/WizardModalHandler.js
