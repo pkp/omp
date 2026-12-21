@@ -116,7 +116,7 @@ msgstr "Dodaj založbo"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>OPOZORILO!</div> <p>Sistem ne more samodejno prepisati nastavitvene "
+"<h4>OPOZORILO!</h4> <p>Sistem ne more samodejno prepisati nastavitvene "
 "datoteke. Za ročni vpis sprememb v nastavitveno datoteko <tt>config.inc.php</"
 "tt> jo odprite v primernem urejevalniku besedil in zamenjajte vsebino "
 "datoteke z besedilom spodaj.</p>"
