@@ -1,9 +1,10 @@
 <?php
+
 /**
  * @file classes/components/form/context/DoiSetupSettingsForm.php
  *
- * Copyright (c) 2014-2021 Simon Fraser University
- * Copyright (c) 2000-2021 John Willinsky
+ * Copyright (c) 2014-2026 Simon Fraser University
+ * Copyright (c) 2000-2026 John Willinsky
  * Distributed under the GNU GPL v3. For full terms see the file docs/COPYING.
  *
  * @class DoiSetupSettingsForm
@@ -58,9 +59,6 @@ class DoiSetupSettingsForm extends PKPDoiSetupSettingsForm
                 return in_array($this->enabledRegistrationAgency, $option['allowedBy']);
             });
         }
-
-        // Added in PKPDoiSetupSettingsForm, but not currently applicable to OMP
-        $this->removeField(Context::SETTING_DOI_AUTOMATIC_DEPOSIT);
 
         $this->addField(new FieldOptions(Context::SETTING_ENABLED_DOI_TYPES, [
             'label' => __('doi.manager.settings.doiObjects'),
