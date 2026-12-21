@@ -115,7 +115,7 @@ msgstr "Přidat nakladatelství"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>UPOZORNĚNÍ!</div>\n"
+"<h4>UPOZORNĚNÍ!</h4>\n"
 "<p>Systém nemůže automaticky přepsat konfigurační soubor. K zapsání změn "
 "konfigurace musíte otevřít soubor <tt>config.inc.php</tt> ve vhodném "
 "textovém editoru a nahradit jeho obsah obsahem, který najdete v textovém "
