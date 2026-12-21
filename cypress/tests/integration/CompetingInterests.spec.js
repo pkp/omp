@@ -48,6 +48,9 @@ describe('Data suite tests', function() {
 		// There should not be a visible CI statement.
 		cy.get('h3:contains("Reviewer Comments")');
 		cy.get('h3:contains("Competing Interests")').should('not.exist');
+
+		// End the session on the server: the next test starts at the login form.
+		cy.logout();
 	});
 
 	it('Tests with Competing Interests enabled', function() {
