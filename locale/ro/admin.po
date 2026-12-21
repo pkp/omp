@@ -122,7 +122,7 @@ msgstr "Adaugă editură"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>NOTĂ!</div>\n"
+"<h4>NOTĂ!</h4>\n"
 "<p>Sistemul nu poate rescrie automat fișierul de configurare. Configurările "
 "pot fi modificate doar dacă se deschide fișierul<tt>config.inc.php</tt> în "
 "cel mai potrivit editor și se înlocuiește conținutul cu cel din rubrica de "

@@ -367,7 +367,7 @@ msgstr "Materiale completato"
 #, fuzzy
 msgid "emails.layoutComplete.body"
 msgstr ""
-"<p>Gentile {$recipientName},<p><p>il materiale è stato predisposto ed è "
+"<p>Gentile {$recipientName},</p><p>il materiale è stato predisposto ed è "
 "pronto per la revisione finale.</p><p><a href="
 "\"{$submissionUrl}\">{ $submissionTitle}</a><br />{$contextName}</p><p>Se "
 "hai domande, contattami.</p><p>Cordiali saluti,</p><p>{ $senderName}</p>"

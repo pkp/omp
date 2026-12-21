@@ -523,7 +523,7 @@ msgid "manager.setup.focusScope"
 msgstr "Cel i zakres"
 
 msgid "manager.setup.focusScopeDescription"
-msgstr "</strong>PRZYKŁADOWE DANE HTML<strong>"
+msgstr "<strong>PRZYKŁADOWE DANE HTML</strong>"
 
 msgid "manager.setup.forAuthorsToIndexTheirWork"
 msgstr "Dla autorów do indeksowania ich pracy"

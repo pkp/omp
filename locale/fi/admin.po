@@ -118,7 +118,7 @@ msgstr "Lisää julkaisijan sivusto"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>HUOM!</div>\n"
+"<h4>HUOM!</h4>\n"
 "<p>Järjestelmä ei voinut korvata määritystiedostoa automaattisesti. "
 "Ottaaksesi määritysmuutokset käyttöön avaa <tt>config.inc.php</tt> sopivassa "
 "tekstieditorissa ja korvaa sen sisältö alla olevan tekstikentän "

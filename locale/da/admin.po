@@ -118,7 +118,7 @@ msgstr "Tilføj udgiver"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>Bemærk!</div>\n"
+"<h4>Bemærk!</h4>\n"
 "<p>Systemet kunne ikke automatisk overskrive konfigurationsfilen. For at "
 "anvende dine konfigurationsændringer skal du åbne <tt>config.inc.php</tt> i "
 "en egnet teksteditor og erstatte dens indhold med indholdet i tekstfeltet "
