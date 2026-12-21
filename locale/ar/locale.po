@@ -1093,7 +1093,7 @@ msgstr ""
 
 msgid "installer.upgradeComplete"
 msgstr ""
-"تم ترقية OMP إلى الإصدار {$version} بنجاح.</p>\n"
+"<p>تم ترقية OMP إلى الإصدار {$version} بنجاح.</p>\n"
 "<p>لا تنسَ إعادة ضبط إعداد \"المثبت\" في ملف التكوين <tt>config.inc.php</tt> "
 "إلى وضع التشغيل.</p>\n"
 "<p>تفضل بزيارة <a href=\"https://forum.pkp.sfu.ca\" target=\"_new\">منتدى "
