@@ -112,7 +112,7 @@ msgstr "Lägg till press"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>OBS</div>\n"
+"<h4>OBS</h4>\n"
 "<p>Systemet kunde inte skriva över konfigurationsfilen automatiskt. För att "
 "göra ändringarna måste du öppna <tt>config.inc.php</tt> i en lämplig "
 "texthanterare och byta ut dess innehåll med innehållet i textfältet "

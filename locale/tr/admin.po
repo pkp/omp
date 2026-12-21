@@ -114,7 +114,7 @@ msgstr "Yayınevi Ekleyin"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4> NOT! </div>\n"
+"<h4> NOT! </h4>\n"
 "<p> Sistem, yapılandırma dosyasındaki değişiklikleri otomatik olarak "
 "kaydedemedi. Yapılandırma değişikliklerinizi uygulamak için <tt> "
 "config.inc.php </tt> dosyasını uygun bir metin düzenleyicide açmalı ve "

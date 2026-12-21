@@ -600,7 +600,7 @@ msgstr ""
 "können Sie die Reihenfolge festlegen, in der die empfohlenen Titel anzeigt "
 "werden.<p> Reihen lassen sich stets über den/die Herausgeber/in und Titel "
 "identifizieren, sie können einer Kategorie zugeordnet sein, müssen es aber "
-"nicht."
+"nicht.</p>"
 
 msgid "catalog.manage.placeIntoCarousel"
 msgstr "Karussell"
