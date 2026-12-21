@@ -174,7 +174,7 @@ msgstr "Gunakan situs ini sebagai platform untuk semua penerbit."
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>CATATAN!</div>\n"
+"<h4>CATATAN!</h4>\n"
 "<p>Sistem tidak dapat secara otomatis menimpa file konfigurasi. Untuk "
 "menerapkan perubahan konfigurasi, Anda harus membuka <tt>config.inc.php</tt> "
 "di editor teks yang sesuai dan mengganti isinya dengan isi kolom teks di "

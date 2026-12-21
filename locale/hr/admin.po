@@ -127,7 +127,7 @@ msgstr "Dodaj medij"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>NAPOMENA!</div>\n"
+"<h4>NAPOMENA!</h4>\n"
 "<p>Sustav nije mogao automatski prebrisati konfiguracijsku datoteku. Da "
 "biste primijenili svoje konfiguracijske promjene, morate otvoriti <tt>config."
 "inc.php</tt> u odgovarajućem uređivaču teksta i zamijeniti njegov sadržaj "

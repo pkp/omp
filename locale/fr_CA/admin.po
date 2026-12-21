@@ -120,7 +120,7 @@ msgstr "Ajouter la presse"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>NOTE!</div>\n"
+"<h4>NOTE!</h4>\n"
 "<p>Le système ne peut pas réécrire automatiquement le fichier de "
 "configuration. Pour appliquer les modifications de configuration, vous devez "
 "ouvrir <tt>config.inc.php</tt> dans un éditeur de texte approprié et "

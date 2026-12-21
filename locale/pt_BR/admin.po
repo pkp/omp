@@ -116,10 +116,10 @@ msgstr "Adicionar Editora"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>ATENÇÃO!</div>\n"
+"<h4>ATENÇÃO!</h4>\n"
 "<p>O sistema não pode substituir automaticamente o arquivo de configuração. "
 "Para aplicar as alterações de configuração que você deve abrir <tt> "
-"config.inc.php </ tt> em um editor de texto, substituindo o seu conteúdo com "
+"config.inc.php </tt> em um editor de texto, substituindo o seu conteúdo com "
 "o conteúdo do campo de texto abaixo.</p>"
 
 msgid "admin.settings.enableBulkEmails.description"
