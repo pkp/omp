@@ -41,7 +41,7 @@ msgstr "Importen blev afsluttet. Følgende elementer blev importeret:"
 msgid "plugins.importexport.native.onix30.pressMissingFields"
 msgstr ""
 "Dette forlag mangler nogle nødvendige oplysninger om ONIX-metadata, der er "
-"brugt i forbindelse med denne eksport. Gå til href="
+"brugt i forbindelse med denne eksport. Gå til <a href="
 "\"{$url}\">Forlagsindstillinger</a> og udfyld de manglende oplysninger."
 
 msgid "plugins.importexport.native.error.unknownSeries"

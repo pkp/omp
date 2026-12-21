@@ -111,7 +111,7 @@ msgstr "Add Press"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>NOTE!</div>\n"
+"<h4>NOTE!</h4>\n"
 "<p>The system could not automatically overwrite the configuration file. To "
 "apply your configuration changes you must open <tt>config.inc.php</tt> in a "
 "suitable text editor and replace its contents with the contents of the text "

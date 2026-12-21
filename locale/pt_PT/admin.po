@@ -112,7 +112,7 @@ msgstr "Adicionar Editora"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>AVISO!</div>\n"
+"<h4>AVISO!</h4>\n"
 "<p>O sistema não conseguiu substituir automaticamente o ficheiro de "
 "configuração. Para aplicar as suas alterações de configuração deve abrir  "
 "<tt>config.inc.php</tt> num editor de texto adequado e substituir os "
