@@ -1319,7 +1319,7 @@ msgstr ""
 "Austausch untereinander, sondern kann auch zu einer früheren Zitierung und "
 "einer höheren Zitierhäufigkeit des veröffentlichten Werks beitragen. (Siehe "
 "<a target=\"_blank\" href=\"http://opcit.eprints.org/oacitation-biblio.html"
-"\">Der Effekt von Open Access</a>)./li>\n"
+"\">Der Effekt von Open Access</a>).</li>\n"
 "</ol>"
 
 msgid "manager.setup.basicEditorialStepsDescription"

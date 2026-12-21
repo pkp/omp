@@ -113,7 +113,7 @@ msgstr "Aggiungi una Casa Editrice"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>NOTE!</div>\r\n"
+"<h4>NOTE!</h4>\r\n"
 "<p>Il sistema non può sovrascrivere in automatico il file di configurazione. "
 "Per applicare le modifiche alla configurazione è necessario aprire "
 "<tt>config.inc.php</tt> con  editor testuale e sostituire il contenuto con "

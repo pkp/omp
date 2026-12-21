@@ -114,7 +114,7 @@ msgstr "Dodaj wydawnictwo"
 
 msgid "admin.overwriteConfigFileInstructions"
 msgstr ""
-"<h4>ZWRÓĆ UWAGĘ!</div>\n"
+"<h4>ZWRÓĆ UWAGĘ!</h4>\n"
 "<p> System mógł automatycznie nadpisać plik konfiguracji. Aby zastosować "
 "zmiany musisz otworzyć <tt>config.inc.php</tt> w odpowiednim edytorze tekstu "
 "i zasątpić jego zawartość tekstem pola poniżej. </p>"
