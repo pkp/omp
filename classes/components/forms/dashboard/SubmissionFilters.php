@@ -31,6 +31,7 @@ class SubmissionFilters extends PKPSubmissionFilters
             ->addGroup(['id' => 'default', 'pageId' => 'default'])
             ->addAssignedTo()
             ->addCategories()
+            ->addDateSubmitted()
             ->addDaysSinceLastActivity()
         ;
     }
