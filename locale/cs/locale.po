@@ -1246,7 +1246,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Termín pro kolo č. {$round} recenzního řízení příspěvku č. {$submissionId} "
-"(Recenzent: {$reviewerName}) byl nastaven na datum {$dueDate}."
+"(Recenzent: {$reviewerName}) byl nastaven na datum {$reviewDueDate}."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"

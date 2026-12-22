@@ -275,10 +275,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Метадані для формату публікації \"{$formatName}\" було оновлено."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Формат публікації \"{$formatName}\" створено."
+msgstr "Формат публікації \"{$publicationFormatName}\" створено."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Формат публікації \"{$formatName}\" видалено."
+msgstr "Формат публікації \"{$publicationFormatName}\" видалено."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Надіслати на зовнішнє рецензування"

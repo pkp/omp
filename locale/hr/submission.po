@@ -165,7 +165,7 @@ msgid "submission.event.catalogMetadataUpdated"
 msgstr "Metapodaci kataloga su ažurirani."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Format publikacije \"{$formatName}\" je uklonjen."
+msgstr "Format publikacije \"{$publicationFormatName}\" je uklonjen."
 
 msgid "submission.list.countMonographs"
 msgstr "{$count} monografija"
@@ -328,7 +328,7 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Ažurirani su metapodaci formata publikacije za \"{$formatName}\"."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Izrađen je format publikacije \"{$formatName}\"."
+msgstr "Izrađen je format publikacije \"{$publicationFormatName}\"."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Pošaljite na vanjski pregled"

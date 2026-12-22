@@ -277,10 +277,10 @@ msgstr ""
 "ажурирани."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Форматот на издавање со име \"{$formatName}\" беше креиран."
+msgstr "Форматот на издавање со име \"{$publicationFormatName}\" беше креиран."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Форматот на издавање \"{$formatName}\" беше отстранет."
+msgstr "Форматот на издавање \"{$publicationFormatName}\" беше отстранет."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Испрати на надворешна контрола"

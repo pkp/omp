@@ -1344,7 +1344,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "{$reviewerName} тарабынан {$submissionId} материалынын {$round}-раунд "
-"рецензиясынын мөөнөтү {$dueDate} деп белгиленди."
+"рецензиясынын мөөнөтү {$reviewDueDate} деп белгиленди."
 
 msgid "log.review.reviewDeclined"
 msgstr ""

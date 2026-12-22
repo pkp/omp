@@ -1162,7 +1162,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "موعد مقرر برای دور {$round} داوری نوشته ارسالی {$submissionId} توسط "
-"{$reviewerName} در تاریخ {$dueDate} تنظیم شد."
+"{$reviewerName} در تاریخ {$reviewDueDate} تنظیم شد."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"

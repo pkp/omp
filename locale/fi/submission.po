@@ -278,10 +278,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Julkaisumuodon \"{$formatName}\" metatiedot päivitettiin."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Julkaisumuoto \"{$formatName}\" luotiin."
+msgstr "Julkaisumuoto \"{$publicationFormatName}\" luotiin."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Julkaisumuoto \"{$formatName}\" poistettiin."
+msgstr "Julkaisumuoto \"{$publicationFormatName}\" poistettiin."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Lähetä ulkopuoliseen arviointiin"

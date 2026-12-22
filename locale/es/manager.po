@@ -1444,7 +1444,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Los objetos especificados no se pueden encontrar."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "El usuario/a especificado, \"{$userName}\", no existe."
+msgstr "Se debe proporcionar un usuario/a a través del parámetro de comando --user_name o -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "El proceso ha fallado al analizar los formatos de publicación"

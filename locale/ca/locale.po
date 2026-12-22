@@ -1288,7 +1288,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "La data de venciment per a la ronda {$round} de revisió de la tramesa "
-"{$submissionId} feta per {$reviewerName} s'ha enviat a {$dueDate}."
+"{$submissionId} feta per {$reviewerName} s'ha enviat a {$reviewDueDate}."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"

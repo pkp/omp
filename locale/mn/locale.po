@@ -1173,7 +1173,7 @@ msgstr "<p>OMP-ийг {$version} хувилбар руу шинэчилж дуу
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "{$submissionId} илгээлтийн {$reviewerName} хянагчийн {$round}-р үеийн "
-"хяналтын дуусах хугацааг {$dueDate} болгож тохирууллаа."
+"хяналтын дуусах хугацааг {$reviewDueDate} болгож тохирууллаа."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"

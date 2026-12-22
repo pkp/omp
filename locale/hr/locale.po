@@ -1206,7 +1206,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Rok za pregled kruga {$round} prijave {$submissionId} od strane "
-"{$reviewerName} postavljen je na {$dueDate}."
+"{$reviewerName} postavljen je na {$reviewDueDate}."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"

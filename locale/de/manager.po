@@ -1463,7 +1463,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Die angegebenen Objekte konnten nicht gefunden werden."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Der/die angegebene Nutzer/in, \"{$userName}\", existiert nicht."
+msgstr "Ein/e Nutzer/in muss über die Verwendung der --user_name oder -u Befehlsparameter angegeben werden."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Das Parsen der Publikationsformate hat nicht funktioniert"

@@ -1603,7 +1603,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Көрсөтүлгөн объекттер табылган жок."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Көрсөтүлгөн \"{$userName}\" колдонуучусу жок."
+msgstr "Колдонуучу --user_name же -u команда параметри аркылуу көрсөтүлүшү керек."
 
 msgid "plugins.importexport.chapter.exportFailed"
 msgstr "Процесс бөлүмдөрдү талдай алган жок"

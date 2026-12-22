@@ -283,10 +283,10 @@ msgstr ""
 "Os metadados do formato de publicação \"{$formatName}\" foram atualizados."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "O formato de publicação \"{$formatName}\" foi criado."
+msgstr "O formato de publicação \"{$publicationFormatName}\" foi criado."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "O formato de publicação \"{$formatName}\" foi excluído."
+msgstr "O formato de publicação \"{$publicationFormatName}\" foi excluído."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Enviar ao Avaliador Externo"

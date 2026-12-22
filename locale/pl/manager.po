@@ -1387,7 +1387,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Nie udało się znaleźć podanych obiektów."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Podany użytkownik, \"{$userName}\", nie istnieje."
+msgstr "Należy wprowadzić użytkownika, używając parametru polecenia --user_name lub -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Nie udało się przetworzyć formatów publikacji"
