@@ -31,7 +31,7 @@ msgstr ""
 "{$additionalInfo}<br />\n"
 "<br />\n"
 "Zmienne serwerowa:<br />\n"
-"$serverVars}<br />\n"
+"{$serverVars}<br />\n"
 
 msgid "emails.paypalInvestigatePayment.description"
 msgstr ""

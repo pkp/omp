@@ -142,7 +142,7 @@ msgid "submission.submit.newSubmissionMultiple"
 msgstr "Dai inizio ad nuova immissione in"
 
 msgid "submission.submit.newSubmissionSingle"
-msgstr "Dai inizio ad nuova immissione in {$contextName}"
+msgstr "Dai inizio a una nuova immissione"
 
 msgid "submission.submit.upload"
 msgstr "Carica"
