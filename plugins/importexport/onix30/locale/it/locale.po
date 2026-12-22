@@ -17,16 +17,16 @@ msgstr "ERRORE:"
 
 msgid "plugins.importexport.onix30.error.unknownPress"
 msgstr ""
-"Il percorso della press che è stato specificato, \\\"{$contextPath},\\\" non "
+"Il percorso della press che è stato specificato, \"{$contextPath},\" non "
 "esiste."
 
 msgid "plugins.importexport.onix30.export.error.couldNotWrite"
-msgstr "Impossibile scrivere sul file \\\"{$fileName}\\\"."
+msgstr "Impossibile scrivere sul file \"{$fileName}\"."
 
 msgid "plugins.importexport.onix30.export.error.monographNotFound"
 msgstr ""
-"Nessuna monografia corrisponde all'ID monografia specificato \\\""
-"{$monographId}\\\"."
+"Nessuna monografia corrisponde all'ID monografia specificato \""
+"{$monographId}\"."
 
 msgid "plugins.importexport.onix30.description"
 msgstr "Esporta i metadati delle monografie nel formato ONIX 3.0"
