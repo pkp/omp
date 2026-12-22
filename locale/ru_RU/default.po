@@ -121,7 +121,7 @@ msgstr ""
 msgid "default.contextSettings.checklist.bibliographicRequirements"
 msgstr ""
 "Текст соответствует стилистическим и библиографическим требованиям, "
-"описанным в <a href=\"{$indexUrl}/{$pressPath}/about/"
+"описанным в <a href=\"{$indexUrl}/{$contextPath}/about/"
 "submissions#authorGuidelines\" target=\"_blank\">Руководстве для авторов</"
 "a>, расположенном на странице «Об Издательстве»."
 

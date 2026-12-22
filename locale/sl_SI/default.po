@@ -137,7 +137,7 @@ msgid "default.contextSettings.emailSignature"
 msgstr ""
 "<br/> "
 "________________________________________________________________________<br/"
-"> <a href=\"{$ldelim}$contextUrl{$rdelim}\">{$ldelim}$contextName{$rdelim}</"
+"> <a href=\"{$contextUrl}\">{$contextName}</"
 "a>"
 
 msgid "default.contextSettings.forReaders"
