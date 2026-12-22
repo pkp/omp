@@ -1268,7 +1268,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Η ημερομηνία προθεσμίας για τον γύρο αξιολόγησης {$round} της υποβολής "
-"{$submissionId} από τον/ην {$reviewerName} έχει οριστεί η {$dueDate}."
+"{$submissionId} από τον/ην {$reviewerName} έχει οριστεί η {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""

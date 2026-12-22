@@ -276,10 +276,10 @@ msgid "submission.event.catalogMetadataUpdated"
 msgstr "Metadatele catalogului au fost actualizate."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Formatul de publicație „{$formatName}” a fost creat."
+msgstr "Formatul de publicație „{$publicationFormatName}” a fost creat."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Formatul de publicație „{$formatName}” a fost înlăturat."
+msgstr "Formatul de publicație „{$publicationFormatName}” a fost înlăturat."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Trimitere către verificare externă"

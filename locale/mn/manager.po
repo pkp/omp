@@ -1368,7 +1368,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Заасан объектууд олдсонгүй."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Заасан хэрэглэгч \"{$userName}\" байхгүй байна."
+msgstr "Хэрэглэгчийг --user_name эсвэл -u командын параметрийг ашиглан оруулах ёстой."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Нийтлэх форматыг задлан шинжлэх (parse) явц амжилтгүй боллоо"

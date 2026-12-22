@@ -288,10 +288,10 @@ msgstr ""
 "mises à jour."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Le format de publication \"{$formatName}\" a été créé."
+msgstr "Le format de publication \"{$publicationFormatName}\" a été créé."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Le format de publication \"{$formatName}\" a été supprimé."
+msgstr "Le format de publication \"{$publicationFormatName}\" a été supprimé."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr ""

@@ -1280,7 +1280,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Data scadentă pentru tura {$round} de revizii de propuneri {$submissionId} "
-"de {$reviewerName} a fost setată la {$dueDate}."
+"de {$reviewerName} a fost setată la {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
