@@ -24,6 +24,7 @@ class DAO extends \PKP\emailTemplate\DAO
             'contextName' => 'pressName',
             'contextUrl' => 'pressUrl',
             'contextSignature' => 'pressSignature',
+            'contextAcronym' => 'pressAcronym',
         ];
     }
 }
