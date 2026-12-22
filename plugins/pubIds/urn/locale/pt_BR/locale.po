@@ -213,7 +213,7 @@ msgstr ""
 "resolvido."
 
 msgid "plugins.pubIds.urn.editor.assignURN.assigned"
-msgstr "O URN {$ pubId} foi atribuído."
+msgstr "O URN {$pubId} foi atribuído."
 
 msgid "plugins.pubIds.urn.form.checkNoRequired"
 msgstr "O número de verificação está ausente."

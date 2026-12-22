@@ -739,7 +739,7 @@ msgid "emails.editorRecommendation.body"
 msgstr ""
 "{$editors}:<br />\n"
 "<br />\n"
-"A recomendação referente a submissão para {$contextName}, &quot;{$ "
+"A recomendação referente a submissão para {$contextName}, &quot;{$"
 "submissionTitle}&quot; é: {$recommendation}"
 
 msgid "emails.editorRecommendation.description"

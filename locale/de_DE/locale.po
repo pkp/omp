@@ -757,7 +757,7 @@ msgid "catalog.newReleases"
 msgstr "Neuerscheinungen"
 
 msgid "catalog.dateAdded"
-msgstr "Hinzugefügt {$dateAdded}"
+msgstr "Hinzugefügt"
 
 msgid "catalog.publicationInfo"
 msgstr "Informationen zum Buch"

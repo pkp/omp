@@ -205,7 +205,7 @@ msgstr ""
 
 msgid "editor.publicIdentificationExistsForTheSameType"
 msgstr ""
-"Јавниот идентификатор '{$ publicIdentifier}' веќе постои за друг објект од "
+"Јавниот идентификатор '{$publicIdentifier}' веќе постои за друг објект од "
 "ист тип. Ве молиме изберете уникатни идентификатори за објекти од ист тип во "
 "вашиот печат."
 

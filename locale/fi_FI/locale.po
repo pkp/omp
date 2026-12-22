@@ -1631,7 +1631,7 @@ msgid "user.authorization.invalidPublishedSubmission"
 msgstr "Virheellinen julkaistu käsikirjoitus."
 
 msgid "catalog.coverImageTitle"
-msgstr "Kirjan {$monographTitle} kansi"
+msgstr "Kansikuva"
 
 #~ msgid "monograph.currentCoverImage"
 #~ msgstr "Nykyinen kuva"
