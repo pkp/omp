@@ -19,7 +19,7 @@ msgstr "Importar e exportar usuarios/as"
 
 msgid "plugins.importexport.users.cliUsage"
 msgstr ""
-"Uso: {$ scriptName} {$ pluginName} [command] ...\n"
+"Uso: {$scriptName} {$pluginName} [command] ...\n"
 "Comandos:\n"
 "\timport [xmlFileName] [press_path] [optional flags]\n"
 "\texport [xmlFileName] [press_path]\n"

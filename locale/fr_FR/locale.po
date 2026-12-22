@@ -1605,7 +1605,7 @@ msgid "user.authorization.noContext"
 msgstr "Aucune maison d’édition correspondant à votre demande n’a été trouvée."
 
 msgid "notification.type.userComment"
-msgstr "Un·e lecteur·rice a fait un commentaire sur « $title} »."
+msgstr "Un·e lecteur·rice a fait un commentaire sur « {$title} »."
 
 msgid "user.authorization.workflowStageAssignmentMissing"
 msgstr ""

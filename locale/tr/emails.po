@@ -362,7 +362,7 @@ msgstr ""
 "<br />\n"
 "Herhangi bir sorunuz olursa, lütfen bizimle iletişime geçin.<br />\n"
 "<br />\n"
-"{$signatureFullName}"
+"{$senderName}"
 
 msgid "emails.emailLink.subject"
 msgstr "İlginizi Çekebilecek Bir Kitap"

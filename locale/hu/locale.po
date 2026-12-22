@@ -731,7 +731,7 @@ msgstr "Jelenleg nem állnak rendelkezésre új megjelenések."
 
 msgid "catalog.noTitlesSearch"
 msgstr ""
-"Nem találhatóak olyan címek, amelyek megfelelnének a(z) \"{$ searchQuery}\" "
+"Nem találhatóak olyan címek, amelyek megfelelnének a(z) \"{$searchQuery}\" "
 "kifejezésre."
 
 msgid "catalog.feature"
@@ -1486,7 +1486,7 @@ msgid "notification.type.submissions"
 msgstr "Beküldési események"
 
 msgid "notification.type.userComment"
-msgstr "Egy olvasó hozzászólt ehhez: \"{$cím}\"."
+msgstr "Egy olvasó hozzászólt ehhez: \"{$title}\"."
 
 msgid "notification.type.public"
 msgstr "Nyilvános értesítések"
@@ -1498,10 +1498,10 @@ msgid "notification.type.copyeditorRequest"
 msgstr "Felkérték a(z) \"{$file}\" olvasószerkesztői átekintésére."
 
 msgid "notification.type.layouteditorRequest"
-msgstr "Felkérték a(z) \"{$cím}\" tördelőszerkesztői áttekintésére."
+msgstr "Felkérték a(z) \"{$title}\" tördelőszerkesztői áttekintésére."
 
 msgid "notification.type.indexRequest"
-msgstr "Felkérték, hogy hozzon létre egy indexet a(z) \"{$cím}\" számára."
+msgstr "Felkérték, hogy hozzon létre egy indexet a(z) \"{$title}\" számára."
 
 msgid "notification.type.editorDecisionInternalReview"
 msgstr "A belső bírálati folyamat megkezdődött."

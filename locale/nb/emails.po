@@ -354,7 +354,7 @@ msgstr ""
 "<br />\n"
 "Hvis du har spørsmål, ta kontakt med meg..<br />\n"
 "<br />\n"
-"{$signatureFullName}"
+"{$senderName}"
 
 msgid "emails.emailLink.subject"
 msgstr "Utgivelse som kan være av interesse for deg"

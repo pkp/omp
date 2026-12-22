@@ -457,7 +457,7 @@ msgstr ""
 "Biztos benne, hogy vissza akarja vonni az ütemezését ennek a kiadványnak?"
 
 msgid "publication.version.details"
-msgstr "A {$verzió} verzió kiadvány adatai"
+msgstr "A {$version} verzió kiadvány adatai"
 
 msgid "submission.queries.production"
 msgstr "Előkészítéssel kapcsolatos megbeszélések"

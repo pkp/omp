@@ -1177,7 +1177,7 @@ msgstr ""
 
 msgid "log.review.reviewUnconsidered"
 msgstr ""
-"{$reviewerName} داوری دور {$round} برای مقاله {$submissionId} را در حالت "
+"{$editorName} داوری دور {$round} برای مقاله {$submissionId} را در حالت "
 "تصمیم گیری نشده قرار داد."
 
 msgid "log.editor.recommendation"
@@ -1341,7 +1341,7 @@ msgid "notification.type.copyeditorRequest"
 msgstr "از شما برای بررسی فایل {$file} درخواست شده است."
 
 msgid "notification.type.layouteditorRequest"
-msgstr "از شما برای بررسی ویراستاری عنوان \"{$file}\" درخواست شده است."
+msgstr "از شما برای بررسی ویراستاری عنوان \"{$title}\" درخواست شده است."
 
 msgid "notification.type.editorDecisionInternalReview"
 msgstr "فرآیند داوری داخلی آغاز شد."
@@ -1505,7 +1505,7 @@ msgid "notification.savedCatalogMetadata"
 msgstr "فراداده کاتالوگ ذخیره شد."
 
 msgid "notification.type.indexRequest"
-msgstr "از شما برای ایجاد نمایه برای عنوان \"{$file}\" درخواست شده است."
+msgstr "از شما برای ایجاد نمایه برای عنوان \"{$title}\" درخواست شده است."
 
 msgid "payment.directSales.price.description"
 msgstr ""
