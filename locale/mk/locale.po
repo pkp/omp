@@ -1341,7 +1341,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Датумот на достасување за кружниот преглед на {$round} прегледот на "
-"поднесувањето {$submissionId} од {$reviewerName} е поставен на {$dueDate}."
+"поднесувањето {$submissionId} од {$reviewerName} е поставен на {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1488,7 +1488,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "Доставена е нова монографија на која треба да и биде доделен уредник."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Од вас е побарано да прегледате копии за „{$file}“."
+msgstr "Од вас е побарано да прегледате копии за „{$title}“."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Од вас е побарано да ги прегледате распоредите за „{$title}“."

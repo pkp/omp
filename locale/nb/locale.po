@@ -1315,7 +1315,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Ventet-datoen for vurderingsrunde {$round}  av manuskriptet {$submissionId} "
-"ved {$reviewerName} er satt til {$dueDate}."
+"ved {$reviewerName} er satt til {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""

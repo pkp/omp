@@ -1222,7 +1222,7 @@ msgstr ""
 "to receive security notices, and updates on upcoming releases, new plugins, and planned features.</p>"
 
 msgid "log.review.reviewDueDateSet"
-msgstr "The due date for the round {$round} review of submission {$submissionId} by {$reviewerName} has been set to {$dueDate}."
+msgstr "The due date for the round {$round} review of submission {$submissionId} by {$reviewerName} has been set to {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr "{$reviewerName} has declined the round {$round} review for submission {$submissionId}."
@@ -1359,7 +1359,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "A new monograph has been submitted to which an editor needs to be assigned."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "You have been asked to review copyedits for \"{$file}\"."
+msgstr "You have been asked to review copyedits for \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "You have been asked to review layouts for \"{$title}\"."

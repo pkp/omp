@@ -1493,7 +1493,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Die angegebenen Objekte konnten nicht gefunden werden."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Der/die angegebene Nutzer/in, \"{$userName}\", existiert nicht."
+msgstr "Der angegebene Nutzer/die angegebene Nutzerin existiert nicht."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Das Parsen der Publikationsformate hat nicht funktioniert"

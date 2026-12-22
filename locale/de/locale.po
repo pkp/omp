@@ -1361,7 +1361,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Das Abgabedatum für Begutachtungsrunde {$round} von Manuskript "
-"{$submissionId} durch {$reviewerName} wurde auf den {$dueDate} festgesetzt."
+"{$submissionId} durch {$reviewerName} wurde auf den {$reviewDueDate} festgesetzt."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1513,7 +1513,7 @@ msgstr ""
 
 msgid "notification.type.copyeditorRequest"
 msgstr ""
-"Sie wurden um die Durchsicht der lektorierten Manuskripte \"{$file}\" "
+"Sie wurden um die Durchsicht der lektorierten Manuskripte \"{$title}\" "
 "gebeten."
 
 msgid "notification.type.layouteditorRequest"

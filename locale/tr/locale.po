@@ -1313,7 +1313,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "{$reviewerName} tarafından yapılan {$submissionId} gönderinin {$round}. tur "
-"değerlendirmesi için son tarih {$dueDate} olarak belirlendi."
+"değerlendirmesi için son tarih {$reviewDueDate} olarak belirlendi."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1460,7 +1460,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "Bir editörün atanması gereken yeni bir yazı gönderildi."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "\"{$file}\" için sayfa düzenini gözden geçirmeniz istendi."
+msgstr "\"{$title}\" için sayfa düzenini gözden geçirmeniz istendi."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "“{$title}” için mizanpaj düzenini gözden geçirmeniz istendi."

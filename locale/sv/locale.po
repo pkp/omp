@@ -1201,7 +1201,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Sista datumet för granskningsomgång {$round} för bidrag {$submissionId} av "
-"{$reviewerName} är {$dueDate}."
+"{$reviewerName} är {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1348,7 +1348,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "En ny bok har skickats in och behöver tilldelas en redaktör."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Du har ombetts att granska det redigerade manuset för \"{$file}\"."
+msgstr "Du har ombetts att granska det redigerade manuset för \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Du har ombetts att granska layouter för \"{$title}\"."

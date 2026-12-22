@@ -1451,7 +1451,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Els objectes especificats no es poden trobar."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "L'usuari/ària especificat, \"{$userName}\", no existeix."
+msgstr "S'ha de proporcionar un usuari/ària mitjançant el paràmetre d'ordre --user_name o -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "El procés ha fallat en analitzar els formats de publicació"

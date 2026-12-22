@@ -1324,7 +1324,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "A data límite da rolda {$round} de revisión do envío {$submissionId} por "
-"{$reviewerName} estableceuse en {$dueDate}."
+"{$reviewerName} estableceuse en {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1471,7 +1471,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "Enviouse unha nova monografía á que hai que asignar un editor/a."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Pedíronche que revises as correccións de \"{$file}\"."
+msgstr "Pedíronche que revises as correccións de \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Pedíronche que revises os deseños de \"{$title}\"."

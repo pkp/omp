@@ -279,10 +279,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "\"{$formatName}\" için yayın biçimi üst verileri güncellendi."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "\"{$formatName}\" yayın biçimi oluşturuldu."
+msgstr "\"{$publicationFormatName}\" yayın biçimi oluşturuldu."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "\"{$formatName}\" yayın biçimi kaldırıldı."
+msgstr "\"{$publicationFormatName}\" yayın biçimi kaldırıldı."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Dış Değerlendirmeye Gönder"

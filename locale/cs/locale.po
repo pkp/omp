@@ -1301,7 +1301,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Termín pro kolo č. {$round} recenzního řízení příspěvku č. {$submissionId} "
-"(Recenzent: {$reviewerName}) byl nastaven na datum {$dueDate}."
+"(Recenzent: {$reviewerName}) byl nastaven na datum {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1451,7 +1451,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "Byl předložen nový rukopis, k němuž je třeba přiřadit editora."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Byl/a jste požádán/a, abyste schválil/a korektury souboru \"{$file}\"."
+msgstr "Byl/a jste požádán/a, abyste schválil/a korektury souboru \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr ""

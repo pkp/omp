@@ -1337,7 +1337,7 @@ msgstr ""
 
 msgid "log.review.reviewDueDateSet"
 msgstr ""
-"{$reviewerName} cambió a {$dueDate} la fecha de entrega de la revisión para "
+"{$reviewerName} cambió a {$reviewDueDate} la fecha de entrega de la revisión para "
 "envío {$submissionId} de la ronda {$round}."
 
 msgid "log.review.reviewDeclined"
@@ -1487,7 +1487,7 @@ msgstr ""
 "asignar un Editor."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Le pedimos que revise las correcciones para \"{$file}\"."
+msgstr "Le pedimos que revise las correcciones para \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Le pedimos que revise la maquetación para \"{$title}\"."

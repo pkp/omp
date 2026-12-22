@@ -1312,7 +1312,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Batas waktu untuk tinjauan tahap {$round} atas kiriman {$submissionId} oleh "
-"{$reviewerName} telah ditetapkan ke {$dueDate}."
+"{$reviewerName} telah ditetapkan ke {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1461,7 +1461,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "Monograf baru telah diserahkan dan perlu menunjuk editor."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Anda telah diminta untuk meninjau copyedit untuk \"{$file}\"."
+msgstr "Anda telah diminta untuk meninjau copyedit untuk \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Anda telah diminta untuk meninjau tata letak untuk \"{$title}\"."

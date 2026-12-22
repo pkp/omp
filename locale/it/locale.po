@@ -1338,7 +1338,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "La data di scadenza per il round {$round} di revisione della proposta "
-"{$submissionId} da parte di {$reviewerName} è stata impostata a {$dueDate}."
+"{$submissionId} da parte di {$reviewerName} è stata impostata a {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1488,7 +1488,7 @@ msgstr ""
 "È stata proposta una nuova Monografia, a cui occorre assegnare un editor."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Sei stato sollecitato a fare il copyediting per \"{$file}\"."
+msgstr "Sei stato sollecitato a fare il copyediting per \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Sei stato sollecitato a rivedere il layout per \"{$title}\"."

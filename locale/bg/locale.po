@@ -1263,7 +1263,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Крайният срок за кръга {$round} преглед (рецензия) на изпратени материали "
-"{$submissionId} от {$reviewerName} е зададен на {$dueDate}."
+"{$submissionId} от {$reviewerName} е зададен на {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1474,7 +1474,7 @@ msgid "notification.type.public"
 msgstr "Публични съобщения"
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Бяхте помолени да прегледате оформлението за „{$file}“."
+msgstr "Бяхте помолени да прегледате оформлението за „{$title}“."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Бяхте помолени да прегледате типографията за „{$title}“."

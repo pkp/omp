@@ -1111,7 +1111,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "La date d’échéance pour le cycle {$round} d’évaluation de la soumission "
-"{$submissionId} par {$reviewerName} a été établie à {$dueDate}."
+"{$submissionId} par {$reviewerName} a été établie à {$reviewDueDate}."
 
 msgid "log.editor.restored"
 msgstr "La soumission {$submissionId} a été replacé en file d’attente."
@@ -1553,7 +1553,7 @@ msgid "notification.type.public"
 msgstr "Annonces publiques"
 
 msgid "notification.type.copyeditorRequest"
-msgstr "On vous a demandé de réviser les corrections dans « {$file} »."
+msgstr "On vous a demandé de réviser les corrections dans « {$title} »."
 
 msgid "notification.type.layouteditorRequest"
 msgstr ""

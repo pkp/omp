@@ -1165,7 +1165,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "موعد مقرر برای دور {$round} داوری نوشته ارسالی {$submissionId} توسط "
-"{$reviewerName} در تاریخ {$dueDate} تنظیم شد."
+"{$reviewerName} در تاریخ {$reviewDueDate} تنظیم شد."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1338,7 +1338,7 @@ msgid "notification.type.public"
 msgstr "اعلانات عمومی"
 
 msgid "notification.type.copyeditorRequest"
-msgstr "از شما برای بررسی فایل {$file} درخواست شده است."
+msgstr "از شما برای بررسی فایل {$title} درخواست شده است."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "از شما برای بررسی ویراستاری عنوان \"{$title}\" درخواست شده است."

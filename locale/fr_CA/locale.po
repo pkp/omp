@@ -1334,7 +1334,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "La date limite pour la {$round}e série de révisions de la soumission "
-"{$submissionId} par {$reviewerName} est {$dueDate}."
+"{$submissionId} par {$reviewerName} est {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1484,7 +1484,7 @@ msgstr ""
 "chef."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "On vous a demandé de réviser les corrections dans \"{$file}\"."
+msgstr "On vous a demandé de réviser les corrections dans \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "On vous a demandé de réviser la mise en page de \"{$title}\"."

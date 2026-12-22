@@ -285,10 +285,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Metadata format publikasi untuk \"{$formatName}\" telah diperbarui."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Format publikasi \"{$formatName}\" telah dibuat."
+msgstr "Format publikasi \"{$publicationFormatName}\" telah dibuat."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Format publikasi \"{$formatName}\" telah dihapus."
+msgstr "Format publikasi \"{$publicationFormatName}\" telah dihapus."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Kirim ke Peninjau Eksternal"

@@ -1400,7 +1400,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Zadané objekty se nepodařilo najít."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Zadaný uživatel \"{$userName}\" neexistuje."
+msgstr "Uživatel musí být zadán pomocí parametru --user_name nebo -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Proces nedokázal analyzovat formáty publikací"

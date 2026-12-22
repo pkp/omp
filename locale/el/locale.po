@@ -1324,7 +1324,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Η ημερομηνία προθεσμίας για τον γύρο αξιολόγησης {$round} της υποβολής "
-"{$submissionId} από τον/ην {$reviewerName} έχει οριστεί η {$dueDate}."
+"{$submissionId} από τον/ην {$reviewerName} έχει οριστεί η {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1472,7 +1472,7 @@ msgstr ""
 "επιμελητή."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Έχετε κληθεί να θεωρήσετε την επιμέλεια κειμένων για το \"{$file}\"."
+msgstr "Έχετε κληθεί να θεωρήσετε την επιμέλεια κειμένων για το \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr ""
