@@ -1068,7 +1068,7 @@ msgstr ""
 msgid "about.onlineSubmissions.registrationRequired"
 msgstr ""
 "È necessario autenticarsi per proporre testi per la pubblicazione e seguirne "
-"il successivo iter. <a href=\"{$loginUrl}\">Login</a>"
+"il successivo iter. {$login}"
 
 msgid "about.onlineSubmissions.submissionActions"
 msgstr "{$newSubmission} o {$viewSubmissions}."

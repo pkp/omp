@@ -131,7 +131,7 @@ msgstr ""
 "habilitar este recurso e considere consultar os gerentes da editora para "
 "garantir que ele seja usado de maneira apropriada. <br><br> Mais restrições "
 "sobre esse recurso podem ser habilitadas para cada editora visitando seu "
-"assistente de configurações na lista de <a href = \"{$BasedContextsUrl}\"> "
+"assistente de configurações na lista de <a href=\"{$hostedContextsUrl}\"> "
 "Editoras Hospedadas </a>."
 
 msgid "admin.settings.disableBulkEmailRoles.description"
