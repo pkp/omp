@@ -18,10 +18,9 @@ namespace APP\statistics;
 
 use Illuminate\Support\Facades\DB;
 use PKP\config\Config;
-use PKP\db\DAORegistry;
-use PKP\statistics\TemporaryInstitutionsDAO;
+use PKP\statistics\PKPTemporaryRecordsDAO;
 
-class TemporaryTitleInvestigationsDAO
+class TemporaryTitleInvestigationsDAO extends PKPTemporaryRecordsDAO
 {
     /**
      * The name of the table.
@@ -31,15 +30,14 @@ class TemporaryTitleInvestigationsDAO
     public string $table = 'usage_stats_unique_title_investigations_temporary_records';
 
     /**
-     * Add the passed usage statistic record.
+     * Get Laravel optimized array of data to insert into the table based on the log entry
      */
-    public function insert(object $entryData, int $lineNumber, string $loadId): void
+    protected function getInsertData(object $entryData): array
     {
-        DB::table($this->table)->insert([
+        return [
             'date' => $entryData->time,
             'ip' => $entryData->ip,
             'user_agent' => substr($entryData->userAgent, 0, 255),
-            'line_number' => $lineNumber,
             'context_id' => $entryData->contextId,
             'submission_id' => $entryData->submissionId,
             'chapter_id' => $entryData->chapterId,
@@ -50,8 +48,7 @@ class TemporaryTitleInvestigationsDAO
             'country' => !empty($entryData->country) ? $entryData->country : '',
             'region' => !empty($entryData->region) ? $entryData->region : '',
             'city' => !empty($entryData->city) ? $entryData->city : '',
-            'load_id' => $loadId,
-        ]);
+        ];
     }
 
     /**
@@ -75,42 +72,7 @@ class TemporaryTitleInvestigationsDAO
      */
     public function compileTitleUniqueClicks(string $loadId): void
     {
-        if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
-            DB::statement(
-                "
-                DELETE FROM {$this->table} usuti
-                WHERE EXISTS (
-                    SELECT * FROM (
-                        SELECT 1 FROM {$this->table} usutit
-                        WHERE usuti.load_id = ? AND usutit.load_id = usuti.load_id AND
-                            usutit.context_id = usuti.context_id AND
-                            usutit.ip = usuti.ip AND
-                            usutit.user_agent = usuti.user_agent AND
-                            usutit.submission_id = usuti.submission_id AND
-                            EXTRACT(HOUR FROM usutit.date) = EXTRACT(HOUR FROM usuti.date) AND
-                            usuti.line_number < usutit.line_number
-                        ) AS tmp
-                    )
-                ",
-                [$loadId]
-            );
-        } else {
-            DB::statement(
-                "
-                DELETE FROM usuti USING {$this->table} usuti
-                INNER JOIN {$this->table} usutit ON (
-                    usutit.load_id = usuti.load_id AND
-                    usutit.context_id = usuti.context_id AND
-                    usutit.ip = usuti.ip AND
-                    usutit.user_agent = usuti.user_agent AND
-                    usutit.submission_id = usuti.submission_id)
-                WHERE usuti.load_id = ? AND
-                    TIMESTAMPDIFF(HOUR, usuti.date, usutit.date) = 0 AND
-                    usuti.line_number < usutit.line_number
-                ",
-                [$loadId]
-            );
-        }
+        $this->keepLastClicks($loadId, ['submission_id']);
     }
 
     /**
@@ -178,7 +140,7 @@ class TemporaryTitleInvestigationsDAO
                     SELECT usuti.load_id, usuti.context_id, usuti.submission_id, DATE(usuti.date) as date, usi.institution_id, 0 as metric_book_investigations, 0 as metric_book_investigations_unique, 0 as metric_book_requests, 0 as metric_book_requests_unique, 0 as metric_chapter_investigations, 0 as metric_chapter_investigations_unique, 0 as metric_chapter_requests, 0 as metric_chapter_requests_unique, count(*) as metric, 0 as metric_title_requests_unique
                     FROM {$this->table} usuti
                     JOIN usage_stats_institution_temporary_records usi on (usi.load_id = usuti.load_id AND usi.line_number = usuti.line_number)
-                    WHERE usuti.load_id = ? AND submission_id IS NOT NULL AND usi.institution_id = ?
+                    WHERE usuti.load_id = ? AND submission_id IS NOT NULL
                     GROUP BY usuti.load_id, usuti.context_id, usuti.submission_id, DATE(usuti.date), usi.institution_id) AS t
             ";
         if (substr(Config::getVar('database', 'driver'), 0, strlen('postgres')) === 'postgres') {
@@ -192,10 +154,7 @@ class TemporaryTitleInvestigationsDAO
                 ';
         }
 
-        $temporaryInstitutionsDAO = DAORegistry::getDAO('TemporaryInstitutionsDAO'); /** @var TemporaryInstitutionsDAO $temporaryInstitutionsDAO */
-        $institutionIds = $temporaryInstitutionsDAO->getInstitutionIdsByLoadId($loadId);
-        foreach ($institutionIds as $institutionId) {
-            DB::statement($metricTitleInvestigationsUniqueUpsertSql, [$loadId, (int) $institutionId]);
-        }
+        // One statement for all institutions of the log file: the rows are grouped by institution
+        DB::statement($metricTitleInvestigationsUniqueUpsertSql, [$loadId]);
     }
 }

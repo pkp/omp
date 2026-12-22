@@ -19,12 +19,10 @@ namespace APP\jobs\statistics;
 use APP\statistics\TemporaryItemInvestigationsDAO;
 use APP\statistics\TemporaryTitleInvestigationsDAO;
 use PKP\db\DAORegistry;
-use PKP\jobs\BaseJob;
+use PKP\jobs\statistics\UsageStatsJob;
 
-class CompileUniqueInvestigations extends BaseJob
+class CompileUniqueInvestigations extends UsageStatsJob
 {
-    public int $timeout = 600;
-
     /**
      * Create a new job instance.
      *
