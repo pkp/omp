@@ -1407,7 +1407,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Belirtilen nesneler bulunamadı."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Belirtilen kullanıcı \"{$userName}\" mevcut değil."
+msgstr "Bir kullanıcı --user_name veya -u komut parametresi kullanılarak sağlanmalıdır."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Yayın biçimleri çözümlenemedi"

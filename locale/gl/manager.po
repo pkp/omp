@@ -1419,7 +1419,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Non se atoparon os obxectos especificados."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "O usuario \"{$userName}\" non existe."
+msgstr "O usuario/a especificado non existe."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "O proceso fallou ao analizar os formatos de publicación"

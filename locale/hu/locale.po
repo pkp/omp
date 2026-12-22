@@ -1344,7 +1344,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "A(z) {$reviewerName} által lektorálandó {$submissionId} számú kézirat "
-"{$round} körének lektorálási határideje megváltozott:  {$dueDate}."
+"{$round} körének lektorálási határideje megváltozott:  {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1495,7 +1495,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "Új kiadványt küldtek be, amelyhez szerkesztőt kell hozzárendelni."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Felkérték a(z) \"{$file}\" olvasószerkesztői átekintésére."
+msgstr "Felkérték a(z) \"{$title}\" olvasószerkesztői átekintésére."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Felkérték a(z) \"{$title}\" tördelőszerkesztői áttekintésére."

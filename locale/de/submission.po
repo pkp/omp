@@ -297,10 +297,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Die Metadaten für das Format \"{$formatName}\" wurden upgedatet."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Das Format \"{$formatName}\" wurde erstellt."
+msgstr "Das Format \"{$publicationFormatName}\" wurde erstellt."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Das Format \"{$formatName}\" wurde entfernt."
+msgstr "Das Format \"{$publicationFormatName}\" wurde entfernt."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "In externe Begutachtung geben"

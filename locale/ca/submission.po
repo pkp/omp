@@ -289,10 +289,10 @@ msgstr ""
 "estan actualitzades."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "S'ha creat el format de publicació «{$formatName}»."
+msgstr "S'ha creat el format de publicació «{$publicationFormatName}»."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "S'ha eliminat el format de publicació «{$formatName}»."
+msgstr "S'ha eliminat el format de publicació «{$publicationFormatName}»."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Enviar per a una revisió externa"

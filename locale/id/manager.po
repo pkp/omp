@@ -1401,7 +1401,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Objek yang ditentukan tidak dapat ditemukan."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Pengguna yang ditentukan, \"{$userName}\", tidak ada."
+msgstr "Pengguna yang dimaksud tidak ada."
 
 msgid "plugins.importexport.chapter.exportFailed"
 msgstr "Gagal mengurai bab"

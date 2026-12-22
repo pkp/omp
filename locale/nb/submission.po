@@ -286,10 +286,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Publikasjonsformatets metadata til \"{$formatName}\" ble opdatert."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Publikasjonsformatet \"{$formatName}\" ble opprettet."
+msgstr "Publikasjonsformatet \"{$publicationFormatName}\" ble opprettet."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Publikasjonsformatet \"{$formatName}\" ble fjernet."
+msgstr "Publikasjonsformatet \"{$publicationFormatName}\" ble fjernet."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Send til ekstern bedømming"

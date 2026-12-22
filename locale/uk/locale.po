@@ -1318,7 +1318,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Граничним терміном {$round}-го раунду рецензування подання {$submissionId} "
-"рецензентом {$reviewerName} було встановлено {$dueDate}."
+"рецензентом {$reviewerName} було встановлено {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1467,7 +1467,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "Було подано нову монографію, для якої потрібно призначити редактора."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Вас попросили виконати літературне редагування \"{$file}\"."
+msgstr "Вас попросили виконати літературне редагування \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Вас попросили виконати верстання \"{$title}\"."

@@ -1310,7 +1310,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "A data prevista para a {$round} ronda de revisão da submissão "
-"{$submissionId} atribuída a {$reviewerName} foi definida para {$dueDate}."
+"{$submissionId} atribuída a {$reviewerName} foi definida para {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1457,7 +1457,7 @@ msgstr ""
 "Uma nova monografia foi submetida e necessita de ser designada a um editor."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Foi-lhe solicitado que realize a edição de texto de \"{$file}\"."
+msgstr "Foi-lhe solicitado que realize a edição de texto de \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Foi-lhe solicitado que reveja o design de \"{$title}\"."

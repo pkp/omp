@@ -1434,7 +1434,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "A megadott elem nem található."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "A megadott \"{$userName}\" felhasználó, nem létezik."
+msgstr "A kiválasztott felhasználó nem létezik."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "A kiadványformátum elemzése sikertelen volt"

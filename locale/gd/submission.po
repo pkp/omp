@@ -291,10 +291,10 @@ msgstr ""
 "Chaidh meata-dàta an fhòrmait fhoillseachaidh “{$formatName}” ùrachadh."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Chaidh am fòrmat foillseachaidh “{$formatName}” a chruthachadh."
+msgstr "Chaidh am fòrmat foillseachaidh “{$publicationFormatName}” a chruthachadh."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Chaidh am fòrmat foillseachaidh “{$formatName}” a thoirt air falbh."
+msgstr "Chaidh am fòrmat foillseachaidh “{$publicationFormatName}” a thoirt air falbh."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Cuir airson lèirmheas air an taobh a-muigh"

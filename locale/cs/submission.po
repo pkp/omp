@@ -280,10 +280,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Metadata publikačního formátu \"{$formatName}\" byla aktualizována."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Publikační formát \"{$formatName}\" byl vytvořen."
+msgstr "Publikační formát \"{$publicationFormatName}\" byl vytvořen."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Publikační formát \"{$formatName}\" byl odstraněn."
+msgstr "Publikační formát \"{$publicationFormatName}\" byl odstraněn."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Poslat k externí recenzi"

@@ -1344,7 +1344,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "La data de venciment per a la ronda {$round} de revisió de la tramesa "
-"{$submissionId} feta per {$reviewerName} s'ha enviat a {$dueDate}."
+"{$submissionId} feta per {$reviewerName} s'ha enviat a {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""
@@ -1492,7 +1492,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "S'ha enviat una nova monografia a la qual s'ha d'assignar un editor/a."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Se us ha demanat revisar els continguts per a «{$file}»."
+msgstr "Se us ha demanat revisar els continguts per a «{$title}»."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Se us ha demanat revisar la maquetació per a «{$title}»."
