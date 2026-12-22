@@ -207,7 +207,7 @@ msgid "plugins.pubIds.urn.editor.assignURN.emptySuffix"
 msgstr "Ова URN не може да биде доделено бидејќи суфиксот недостасува."
 
 msgid "plugins.pubIds.urn.editor.assignURN.pattern"
-msgstr "URN {$ pubId} не може да се додели бидејќи содржи невалидна шема."
+msgstr "URN {$pubId} не може да се додели бидејќи содржи невалидна шема."
 
 msgid "plugins.pubIds.urn.editor.assignURN.assigned"
 msgstr "URN {$pubId} е доделен."

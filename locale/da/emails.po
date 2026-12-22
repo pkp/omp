@@ -269,7 +269,7 @@ msgstr ""
 "se manuskriptet, uploade filer og indsende dine bedømmelseskommentarer.</"
 "p><p>Kontakt mig venligst, hvis du har brug for en udsættelse af deadlinen. "
 "Jeg ser frem til at høre fra dig.</p><p>På forhånd tak og med venlig "
-"hilsen</p>{$signature}"
+"hilsen</p>{$contextSignature}"
 
 msgid "emails.editorDecisionAccept.subject"
 msgstr "Redaktørbeslutning"

@@ -40,7 +40,7 @@ msgid "plugins.importexport.csv.fileDoesNotExist"
 msgstr "A \"{$filename}\" fájl nem létezik.  Kilépés."
 
 msgid "plugins.importexport.csv.unknownUser"
-msgstr "Ismeretlen felhasználó: \"{$felhasználónév}\".  Kilépés."
+msgstr "Ismeretlen felhasználó: \"{$username}\".  Kilépés."
 
 msgid "plugins.importexport.csv.unknownLocale"
 msgstr "Ismeretlen nyelv: \"{$locale}\".  Kihagyás."

@@ -416,7 +416,7 @@ msgstr ""
 "<br />\n"
 "Ha bármi kérdése van nyugodtan forduljon hozzánk.<br />\n"
 "<br />\n"
-"{$signatureFullName}"
+"{$senderName}"
 
 msgid "emails.emailLink.subject"
 msgstr "Lehetséges érdeklődésre számot tartó kézirat"

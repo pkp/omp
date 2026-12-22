@@ -102,10 +102,10 @@ msgid "admin.contexts.form.primaryLocaleNotSupported"
 msgstr "Главниот локал мора да биде еден од поддржаните локали на изданието."
 
 msgid "admin.contexts.form.create.success"
-msgstr "{$ name} е успешно креирано."
+msgstr "{$name} е успешно креирано."
 
 msgid "admin.contexts.form.edit.success"
-msgstr "{$ name} е успешно изменето."
+msgstr "{$name} е успешно изменето."
 
 msgid "admin.contexts.contextDescription"
 msgstr "Опис на издание"
