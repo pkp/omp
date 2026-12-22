@@ -1432,7 +1432,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Не вдалося знайти вказані об'єкти."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Указаний користувач, \"{$userName}\", не існує."
+msgstr "Користувач повинен бути вказаний за допомогою параметра команди --user_name або -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Не вдалося проаналізувати формати публікацій"

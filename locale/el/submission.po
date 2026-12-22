@@ -293,10 +293,10 @@ msgstr ""
 "έχουν ενημερωθεί."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Το μορφότυπο της δημοσίευσης \"{$formatName}\" έχει δημιουργηθεί."
+msgstr "Το μορφότυπο της δημοσίευσης \"{$publicationFormatName}\" έχει δημιουργηθεί."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Το μορφότυπο της δημοσίευσης \"{$formatName}\" έχει αφαιρεθεί."
+msgstr "Το μορφότυπο της δημοσίευσης \"{$publicationFormatName}\" έχει αφαιρεθεί."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr ""

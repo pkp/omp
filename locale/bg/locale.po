@@ -1263,7 +1263,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Крайният срок за кръга {$round} преглед (рецензия) на изпратени материали "
-"{$submissionId} от {$reviewerName} е зададен на {$dueDate}."
+"{$submissionId} от {$reviewerName} е зададен на {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""

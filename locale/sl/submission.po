@@ -283,10 +283,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Metapodatki formata publikacije \"{$formatName}\" so posodobljeni."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Format publikacije \"{$formatName}\" je ustvarjen."
+msgstr "Format publikacije \"{$publicationFormatName}\" je ustvarjen."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Format publikacije \"{$formatName}\" je odstranjen."
+msgstr "Format publikacije \"{$publicationFormatName}\" je odstranjen."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Pošlji na zunanjo recenzijo"

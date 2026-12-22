@@ -351,10 +351,10 @@ msgstr ""
 "Метаданните за формата на публикацията за „{$formatName}“ бяха актуализирани."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Форматът за публикация „{$formatName}“ беше създаден."
+msgstr "Форматът за публикация „{$publicationFormatName}“ беше създаден."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Форматът за публикация „{$formatName}“ беше премахнат."
+msgstr "Форматът за публикация „{$publicationFormatName}“ беше премахнат."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Изпратено за външен преглед (рецензия)"

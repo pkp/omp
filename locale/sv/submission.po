@@ -282,10 +282,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Metadatan om publiceringsformatet \"{$formatName}\" har uppdaterats."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Publiceringsformatet \"{$formatName}\" har skapats."
+msgstr "Publiceringsformatet \"{$publicationFormatName}\" har skapats."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Publiceringsformatet \"{$formatName}\" har raderats."
+msgstr "Publiceringsformatet \"{$publicationFormatName}\" har raderats."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Skicka till extern granskning"

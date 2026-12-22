@@ -1314,7 +1314,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Batas waktu untuk tinjauan tahap {$round} atas kiriman {$submissionId} oleh "
-"{$reviewerName} telah ditetapkan ke {$dueDate}."
+"{$reviewerName} telah ditetapkan ke {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""

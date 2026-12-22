@@ -1262,7 +1262,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Forfaldsdato for runde {$round}-bedømmelsen af indsendelse {$submissionId} "
-"af {$reviewerName} er sat til {$dueDate}."
+"af {$reviewerName} er sat til {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""

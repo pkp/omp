@@ -1261,7 +1261,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Граничним терміном {$round}-го раунду рецензування подання {$submissionId} "
-"рецензентом {$reviewerName} було встановлено {$dueDate}."
+"рецензентом {$reviewerName} було встановлено {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""

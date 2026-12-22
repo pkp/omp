@@ -1278,7 +1278,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "La date limite pour la {$round}e série de révisions de la soumission "
-"{$submissionId} par {$reviewerName} est {$dueDate}."
+"{$submissionId} par {$reviewerName} est {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""

@@ -1407,7 +1407,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Annettuja kohteita ei löytynyt."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Annettua käyttäjää, \"{$userName}\", ei löydy."
+msgstr "Käyttäjä on annettava käyttämällä valitsinta --user_name tai -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Julkaisumuotoja ei voitu lukea"

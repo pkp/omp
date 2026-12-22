@@ -808,7 +808,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Obiectele specificate nu au putut fi găsite."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Utilizatorul specificat, „{$userName}”, nu există."
+msgstr "Utilizatorul specificat nu există."
 
 msgid "plugins.importexport.chapter.exportFailed"
 msgstr "Procesul a eșuat în analizarea capitolelor"

@@ -1288,7 +1288,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "A(z) {$reviewerName} által lektorálandó {$submissionId} számú kézirat "
-"{$round} körének lektorálási határideje megváltozott:  {$dueDate}."
+"{$round} körének lektorálási határideje megváltozott:  {$reviewDueDate}."
 
 msgid "log.review.reviewDeclined"
 msgstr ""

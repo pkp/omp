@@ -1420,7 +1420,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Указанные объекты не найдены."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Указанный пользователь «{$userName}» не существует."
+msgstr "Пользователь должен быть указан с помощью параметра --user_name или -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Не удалось обработать форматы публикации"
