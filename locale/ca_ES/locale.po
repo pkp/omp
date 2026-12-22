@@ -1485,7 +1485,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "S'ha enviat una nova monografia a la qual s'ha d'assignar un editor/a."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Se us ha demanat revisar els continguts per a «{$file}»."
+msgstr "Se us ha demanat revisar els continguts per a «{$title}»."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Se us ha demanat revisar la maquetació per a «{$title}»."

@@ -1375,7 +1375,7 @@ msgid "notification.type.editorAssignmentTask"
 msgstr "Byl předložen nový rukopis, k němuž je třeba přiřadit editora."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Byl/a jste požádán/a, abyste schválil/a korektury souboru \"{$file}\"."
+msgstr "Byl/a jste požádán/a, abyste schválil/a korektury souboru \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr ""

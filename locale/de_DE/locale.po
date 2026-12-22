@@ -1504,7 +1504,7 @@ msgstr ""
 
 msgid "notification.type.copyeditorRequest"
 msgstr ""
-"Sie wurden um die Durchsicht der lektorierten Manuskripte \"{$file}\" "
+"Sie wurden um die Durchsicht der lektorierten Manuskripte \"{$title}\" "
 "gebeten."
 
 msgid "notification.type.layouteditorRequest"

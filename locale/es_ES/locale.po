@@ -1490,7 +1490,7 @@ msgstr ""
 "asignar un Editor."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Le pedimos que revise las correcciones para \"{$file}\"."
+msgstr "Le pedimos que revise las correcciones para \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Le pedimos que revise la maquetación para \"{$title}\"."

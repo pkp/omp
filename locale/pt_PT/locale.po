@@ -1467,7 +1467,7 @@ msgstr ""
 "Uma nova monografia foi submetida e necessita de ser designada a um editor."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Foi-lhe solicitado que realize a edição de texto de \"{$file}\"."
+msgstr "Foi-lhe solicitado que realize a edição de texto de \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Foi-lhe solicitado que reveja o design de \"{$title}\"."

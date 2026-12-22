@@ -1467,7 +1467,7 @@ msgstr ""
 "επιμελητή."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Έχετε κληθεί να θεωρήσετε την επιμέλεια κειμένων για το \"{$file}\"."
+msgstr "Έχετε κληθεί να θεωρήσετε την επιμέλεια κειμένων για το \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr ""
