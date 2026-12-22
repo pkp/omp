@@ -86,7 +86,7 @@ msgstr "Попередження"
 msgid "plugins.importexport.users.import.encryptionMismatch"
 msgstr ""
 "Не можна використовувати паролі, хешировані алгоритмом {$importHash}; OMP "
-"зараз налаштовано на використання {$ojsHash}. Якщо Ви продовжите, то Вам "
+"зараз налаштовано на використання {$ompHash}. Якщо Ви продовжите, то Вам "
 "знадобиться скинути паролі імпортованих користувачів."
 
 msgid "plugins.importexport.users.unknownPress"

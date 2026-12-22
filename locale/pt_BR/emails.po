@@ -407,7 +407,7 @@ msgstr ""
 "<br />\n"
 "Em caso de dúvidas, entre em contato.<br />\n"
 "<br />\n"
-"{$signatureFullName}"
+"{$senderName}"
 
 msgid "emails.emailLink.subject"
 msgstr "Manuscrito de seu interesse"

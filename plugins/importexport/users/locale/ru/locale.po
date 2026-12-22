@@ -87,11 +87,11 @@ msgstr "Предупреждение"
 msgid "plugins.importexport.users.import.encryptionMismatch"
 msgstr ""
 "Нельзя использовать пароли, хэшированные алгоритмом {$importHash}; OMP "
-"сейчас настроен на использование {$ojsHash}. Если вы продолжите, то вам "
+"сейчас настроен на использование {$ompHash}. Если вы продолжите, то вам "
 "будет необходимо сбросить пароли импортированных пользователей."
 
 msgid "plugins.importexport.users.unknownPress"
-msgstr "Был указан неизвестный путь издательства «{$journalPath}»."
+msgstr "Был указан неизвестный путь издательства «{$contextPath}»."
 
 msgid "plugins.importexport.users.export.exportUsers"
 msgstr "Экспортировать пользователей"

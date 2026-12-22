@@ -47,7 +47,7 @@ msgid "submission.workflowType.change"
 msgstr "Измена"
 
 msgid "submission.editorName"
-msgstr "{$имеНаУредник} (ed)"
+msgstr "{$editorName} (ed)"
 
 msgid "submission.monograph"
 msgstr "Монограф"
@@ -179,7 +179,7 @@ msgstr ""
 
 msgid "submission.submit.checklistErrors"
 msgstr ""
-"Прочитајте и проверете ги ставките во списокот. Останаа {$ itemsRemain} "
+"Прочитајте и проверете ги ставките во списокот. Останаа {$itemsRemaining} "
 "предмети кои не се избрани."
 
 msgid "submission.submit.placement"
@@ -273,7 +273,7 @@ msgstr "Метаподатоците за каталогот беа ажурир
 
 msgid "submission.event.publicationMetadataUpdated"
 msgstr ""
-"Метаподатоците за форматот на издавање \"{$publicationFormatName}\" беа "
+"Метаподатоците за форматот на издавање \"{$formatName}\" беа "
 "ажурирани."
 
 msgid "submission.event.publicationFormatCreated"

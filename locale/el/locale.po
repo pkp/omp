@@ -1268,24 +1268,24 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Η ημερομηνία προθεσμίας για τον γύρο αξιολόγησης {$round} της υποβολής "
-"{$monographId} από τον/ην {$reviewerName} έχει οριστεί η {$dueDate}."
+"{$submissionId} από τον/ην {$reviewerName} έχει οριστεί η {$dueDate}."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"
 msgstr ""
 "Ο/Η {$reviewerName} έχει απορρίψει τον γύρο αξιολόγησης {$round} για την "
-"υποβολή {$monographId}."
+"υποβολή {$submissionId}."
 
 #, fuzzy
 msgid "log.review.reviewAccepted"
 msgstr ""
 "Ο/Η {$reviewerName} έχει αποδεχτεί τον γύρο αξιολόγησης {$round} για την "
-"υποβολή {$monographId}."
+"υποβολή {$submissionId}."
 
 msgid "log.review.reviewUnconsidered"
 msgstr ""
 "Ο/Η {$editorName} έχει επισημάνει το αίτημα για το γύρο αξιολόγησης {$round} "
-"για την υποβολή {$monographId} ως ανεξέταστο."
+"για την υποβολή {$submissionId} ως ανεξέταστο."
 
 msgid "log.editor.decision"
 msgstr ""
@@ -1296,25 +1296,25 @@ msgid "log.editor.recommendation"
 msgstr ""
 
 msgid "log.editor.archived"
-msgstr "Η υποβολή {$monographId} αρχειοθετήθηκε."
+msgstr "Η υποβολή {$submissionId} αρχειοθετήθηκε."
 
 msgid "log.editor.restored"
-msgstr "Η υποβολή {$monographId} επανατοποθετήθηκε στη σειρά αναμονής."
+msgstr "Η υποβολή {$submissionId} επανατοποθετήθηκε στη σειρά αναμονής."
 
 msgid "log.editor.editorAssigned"
 msgstr ""
-"Ο/Η {$editorName} έχει αναλάβει ως επιμελητής της υποβολής {$monographId}."
+"Ο/Η {$editorName} έχει αναλάβει ως επιμελητής της υποβολής {$submissionId}."
 
 msgid "log.proofread.assign"
 msgstr ""
 "Ο/Η{$assignerName} ανέθεσε στον/ην {$proofreaderName} την επιμέλεια του "
-"τυπογραφικού δοκιμίου της υποβολής {$monographId}."
+"τυπογραφικού δοκιμίου της υποβολής {$submissionId}."
 
 msgid "log.proofread.complete"
-msgstr "Ο/Η {$proofreaderName} υπέβαλλε το {$monographId} για προγραμματισμό."
+msgstr "Ο/Η {$proofreaderName} υπέβαλλε το {$submissionId} για προγραμματισμό."
 
 msgid "log.imported"
-msgstr "Ο/Η {$userName} έχει εισάγει τη μονογραφία {$monographId}."
+msgstr "Ο/Η {$userName} έχει εισάγει τη μονογραφία {$submissionId}."
 
 msgid "notification.addedIdentificationCode"
 msgstr "Ο κωδικός ταυτοποίησης (Identification Code) έχει προστεθεί."

@@ -675,7 +675,7 @@ msgid "catalog.newReleases"
 msgstr "Nya utgivningar"
 
 msgid "catalog.dateAdded"
-msgstr "Tillagd {$dateAdded}"
+msgstr "Tillagd"
 
 msgid "catalog.publicationInfo"
 msgstr "Information om publikationen"

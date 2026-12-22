@@ -260,7 +260,7 @@ msgstr ""
 "adăugat, stabiliți dacă editorul seriei va supraveghea revizia (revizie în "
 "grup) și/sau EDITAREA (revizuirea formatării, aranjare în pagină și "
 "corectare) cererilor pentru această serie. Editorii seriei sunt creați prin "
-"a apăsa pe <a href=\"{$editoriSerieUrl}\">Editori serie</a> sub opțiunea "
+"a apăsa pe <a href=\"{$seriesEditorsUrl}\">Editori serie</a> sub opțiunea "
 "Roluri în Managementul Publicației."
 
 msgid "manager.languages.noneAvailable"
