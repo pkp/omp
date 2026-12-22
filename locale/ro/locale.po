@@ -1317,7 +1317,7 @@ msgstr "Propunerea {$submissionId} a fost restaurată la listă."
 
 msgid "log.editor.editorAssigned"
 msgstr ""
-"{$submissionId} a fost atribuit ca editor pentru propunerea {$submissionId}."
+"{$editorName} a fost atribuit ca editor pentru propunerea {$submissionId}."
 
 msgid "log.proofread.assign"
 msgstr ""

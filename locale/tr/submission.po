@@ -262,16 +262,16 @@ msgid "submission.event.metadataUnpublished"
 msgstr "Yazının üst verileri artık yayınlanmamaktadır."
 
 msgid "submission.event.publicationFormatMadeAvailable"
-msgstr "\"{$publishFormatName}\" yayın biçimi kullanıma sunulmuştur."
+msgstr "\"{$publicationFormatName}\" yayın biçimi kullanıma sunulmuştur."
 
 msgid "submission.event.publicationFormatMadeUnavailable"
-msgstr "\"{$publishFormatName}\" yayın biçimi artık mevcut değil."
+msgstr "\"{$publicationFormatName}\" yayın biçimi artık mevcut değil."
 
 msgid "submission.event.publicationFormatPublished"
-msgstr "\"{$publishFormatName}\" yayın biçimi yayınlanmak üzere onaylandı."
+msgstr "\"{$publicationFormatName}\" yayın biçimi yayınlanmak üzere onaylandı."
 
 msgid "submission.event.publicationFormatUnpublished"
-msgstr "\"{$publishFormatName}\" yayın biçimi artık yayınlanmıyor."
+msgstr "\"{$publicationFormatName}\" yayın biçimi artık yayınlanmıyor."
 
 msgid "submission.event.catalogMetadataUpdated"
 msgstr "Fihrist üst verileri güncellendi."

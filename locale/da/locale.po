@@ -1637,7 +1637,7 @@ msgstr "Indekserer \"{$pressName}\""
 
 msgid "search.cli.rebuildIndex.unknownPress"
 msgstr ""
-"Den angivne sti til udgiveren \"{$journalPath}\" leder ikke frem til en "
+"Den angivne sti til udgiveren \"{$pressPath}\" leder ikke frem til en "
 "udgiver."
 
 msgid "site.upgradeAvailable.admin"

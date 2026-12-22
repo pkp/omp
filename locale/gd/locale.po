@@ -1310,7 +1310,7 @@ msgstr ""
 #, fuzzy
 msgid "log.review.reviewDeclined"
 msgstr ""
-"Dhiùlt {$userName} lèirmheas cuairt {$round} mu choinneamh tagradh "
+"Dhiùlt {$reviewerName} lèirmheas cuairt {$round} mu choinneamh tagradh "
 "{$submissionId}."
 
 #, fuzzy
@@ -1321,7 +1321,7 @@ msgstr ""
 
 msgid "log.review.reviewUnconsidered"
 msgstr ""
-"Chomharraich {$userName} gu bheil lèirmheas cuairt {$round} mu choinneamh "
+"Chomharraich {$editorName} gu bheil lèirmheas cuairt {$round} mu choinneamh "
 "tagradh {$submissionId} gun chnuasachadh."
 
 msgid "log.editor.decision"

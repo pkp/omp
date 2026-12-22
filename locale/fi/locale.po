@@ -1561,7 +1561,7 @@ msgid "user.authorization.invalidPublishedSubmission"
 msgstr "Virheellinen julkaistu käsikirjoitus."
 
 msgid "catalog.coverImageTitle"
-msgstr "Kirjan {$monographTitle} kansi"
+msgstr "Kansikuva"
 
 msgid "grid.catalogEntry.chapters"
 msgstr "Luvut"
@@ -1656,7 +1656,7 @@ msgid "search.cli.rebuildIndex.indexingByPressNotSupported"
 msgstr "Tämä haun toteutus ei salli julkaisijakohtaista uudelleenindeksointia."
 
 msgid "search.cli.rebuildIndex.unknownPress"
-msgstr "Annettu polku \"{$journalPath}\" ei johtanut julkaisijan sivustoon."
+msgstr "Annettu polku \"{$pressPath}\" ei johtanut julkaisijan sivustoon."
 
 msgid "navigation.skip.about"
 msgstr "Siirry julkaisijan kuvaukseen"

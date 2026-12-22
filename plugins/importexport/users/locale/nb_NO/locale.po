@@ -80,11 +80,11 @@ msgstr "Advarsel"
 msgid "plugins.importexport.users.import.encryptionMismatch"
 msgstr ""
 "Kan ikke bruke passord hashet med {$importHash}. OJS er konfigurert til å "
-"bruke {$ojsHash}. Dersom du fortsetter, vil du måtte gjenopprette passordene "
+"bruke {$ompHash}. Dersom du fortsetter, vil du måtte gjenopprette passordene "
 "til de importerte brukerne."
 
 msgid "plugins.importexport.users.unknownPress"
-msgstr "Du spesifiserte en ukjent tidsskriftsti, «{$journalPath}»."
+msgstr "Du spesifiserte en ukjent tidsskriftsti, «{$contextPath}»."
 
 msgid "plugins.importexport.users.export.exportUsers"
 msgstr "Eksporter brukere"
