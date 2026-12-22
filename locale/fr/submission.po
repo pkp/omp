@@ -33,7 +33,7 @@ msgid "submission.submit.coverNote"
 msgstr "Note de présentation pour l’éditeur"
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Le format de publication « {$formatName} » a été créé."
+msgstr "Le format de publication « {$publicationFormatName} » a été créé."
 
 msgid "submission.submit.seriesPosition.description"
 msgstr "Exemples : Livre 2, Volume 2"
@@ -354,7 +354,7 @@ msgstr ""
 "jour."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Le format de publication « {$formatName} » a été supprimé."
+msgstr "Le format de publication « {$publicationFormatName} » a été supprimé."
 
 msgid "workflow.review.externalReview"
 msgstr "Évaluation externe"

@@ -1262,7 +1262,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Forfaldsdato for runde {$round}-bedømmelsen af indsendelse {$submissionId} "
-"af {$reviewerName} er sat til {$dueDate}."
+"af {$reviewerName} er sat til {$reviewDueDate}."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"
@@ -1406,7 +1406,7 @@ msgstr "Der er indsendt en ny monografi, som en redaktør skal tilknyttes."
 msgid "notification.type.copyeditorRequest"
 msgstr ""
 "Du er blevet bedt om at gennemgå det tilrettede i forbindelse med "
-"\"{$file}\"."
+"\"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr ""

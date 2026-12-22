@@ -1402,7 +1402,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "De angivne objekter kunne ikke findes."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Den angivne bruger, \"{$userName}\", findes ikke."
+msgstr "Der skal angives en bruger ved at benytte --user_name eller -u kommando-parametrene."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Processen kunne ikke analysere publikationsformater"

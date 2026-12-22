@@ -1264,7 +1264,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Kierroksen {$round} määräpäivä {$reviewerName}:n arvioinnille "
-"käsikirjoituksesta {$submissionId} on {$dueDate}."
+"käsikirjoituksesta {$submissionId} on {$reviewDueDate}."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"
@@ -1408,7 +1408,7 @@ msgstr "Uusi kirja on lähetetty ja sille tulee valita toimittaja."
 
 msgid "notification.type.copyeditorRequest"
 msgstr ""
-"Sinua on pyydetty arvioimaan tiedoston \"{$file}\" teknisesti toimitetut "
+"Sinua on pyydetty arvioimaan tiedoston \"{$title}\" teknisesti toimitetut "
 "tiedostot."
 
 msgid "notification.type.layouteditorRequest"

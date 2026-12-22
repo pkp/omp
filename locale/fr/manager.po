@@ -1728,7 +1728,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Les objets spécifiés sont introuvables."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "L’utilisateur spécifié, « {$userName} », n’existe pas."
+msgstr "Un utilisateur doit être fourni en utilisant le paramètre de commande --user_name ou -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Le processus n’a pas réussi à analyser les formats de publication"

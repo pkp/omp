@@ -279,10 +279,10 @@ msgstr ""
 "A(z) \"{$formatName}\" kiadványformátum metaadatai frissítésre kerültek."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Létrejött a(z) \"{$formatName}\" kiadványformátum."
+msgstr "Létrejött a(z) \"{$publicationFormatName}\" kiadványformátum."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "A(z) \"{$formatName}\" kiadványformátum eltávolításra került."
+msgstr "A(z) \"{$publicationFormatName}\" kiadványformátum eltávolításra került."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Külső szakmai lektorálásra küldés"

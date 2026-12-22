@@ -1261,7 +1261,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Końcowy termin rundy {$round} recenzji zgłoszenia {$submissionId} przez "
-"{$reviewerName} został ustalony na {$dueDate}."
+"{$reviewerName} został ustalony na {$reviewDueDate}."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"

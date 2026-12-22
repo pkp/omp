@@ -201,10 +201,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "\"{$formatName}\" жарыялоо форматынын метаберилиштери жаңыртылды."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "\"{$formatName}\" жарыялоо форматы түзүлдү."
+msgstr "\"{$publicationFormatName}\" жарыялоо форматы түзүлдү."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "\"{$formatName}\" жарыялоо форматы өчүрүлдү."
+msgstr "\"{$publicationFormatName}\" жарыялоо форматы өчүрүлдү."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Тышкы рецензияга жөнөтүү"

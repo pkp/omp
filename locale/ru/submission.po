@@ -280,10 +280,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "Метаданные формата публикации  \"{$formatName}\" были обновлены."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Формат публикации  \"{$formatName}\" был создан."
+msgstr "Формат публикации  \"{$publicationFormatName}\" был создан."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Формат публикации  \"{$formatName}\" был удален."
+msgstr "Формат публикации  \"{$publicationFormatName}\" был удален."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Послать на внешнее рецензирование"

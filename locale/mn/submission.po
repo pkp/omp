@@ -297,10 +297,10 @@ msgid "submission.event.publicationMetadataUpdated"
 msgstr "\"{$formatName}\" форматын нийтлэх мета өгөгдөл шинэчлэгдлээ."
 
 msgid "submission.event.publicationFormatCreated"
-msgstr "Нийтлэх формат \"{$formatName}\" үүсгэгдлээ."
+msgstr "Нийтлэх формат \"{$publicationFormatName}\" үүсгэгдлээ."
 
 msgid "submission.event.publicationFormatRemoved"
-msgstr "Нийтлэх формат \"{$formatName}\" устгагдлаа."
+msgstr "Нийтлэх формат \"{$publicationFormatName}\" устгагдлаа."
 
 msgid "editor.submission.decision.sendExternalReview"
 msgstr "Хөндлөнгийн хяналт руу илгээх"

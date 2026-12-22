@@ -1281,7 +1281,7 @@ msgstr ""
 
 msgid "log.review.reviewDueDateSet"
 msgstr ""
-"{$reviewerName} cambió a {$dueDate} la fecha de entrega de la revisión para "
+"{$reviewerName} cambió a {$reviewDueDate} la fecha de entrega de la revisión para "
 "envío {$submissionId} de la ronda {$round}."
 
 #, fuzzy

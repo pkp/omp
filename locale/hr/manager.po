@@ -1396,7 +1396,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Navedene stavke nisu pronađene."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Navedeni korisnik, \"{$userName}\", ne postoji."
+msgstr "Korisnik mora biti naveden korištenjem parametra naredbe --user_name ili -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Proces nije uspio analizirati formate publikacije"

@@ -1144,7 +1144,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "Sista datumet för granskningsomgång {$round} för bidrag {$submissionId} av "
-"{$reviewerName} är {$dueDate}."
+"{$reviewerName} är {$reviewDueDate}."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"

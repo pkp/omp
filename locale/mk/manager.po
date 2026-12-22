@@ -1408,7 +1408,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Наведените објекти не беа пронајдени."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Наведениот корисник, \"{$userName}\", не постои."
+msgstr "Корисникот мора да се наведе со командниот параметар --user_name или -u."
 
 msgid "plugins.importexport.publicationformat.exportFailed"
 msgstr "Процесот не успеа да ги парсира форматите на објавите"

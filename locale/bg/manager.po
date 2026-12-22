@@ -1207,7 +1207,7 @@ msgid "plugins.importexport.common.error.unknownObjects"
 msgstr "Посочените обекти не могат да бъдат намерени."
 
 msgid "plugins.importexport.native.error.unknownUser"
-msgstr "Посоченият потребител, \"{$userName}\", не съществува."
+msgstr "Потребителят трябва да бъде предоставен чрез команден параметър --user_name или -u."
 
 msgid "emailTemplate.variable.context.contextName"
 msgstr "Име на издателство"

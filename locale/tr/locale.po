@@ -1250,7 +1250,7 @@ msgstr ""
 msgid "log.review.reviewDueDateSet"
 msgstr ""
 "{$reviewerName} tarafından yapılan {$submissionId} gönderinin {$round}. tur "
-"değerlendirmesi için son tarih {$dueDate} olarak belirlendi."
+"değerlendirmesi için son tarih {$reviewDueDate} olarak belirlendi."
 
 #, fuzzy
 msgid "log.review.reviewDeclined"
