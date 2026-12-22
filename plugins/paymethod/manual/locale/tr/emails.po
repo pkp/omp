@@ -16,7 +16,7 @@ msgstr "Elle Yapılan Ödeme Bildirimi"
 
 msgid "emails.manualPaymentNotification.body"
 msgstr ""
-"{$contextName} yayınevi ve { userFullName} kullanıcısı (kullanıcı adı &quot; "
+"{$contextName} yayınevi ve {$senderName} kullanıcısı (kullanıcı adı &quot; "
 "{$senderUsername} &quot;) için ödemenin elle gerçekleştirilmesi gerekiyor. "
 "<br />\n"
 "<br />\n"

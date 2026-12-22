@@ -353,7 +353,7 @@ msgstr ""
 "<br />\n"
 "Εάν έχετε απορίες, επικοινωνήστε μαζί μου.<br />\n"
 "<br />\n"
-"{$signatureFullName}"
+"{$senderName}"
 
 msgid "emails.emailLink.subject"
 msgstr "E-book πιθανού ενδιαφέροντος"

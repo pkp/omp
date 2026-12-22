@@ -403,7 +403,7 @@ msgstr ""
 "<br />\n"
 "W razie pytań skontaktuj się ze mną. <br />\n"
 "<br />\n"
-"{$signatureFullName}"
+"{$senderName}"
 
 msgid "emails.emailLink.subject"
 msgstr "Manuskrypt, który może Cię zainteresować"

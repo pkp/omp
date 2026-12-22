@@ -761,7 +761,7 @@ msgid "catalog.newReleases"
 msgstr "Nuove pubblicazioni"
 
 msgid "catalog.dateAdded"
-msgstr "Aggiunto il {$dateAdded}"
+msgstr "Aggiunto"
 
 msgid "catalog.publicationInfo"
 msgstr "Informazioni sulla pubblicazione"
@@ -1101,7 +1101,7 @@ msgstr "Registra"
 msgid "about.onlineSubmissions.registrationRequired"
 msgstr ""
 "È necessario autenticarsi per proporre testi per la pubblicazione e seguirne "
-"il successivo iter. {$loginUrl} un account esistente o {$register} uno nuovo."
+"il successivo iter. {$login} un account esistente o {$register} uno nuovo."
 
 msgid "about.onlineSubmissions.submissionActions"
 msgstr "{$newSubmission} o {$viewSubmissions}."
