@@ -1434,7 +1434,7 @@ msgstr ""
 "urednika."
 
 msgid "notification.type.copyeditorRequest"
-msgstr "Prosili so vas za pregled korektur za \"{$file}\"."
+msgstr "Prosili so vas za pregled korektur za \"{$title}\"."
 
 msgid "notification.type.layouteditorRequest"
 msgstr "Prosili so vas za pregled postavitev za \"{$title}\"."
