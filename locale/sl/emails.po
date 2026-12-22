@@ -280,7 +280,7 @@ msgstr ""
 "{$recipientName}:<br /> <br />Kazala za rokopis, &quot;{$submissionTitle},"
 "&quot, za {$contextName} so pripravljena in so na voljo za korekturo. <br /> "
 "<br />Če imate kakršno koli vprašanje, se prosim obrnite name.<br /> <br /> "
-"{$signatureFullName}"
+"{$senderName}"
 
 msgid "emails.emailLink.subject"
 msgstr "Rokopis, ki bi vas morda zanimal"

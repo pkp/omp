@@ -1474,7 +1474,7 @@ msgid "notification.type.public"
 msgstr "Публични съобщения"
 
 msgid "notification.type.layouteditorRequest"
-msgstr "Бяхте помолени да прегледате типографията за „{$file}“."
+msgstr "Бяхте помолени да прегледате типографията за „{$title}“."
 
 msgid "notification.type.editorDecisionInternalReview"
 msgstr "Процесът на вътрешен преглед (рецензиране) започна."
@@ -1638,7 +1638,7 @@ msgstr ""
 "Изпратена е нова монография, на която трябва да бъде асоцииран редактор."
 
 msgid "notification.type.indexRequest"
-msgstr "Бяхте помолени да интексирате „{$file}“."
+msgstr "Бяхте помолени да интексирате „{$title}“."
 
 msgid "notification.type.approveSubmission"
 msgstr ""

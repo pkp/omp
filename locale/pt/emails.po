@@ -402,7 +402,7 @@ msgstr ""
 "<br />\n"
 "Se tiver alguma questão, não hesite em contactar.<br />\n"
 "<br />\n"
-"{$signatureFullName}"
+"{$senderName}"
 
 msgid "emails.emailLink.subject"
 msgstr "Manuscrito do seu possível interesse"

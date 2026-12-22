@@ -1187,7 +1187,7 @@ msgstr ""
 msgid "installer.maxFileUploadSize"
 msgstr ""
 "Vaš server trenutno podpira nalaganje datotek največ v velikosti: "
-"<strong>{$allowFileUploads}</strong>"
+"<strong>{$maxFileUploadSize}</strong>"
 
 msgid "installer.localeInstructions"
 msgstr ""
@@ -1276,10 +1276,10 @@ msgstr ""
 "zabeležil {$editorName}."
 
 msgid "log.editor.archived"
-msgstr "Prispevek {$articleId} je arhiviran."
+msgstr "Prispevek {$submissionId} je arhiviran."
 
 msgid "log.editor.restored"
-msgstr "Prispevek {$articleId} je vrnjen v uredniški postopek."
+msgstr "Prispevek {$submissionId} je vrnjen v uredniški postopek."
 
 msgid "log.editor.editorAssigned"
 msgstr "{$editorName} je dodeljen kot urednik prispevka {$submissionId}."

@@ -605,7 +605,7 @@ msgstr "Przesyłanie <strong>monografii</strong>."
 
 msgid "submission.wizard.submitting.monographInLanguage"
 msgstr ""
-"Przesyłanie <strong>monografii</strong> w języku <strong>{$language</strong>."
+"Przesyłanie <strong>monografii</strong> w języku <strong>{$language}</strong>."
 
 msgid "submission.wizard.submitting.editedVolume"
 msgstr "Przesyłanie <strong>tomu pod redakcją</strong>."

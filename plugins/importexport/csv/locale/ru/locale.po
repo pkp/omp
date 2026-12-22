@@ -41,7 +41,7 @@ msgid "plugins.importexport.csv.fileDoesNotExist"
 msgstr "Файл \"{$filename}\" не существует.  Выход."
 
 msgid "plugins.importexport.csv.unknownUser"
-msgstr "Неизвестный пользователь: \"{$ имя пользователя}\".  Выход."
+msgstr "Неизвестный пользователь: \"{$username}\".  Выход."
 
 msgid "plugins.importexport.csv.unknownLocale"
 msgstr "Неизвестный Язык: \"{$locale}\".  Пропуск."

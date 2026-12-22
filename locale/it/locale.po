@@ -712,7 +712,7 @@ msgid "catalog.newReleases"
 msgstr "Nuove pubblicazioni"
 
 msgid "catalog.dateAdded"
-msgstr "Aggiunto il {$dateAdded}"
+msgstr "Aggiunto"
 
 msgid "catalog.publicationInfo"
 msgstr "Informazioni sulla pubblicazione"

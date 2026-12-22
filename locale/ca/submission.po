@@ -130,7 +130,7 @@ msgid "submission.submit.newSubmissionMultiple"
 msgstr "Comença una tramesa nova a"
 
 msgid "submission.submit.newSubmissionSingle"
-msgstr "Comença una tramesa nova a {$contextName}"
+msgstr "Comença una tramesa nova"
 
 msgid "submission.submit.upload"
 msgstr "Carregar tramesa"
