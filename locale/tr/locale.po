@@ -1174,7 +1174,7 @@ msgstr ""
 "kitaplığını gerektirdiğini unutmayın (en son PHP kurulumlarında varsayılan "
 "olarak etkindir). Sunucunuz bu gereksinimleri karşılamıyorsa, genişletilmiş "
 "karakter kümelerini kullanırken sorunlarla karşılaşabilirsiniz.\n"
-"<br />\\<br />\n"
+"<br /><br />\n"
 "Sunucunuz şu anda mbstring'i destekliyor: <strong>{$supportsMBString}</"
 "strong>"
 
