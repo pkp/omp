@@ -86,7 +86,7 @@
 		{if !$isLatestPublication}
 			<div class="viewable_file_frame_notice">
 				<div class="viewable_file_frame_notice_message" role="alert">
-					{translate key="submission.outdatedVersion" datePublished=$filePublication->getData('datePublished') urlRecentVersion=$submissionUrl}
+					{translate key="submission.outdatedVersion" datePublished=$filePublication->getData('datePublished')|date_format:$dateFormatLong urlRecentVersion=$submissionUrl}
 				</div>
 			</div>
 		{/if}
