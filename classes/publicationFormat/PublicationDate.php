@@ -19,9 +19,7 @@
 namespace APP\publicationFormat;
 
 use APP\codelist\ONIXCodelistItemDAO;
-use APP\core\Application;
 use PKP\core\DataObject;
-use PKP\core\PKPString;
 use PKP\db\DAORegistry;
 
 class PublicationDate extends DataObject
@@ -172,7 +170,6 @@ class PublicationDate extends DataObject
     public function getReadableDates()
     {
         $format = $this->dateFormats[$this->getDateFormat()];
-        $dateFormatShort = PKPString::convertStrftimeFormat(Application::get()->getRequest()->getContext()->getLocalizedDateFormatShort());
 
         if ($this->isHijriCalendar()) {
             $format = preg_replace('/\s*\(H\)/i', '', $format);
@@ -231,7 +228,8 @@ class PublicationDate extends DataObject
                 // Perform date formatting here instead of in the template since
                 // testing is easier.
                 if ($containsMonth) {
-                    $thisDate = date($dateFormatShort, strtotime($thisDate));
+                    $thisDate = \Carbon\Carbon::createFromTimestamp(strtotime($thisDate), date_default_timezone_get())
+                        ->pkpFormat();
                 }
 
                 $dates[] = $thisDate;
